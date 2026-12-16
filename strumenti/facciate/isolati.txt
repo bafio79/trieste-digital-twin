@@ -819,6 +819,7 @@
 22|via Carducci 36|1|v r|
 21|Mercato coperto di via Carducci|5|v 3|g4
 20|Mercato coperto di via Carducci|9|s 3|g4.5
+=126:123
 3|Palazzo di via Carducci 28|5|v rp r-p rp m|
 5|Palazzo di Largo Santorio 1|5|v rp r-p rp m|
 1,0,.75|Palazzo di via Carducci 30|5|a r r- A- r m|R2 C
@@ -976,6 +977,7 @@
 =012
 18|Palazzina Parisi, viale Miramare 5|9|a A-+0,8:2|C
 5|via Udine 18-20|13|v r-p r-p r-p r|
+=012:014
 17|viale Miramare 3|6|v r r r|g4
 16|viale Miramare 1-3|3|v 2 2 2|g4
 15|viale Miramare 1|3|v r r r|g4
@@ -1190,8 +1192,7 @@
 7|via San Francesco d'Assisi 16|10|v r- r- r r|R
 6,0,.42|via da Palestrina|7|v r-*3 r- r r|R
 6,.42,1|via da Palestrina 1|10|a r-p*4,8 r-p rp rp|R
-# 940 = scheda 040, 931 = scheda 031 (abbinate a mano al blocco giusto del modello)
-=940
+=940:040
 1|Palazzo di piazza Oberdan 3|3|a 2 rt*1 A|R2 C
 0|Palazzo di via XXX Ottobre 19|6|a 2 rt r- A|R2 C
 2|Palazzo di via Carducci 3|8|a 2 rt r- A|R2 C
@@ -1226,3 +1227,132 @@
 1,.58,1|piazza Tommaseo 1|9|v r-*3,4,5 r- r- r|
 1,0,.58|piazza Tommaseo 2|12|a r- r- r- r|L
 2|piazza Verdi, testata verso via dell'Arsenale|3|a r- r- r- r|l
+=931:031
+0|Palazzo di via Filzi 23|9|v r r-*2,6 r- r r|R2 C l
+1|Palazzo di piazza Dalmazia 2|6|v r r-*2,3 r- r r|R2 C l
+2|Palazzo di piazza Dalmazia 2|3|v r r-*1 r- r r|R2 C
+3|Palazzo di via Carducci 1|3|v r r-*1 r- r r|R2 C L
+4|Palazzo di via Carducci 1|3|v r r-*1 r- r r|R2 C
+5|Palazzo di via Galatti 24|4|v r r-*1,2 r- r r|R2 C l
+6|Palazzo di via Galatti 22|8|v r r-*2,5 r- r r|R2 C l
+=145
+26|via Guerrazzi 17|9|r r-p rp|
+25|via Guerrazzi 15-17|7|r r-p rp|
+24|via Guerrazzi 11-13|7|r rp rp|
+27|via Grossi 26|4|r rp|
+=147
+0|Borsa Vecchia, lato piazza Tommaseo|3|v!1 m r m|R
+=149
+0|Teatro Verdi, lato riva Tre Novembre|11|a!5 m r- r m|R C L
+7|Teatro Verdi, lato via San Carlo|14|r m r- r|R C
+2|Teatro Verdi|4|r m r- r m|R C L
+6|Teatro Verdi|4|r m r- r m|R C L
+4|Teatro Verdi|3|a m r- r m|R C L
+=152:150
+0|Tergesteo, lato piazza Verdi|17|a!8 r r-*3,8,13 r r|R2 C
+1|Tergesteo, lato via Einaudi|16|a r r-*4,11 r r|R2 C
+2|Tergesteo|17|a!8 r r-*3,8,13 r r|R2 C
+3|Tergesteo, lato via del Teatro|15|a r r- r r|R2 C
+=151
+1|Palazzo del Governo, lato riva Caduti per l'Italianità|7|r r A-b r|R2 C B
+5|Palazzo del Governo, lato piazza Verdi|7|r r A- r|R2 C B
+2|Palazzo del Governo, lato via San Carlo|6|r r A- r|R2 C B
+3|Palazzo del Governo, lato via San Carlo|4|r r A- r|R2 C B
+4|Palazzo del Governo, lato via San Carlo|6|r r A- r|R2 C B
+=153
+3|Palazzo del Lloyd Triestino|1|a r A-*0 r|R2 C
+4|Palazzo del Lloyd Triestino|4|r r rt r|R2 C
+5|Palazzo del Lloyd Triestino|7|r!3 r A-*2,3,4 r-|R2 C B L
+6|Palazzo del Lloyd Triestino|4|r r rt r|R2 C
+7|Palazzo del Lloyd Triestino|1|a r A-*0 r|R2 C
+2|Palazzo del Lloyd Triestino, lato riva del Mandracchio|7|r r rt r|R2 C B
+1|Palazzo di riva del Mandracchio|4|a r ro-*1,2 r|R2 C B
+0|Palazzo di riva del Mandracchio 2|7|a r ro r|R2 C B
+13|Palazzo di riva del Mandracchio 2|1|a r ro*0 r|R2 C B
+12|Palazzo di via Mercato Vecchio|15|a r ro*5,6,7,8,9 r|R2 C B
+11|Palazzo di via Mercato Vecchio|1|a r ro*0 r|R2 C B
+8|Palazzo del Lloyd Triestino, lato via dell'Orologio|7|r r rt r|R2 C B
+9|Palazzo di via dell'Orologio 1|4|a r ro r|R2 C B
+10|Palazzo di via dell'Orologio 1|7|a r ro r|R2 C B
+=154
+0|via dell'Orologio 2|5|r r- r- r r|
+5|piazza dello Squero Vecchio 1|3|r r- r- r|
+4|piazza dello Squero Vecchio 1|4|r!2 r-*1,2 r- r|
+3|piazza dello Squero Vecchio 2|3|r r- r- r|
+=156:155
+0|Savoia Excelsior Palace|21|v r*3,7,9,10,11,13,17 r*3,7,9,10,11,13,17 r*3,7,9,10,11,13,17 r m|R C
+1|Savoia Excelsior Palace, lato via Mercato Vecchio|9|v r*2,5 r*2,5 r*2,5 r m|R C
+2|Savoia Excelsior Palace, lato via Cadorna|12|a r*3,8 r*3,8 r*3,8 r m|R C
+3|Savoia Excelsior Palace, lato via Cadorna|7|a r*3 r*3 r*3 r m|R C
+4|Savoia Excelsior Palace, lato via Boccardi|9|a r*0,4 r*0,4 r*0,4 r m|R C
+=155:156
+2|via Mercato Vecchio 3|5|a rp*2 r-*2 r*2|
+1|via Cadorna 2-4|14|r r- r r|
+0|via Cadorna 4-6|4|r r- r r|
+7|via Cadorna 8|10|v r r r r r|
+6|via Boccardi 4|5|v r r r r r|
+5|via Diaz 7|10|v r r r r r|
+3|via Diaz 1|10|r r- r r|
+=157
+3|piazza dello Squero Vecchio 6|5|r r-p r- r|
+2,0,.5|via Diaz 2|8|r!4 r-p*3,4,5 rp r|
+2,.5,1|via Diaz 4|8|r r-*3,4 r- r|
+1|via Diaz 6|2|v r r r r|
+0|via Diaz 6|6|v r*0 r*0 r*0 r|
+20|via Diaz 8|11|a r r-*4,5 r- r|R
+19|via Boccardi 6|6|a r r- r- r|R
+=160:158
+0|riva Nazario Sauro 2-4|10|v rp r-p*2,3,4 rp|
+1|via Boccardi 3|5|v rp r-p rp|
+2|via Boccardi 3|3|v rp r-p rp|
+3,0,.33|via Cadorna 7|4|r r r- r|R l
+3,.33,1|via Cadorna 5|8|a rp r-p*3,4 r r|
+4|via Venezian 2|8|r r*4 r- r|R
+=158:159
+0,0,.5|via Cadorna 10|6|a r- r- r|R
+0,.5,1|via Cadorna 12|6|a r-p r- r|R
+1|via Boccardi 5|5|a r- r- r|R
+2,0,.5|via Diaz 11|6|a r-p*2,3,4 r- r|R
+2,.5,1|via Diaz 9|6|a r-*2,3 r- r|R
+3|via Venezian 4|5|a r-p r- r|R
+=159:160
+0|via Diaz 10|13|ra r-p*5,6,7 r r|
+1|via Boccardi 7|6|a r-p r r|
+11|via Venezian 6|10|ar r-p r r|
+=162:161
+0,0,.5|riva Nazario Sauro 6|10|r r r-*4,5,6 r|l
+0,.5,1|riva Nazario Sauro 8|9|a r r- r|R C L
+1|via Venezian 1|7|r r r- r|l
+2,0,.5|via Cadorna 11|10|a r r- r|R C l
+2,.5,1|via Cadorna 9|10|r r r-*4,5,6 r|l
+3|via dell'Annunziata 2|7|r r r- r|C l
+=161:162
+1|via Cadorna 14|8|v r-p rp|
+0,0,.45|via Cadorna 16|6|r r r r|
+0,.45,1|via Cadorna 18|7|r r-*3 r r|
+2|via Venezian 3|5|v r-p rp|
+3|via Diaz 13|8|r r-p rp|
+4,0,.5|via Diaz 17|7|r r-*2,3,4 r r|
+4,.5,1|via Diaz 15|7|r Ao*3 r r|
+5|via dell'Annunziata 4|5|r r- r r|
+=163
+3|via Diaz 12|7|v r-*0 r-*0 r|
+2|via Diaz 14|5|v r r-*2 r- r- r|R2
+1|via Diaz 16|5|a A-*1,2,3 A A|
+0|via Diaz 18|4|a r- r|l
+11|via dell'Annunziata 8|3|r r- r|l
+9|via dell'Annunziata 6|2|v rp r r|
+8|piazza Hortis 7|5|v rp r r|
+7|piazza Hortis 6|6|r rp rp|
+6|via di Cavana 15|8|v r-p*3 rp|
+5,0,.35|via di Cavana 13|6|v!3 r- r r|
+5,.35,.7|via di Cavana 11|7|v r-p r-p|
+5,.7,1|via Venezian 9|5|a r-p r- r|
+4,0,.35|via Venezian 9|9|a r-p r- r|
+4,.35,.65|via Venezian 7|8|a r-*3 r- r|R
+4,.65,1|via Venezian 5|9|v r-*8 r-*8 r|
+=168
+8|piazza della Valle 1|5|r r r- r- r|
+9|piazza della Valle 1|3|v r+1:3 r-+1:3*1 r-+1:3 r|
+10|via della Valle 3|8|r r r- r- r|
+12|via della Valle 5|7|r!0 r*3 r|

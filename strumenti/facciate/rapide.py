@@ -1,5 +1,5 @@
 # facciate descritte in breve: isolati.txt + muri.json (numero del muro sulla tavola -> edificio, muro)
-#   =049                                  isolato
+#   =049                                  isolato (=160:158 quando la scheda 158 sta sul blocco 160 di muri.json)
 #   4,0,.5|via Valdirivo 13|14|a r-*6 ro r|R C      muro[,da,a]|indirizzo|finestre per piano|piani dal basso|opzioni
 # piano terra: a arco, r finestra, v vetrina, s finestrella, p portico; due lettere si alternano; !3 portale alla posizione 3
 # altri piani: r rettangolare, A ad arco, 2 bifora, 3 trifora, m ammezzato; poi cornice - t o x(alternata), p persiane, b balconi a tutte, *1,2 balconi, +0,5:3 altro tipo a quelle posizioni
@@ -59,11 +59,11 @@ def tutte(muro,B,np):
     for nr,l in enumerate(open(os.path.join(Q,'isolati.txt'),encoding='utf-8'),1):
         l=l.strip()
         if not l or l[0]=='#': continue
-        if l[0]=='=': iso=l[1:].strip();continue
+        if l[0]=='=': iso,_,sch=l[1:].strip().partition(':');sch=sch or iso;continue
         c=[v.strip() for v in l.split('|')];w=c[0].split(',')
         try:
             i,v=MU[iso][int(w[0])];a,b=muro(i,v);p,q=(float(w[1]),float(w[2])) if len(w)>1 else (0,1);A=a+(b-a)*p;E=a+(b-a)*q;W=float(np.hypot(*(E-A)));h=float(B['h'][i])/10
             no=c[1] if c[1][0].isupper() else 'Casa di '+c[1]
-            L.append(dict(n=no,a=[round(float(t),2) for t in A],b=[round(float(t),2) for t in E],z=round(float(B['z'][i])/10-10,1),h=h,foto='Comune di Trieste, schede PPCS, isolato '+iso,**piani(h,W,int(c[2]),c[3],c[4].split() if len(c)>4 else [])))
+            L.append(dict(n=no,a=[round(float(t),2) for t in A],b=[round(float(t),2) for t in E],z=round(float(B['z'][i])/10-10,1),h=h,foto='Comune di Trieste, schede PPCS, isolato '+sch,**piani(h,W,int(c[2]),c[3],c[4].split() if len(c)>4 else [])))
         except Exception as e: print('RIGA',nr,iso,l[:70],repr(e)[:120])
     return L
