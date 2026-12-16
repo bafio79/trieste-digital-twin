@@ -5,7 +5,8 @@ Script Python che preparano i dati della mappa. Servono `numpy`, `shapely`; per 
 - `mappa.py`: legge i dati già nel progetto (`data/*.js`).
 - `facciate/fac.py`: **i disegni delle facciate**, un blocco per isolato. `python strumenti/facciate/fac.py` riscrive `data/facciate.js`.
 - `facciate/isolati.txt`: la maggior parte delle facciate, una riga per muro (finestre, piani, cornici, balconi). La sintassi è in testa a `facciate/rapide.py`, che la legge; `facciate/muri.json` collega ogni muro all'edificio del modello. Le aggiunge `fac.py`. Dopo `fac.py` va rilanciato `genera.py`.
-- `facciate/genera.py`: **le facciate ricostruite** degli edifici di prima del 1919 senza foto. Prende piani, forme e cornici da una facciata vera simile (altezza, distanza), conta le finestre dalla lunghezza del muro e scrive `data/ricostruite.js`. Sui cortili e lontano dal centro toglie gli ornamenti. `EPOCHE` in testa dice quali epoche generare.
+- `facciate/genera.py`: **le facciate ricostruite** degli edifici senza foto. Fino al 1945 prende piani, forme e cornici da una facciata vera simile (altezza, distanza), conta le finestre dalla lunghezza del muro e scrive `data/ricostruite.js`. Dopo il 1945, o con epoca ignota, usa tipi moderni generici (`moderno()`), da sostituire quando ci saranno abbastanza facciate vere di quelle epoche. Sui cortili e lontano dal centro toglie gli ornamenti. `EPOCHE` in testa dice quali epoche generare.
+- `facciate/usi.py`: scrive `facciate/usi.json`, l'elenco di chiese e capannoni usato da `genera.py`. Serve la cartella con i dati regionali.
 - `facciate/muri.py x0 x1 y0 y1`: elenca i muri su strada (edificio, numero del muro, lunghezza, orientamento).
 - `facciate/pdf.py`, `foto.py`, `conv.py`, `fogli.py`: estraggono foto e didascalie dalle schede PPCS del Comune di Trieste (CC BY 4.0). Si lanciano dalla cartella con i PDF in `pdf/`.
 - `edifici/`: terreno LiDAR, edifici ed epoche. Si lanciano dalla cartella con i dati regionali scaricati, che non sono nel progetto.
@@ -14,4 +15,4 @@ Come si disegnano: tutte le facciate, vere e ricostruite, sono un solo oggetto d
 
 Il Canal Grande è in `app.js` (`CANALE`): i due bacini sono misurati sul terreno LiDAR della Regione, i ponti sono schematici.
 
-Regola: una facciata è "dal vero" solo se viene da una foto aperta. Quelle ricostruite non hanno balconi né portoni e la scheda dell'edificio le dichiara tali. Chiese, capannoni ed epoche senza modelli restano lisci.
+Regola: una facciata è "dal vero" solo se viene da una foto aperta. Quelle ricostruite non hanno balconi né portoni e la scheda dell'edificio le dichiara tali. Chiese, capannoni, rimesse e annessi (tipi `Y|…`) hanno un segno generico, e la scheda lo dice; i muri ciechi che spuntano sopra i vicini hanno solai e finestrelle. Restano lisci solo i volumi coperti da altri.
