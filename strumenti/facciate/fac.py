@@ -7,7 +7,7 @@ def muro(i,v0,v1=None):
     P=poly(i);we=B['we'][o[i]:o[i+1]];v1=v0 if v1 is None else v1;a=P[v0];b=P[v1+we[v1]];t=(b-a)/np.hypot(*(b-a));n=np.array([t[1],-t[0]])
     u=(P-a)@t;L=np.hypot(*(b-a));k=(u>-.5)&(u<L+.5);d=max(0,((P-a)@n)[k].max());return a+n*d,b+n*d
 def F(n,i,v0,v1=None,h=None,**k):
-    a,b=muro(i,v0,v1);r=dict(n=n,a=[round(float(q),2) for q in a],b=[round(float(q),2) for q in b],z=round(B['z'][i]/10-10,1),h=h or B['h'][i]/10,**k);print(n,i,'L',round(float(np.hypot(*(b-a))),1),'h',r['h']);return r
+    a,b=muro(i,v0,v1);r=dict(n=n,a=[round(float(q),2) for q in a],b=[round(float(q),2) for q in b],z=round(B['z'][i]/10-10,1),h=h or B['h'][i]/10,e=int(i),**k);print(n,i,'L',round(float(np.hypot(*(b-a))),1),'h',r['h']);return r
 for i in range(M['H']['n']):
     P=poly(i)
     if abs(P[:,0].mean()-7636)<12 and abs(P[:,1].mean()-4843)<12: print('torre?',i,P.mean(0).round(1),np.ptp(P,0).round(1),B['h'][i]/10,B['z'][i]/10-10)

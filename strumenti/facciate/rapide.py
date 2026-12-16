@@ -64,6 +64,6 @@ def tutte(muro,B,np):
         try:
             i,v=MU[iso][int(w[0])];a,b=muro(i,v);p,q=(float(w[1]),float(w[2])) if len(w)>1 else (0,1);A=a+(b-a)*p;E=a+(b-a)*q;W=float(np.hypot(*(E-A)));h=float(B['h'][i])/10
             no=c[1] if c[1][0].isupper() else 'Casa di '+c[1]
-            L.append(dict(n=no,a=[round(float(t),2) for t in A],b=[round(float(t),2) for t in E],z=round(float(B['z'][i])/10-10,1),h=h,foto='Comune di Trieste, schede PPCS, isolato '+sch,**piani(h,W,int(c[2]),c[3],c[4].split() if len(c)>4 else [])))
+            L.append(dict(n=no,a=[round(float(t),2) for t in A],b=[round(float(t),2) for t in E],z=round(float(B['z'][i])/10-10,1),h=h,e=int(i),foto='Comune di Trieste, schede PPCS, isolato '+sch,**piani(h,W,int(c[2]),c[3],c[4].split() if len(c)>4 else [])))
         except Exception as e: print('RIGA',nr,iso,l[:70],repr(e)[:120])
     return L

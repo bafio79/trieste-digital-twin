@@ -39,3 +39,69 @@ function disegnaFacciata(f,k){
  for(const[x,h,w]of f.stat||[]){const b=f.h+(f.balu||(bc?bc[2]:0)),u=X(x);g.fillStyle='#c5cad0';g.beginPath();g.moveTo(u-w*k/2,Y(b));g.quadraticCurveTo(u-w*k*.3,Y(b+h*.5),u-.45*k,Y(b+h*.45));g.lineTo(u-.3*k,Y(b+h*.8));g.arc(u,Y(b+h*.88),.26*k,Math.PI,0);g.lineTo(u+.45*k,Y(b+h*.45));g.quadraticCurveTo(u+w*k*.3,Y(b+h*.5),u+w*k/2,Y(b));g.closePath();g.fill();g.lineWidth=lw;g.stroke()}
  g.lineWidth=lw*1.4;g.beginPath();g.moveTo(0,Y(b0));g.lineTo(0,Y(f.h));g.moveTo(c.width,Y(b0));g.lineTo(c.width,Y(f.h));g.stroke();
  return{tela:c,L,H}}
+// ---------- facciate disegnate dalla scheda grafica: un solo oggetto per tutta la città.
+// Ogni muro porta misure e numero di ricetta; le ricette (file di finestre, cornici, fasce) stanno in una texture.
+const RIGHE=14,COL=3+RIGHE*2;
+// dalla sigla del tipo ("a r- r|R C", vedi strumenti/facciate/rapide.py) alle file di finestre
+function daTipo(tipo,h){
+ const[pp,op]=tipo.split('|'),T=pp.split(' '),O=op.split(' '),big=O.includes('C'),corn=big?.9:.5,pesi=T.slice(1).map(t=>t[0]==='m'?.72:1),s=pesi.reduce((a,b)=>a+b,0)||1;
+ const g=T.length>1?Math.min(5.2,Math.max(Math.min(3,(h-corn)/(s+1)),(h-corn)/(s+1.3)*1.3)):h-corn,f=(h-corn-g)/s,righe=[],k=T[0];let y=g;
+ [...k].forEach((c,j)=>{const alt=k.length>1?j+1:0,q=h=>Math.min(h,2.9);righe.push(c==='a'?{t:'arco',y:0,h:g*.76,w:2,alt}:c==='v'?{t:'vetrina',y:0,h:g*.72,w:2.4,alt}:c==='s'?{t:'r',y:g*.4,h:g*.28,w:1,alt}:{t:'r',y:g*.24,h:q(g*.46),w:1.15,alt})});
+ const fasce=T.length>1?[[g-.15,.3]]:[];let rust=O.includes('R')?g:0;
+ T.slice(1).forEach((t,j)=>{const fh=f*pesi[j],m=t[0]==='m',wh=m?Math.min(1.5,fh*.55):Math.min(2.5,fh*(j===T.length-2&&j?.55:.6)),c=/[-tox]/.exec(t.slice(1));righe.push({t:{r:'r',m:'r',A:'a',2:'r2',3:'r3',v:'r3'}[t[0]],y:y+(fh-wh)/2,h:wh,w:t[0]==='2'?1.9:t[0]==='3'||t[0]==='v'?2.7:1.1,cap:c&&c[0],pers:t.includes('p')});y+=fh;if(!j){if(O.includes('R2'))rust=y;if(T.length>2)fasce.push([y-.1,O.includes('R2')?.35:.13])}});
+ return{corn,rust,fasce,righe,pil:O.includes('L')?2:O.includes('l')?1:0}}
+function muriFacciate(T,B,FAC,RIC,comune){
+ const n16=RIC?new Uint16Array(Uint8Array.from(atob(RIC.muri),c=>c.charCodeAt(0)).buffer):new Uint16Array(0),NG=n16.length/6,N=FAC.length+NG,A=new Float32Array(N*4),Q=new Float32Array(N*4),E=new Float32Array(N*2),ric=[],chiavi=new Map(),muri=[];
+ const riga=(y,h,w,t,cap,pers,alt,mask,bal,quanti)=>[y,h,w,({r:0,a:1,arco:1,nicchia:1,r2:2,a2:3,r3:4,a3:5,vetrina:6,portone:7,tondo:8,orologio:8}[t]||0)+16*cap+128*(pers?1:0)+256*(alt||0),mask,bal,quanti,0];
+ const capi={'-':1,t:2,o:3,x:4},metti=(d,h)=>{const v=new Float32Array(COL*4);v.set([d.corn,d.rust||0,d.pil||0,d.righe.length,...(d.fasce[0]||[0,0]),...(d.fasce[1]||[0,0]),...(d.fasce[2]||[0,0]),0,0]);d.righe.slice(0,RIGHE).forEach((r,i)=>v.set(r,12+i*8));ric.push(v);return ric.length-1};
+ FAC.forEach((f,i)=>{const n=Math.max(1,f.x.length),b0=f.base||0,rr=f.righe.map(r=>{const xs=r.xs||r.x||f.x.map((_,j)=>j);let m=0;for(const j of xs)if(j<24)m+=2**j;const c=r.cap?[...r.cap].filter(q=>capi[q]):[],cap=!c.length?0:c.includes('t')&&c.includes('o')?4:capi[c[0]];return riga(r.y,r.h,r.w,r.t,cap,r.pers,0,xs.length===n?-1:m,r.bal?1:0,xs.length/n)});
+  const k=metti({corn:f.corn||.6,rust:f.rust,pil:f.pil&&f.pil[0].length?f.pil[0].length>3?2:1:0,fasce:f.fasce||[],righe:rr},f.h);
+  A.set([f.a[0],f.a[1],f.b[0],f.b[1]],i*4);Q.set([f.z,f.h,n,k],i*4);E.set([f.e??-1,1],i*2);muri.push({e:f.e,vera:f,a:f.a,b:f.b,z:f.z,h:f.h})});
+ // inizio dei vertici di ogni edificio
+ const ini=new Uint32Array(B.cnt.length+1);for(let i=0;i<B.cnt.length;i++)ini[i+1]=ini[i]+B.cnt[i];
+ for(let j=0;j<NG;j++){const[e,va,vb,pq,nb,tp]=n16.subarray(j*6,j*6+6),s=ini[e],px=v=>B.ox[e]+B.rx[s+v]/20,py=v=>B.oy[e]+B.ry[s+v]/20,x0=px(va),y0=py(va),L=Math.hypot(px(vb)-x0,py(vb)-y0),ux=(px(vb)-x0)/L,uy=(py(vb)-y0)/L;
+  let d=0;for(let v=0;v<B.cnt[e];v++){const x=px(v)-x0,y=py(v)-y0,u=x*ux+y*uy,o=x*uy-y*ux;if(u>-.2&&u<L+.2&&o>d&&o<.8)d=o}
+  const p=(pq&255)/255*L,q=(pq>>8)/255*L,P=u=>[x0+ux*u+uy*d,y0+uy*u-ux*d],a=P(p),b=P(q),h=B.h[e]/10,z=B.z[e]/10-10,ch=tp+'/'+B.h[e];let k=chiavi.get(ch);
+  if(k===undefined){const r=daTipo(RIC.tipi[tp],h);r.righe=r.righe.map(r=>riga(r.y,r.h,r.w,r.t,capi[r.cap]||0,r.pers,r.alt,-1,0,1));k=metti(r,h);chiavi.set(ch,k)}
+  const i=FAC.length+j;A.set([...a,...b],i*4);Q.set([z,h,nb,k],i*4);E.set([e,0],i*2);muri.push({e,vera:null,a,b,z,h})}
+ const PR=Math.max(1,Math.floor(4096/COL)),alt=Math.ceil(ric.length/PR),D=new Float32Array(PR*COL*alt*4);ric.forEach((v,i)=>D.set(v,((i/PR|0)*PR*COL+i%PR*COL)*4));
+ const tex=new THREE.DataTexture(D,PR*COL,alt,THREE.RGBAFormat,THREE.FloatType);tex.needsUpdate=true;
+ const g=new THREE.InstancedBufferGeometry();g.instanceCount=N;g.setAttribute('position',new THREE.BufferAttribute(new Float32Array([0,0,0,1,0,0,1,1,0,0,1,0]),3));g.setIndex([0,1,2,0,2,3]);
+ g.setAttribute('iA',new THREE.InstancedBufferAttribute(A,4));g.setAttribute('iQ',new THREE.InstancedBufferAttribute(Q,4));g.setAttribute('iE',new THREE.InstancedBufferAttribute(E,2));
+ const col=h=>{const c=new THREE.Color('#'+h);return`vec3(${[c.r,c.g,c.b].map(v=>v.toFixed(4))})`},m=new THREE.MeshLambertMaterial();
+ m.onBeforeCompile=s=>{Object.assign(s.uniforms,T.u,{tF:{value:tex}});
+  s.vertexShader=`attribute vec4 iA,iQ;attribute vec2 iE;uniform sampler2D tD,tE,fA,fB;uniform vec2 uFs;uniform float uHt;varying vec2 vW,vM;varying vec4 vA;flat varying vec4 vF;flat varying vec3 vI;\n`+s.vertexShader.replace('#include <beginnormal_vertex>','vec2 dr=iA.zw-iA.xy;float LL=length(dr);dr/=LL;vec3 objectNormal=vec3(dr.y,0.,dr.x);').replace('#include <begin_vertex>',`
+   vec2 pq=mix(iA.xy,iA.zw,position.x)+vec2(dr.y,-dr.x)*.22;vec3 transformed=vec3(pq.x,iQ.x+position.y*iQ.y,-pq.y);vW=pq;vM=vec2(position.x*LL,position.y*iQ.y);vF=vec4(LL,iQ.yzw);
+   int ib=int(max(iE.x,0.)+.5);ivec2 ic=ivec2(ib%256,ib/256);vec4 d=texelFetch(tD,ic,0);vec2 bu=vec2(d.z,${comune.H}.-d.w)/uFs;vA=vec4(texture2D(fA,bu).rg,texture2D(fB,bu).rg);vA.x=mix(vA.x,(d.y-4.)/22.,uHt);vI=vec3(floor(texelFetch(tE,ic,0).r*255.+.5),iE.y,iE.x);`);
+  s.fragmentShader=T.FG+`uniform highp sampler2D tF;uniform float uEp,uHt;varying vec2 vW,vM;varying vec4 vA;flat varying vec4 vF;flat varying vec3 vI;vec3 luce;
+  const vec3 MUR=${col('d9dce0')},PIE=${col('eceef0')},VET=${col('646c76')},INK=${col('4a5058')},SHU=${col('c9ced4')},MUL=${col('c3c8ce')},OMB=${col('aeb4bb')};vec2 px;
+  float bx(float d,float w,float p){return clamp((min(d+p*.5,w*.5)-max(d-p*.5,-w*.5))/p,0.,1.);}
+  float lato(float a,float b,float y){return clamp((min(y+px.y*.5,b)-max(y-px.y*.5,a))/px.y,0.,1.);}
+  vec4 ft(int i,int k){return texelFetch(tF,ivec2((k%${PR})*${COL}+i,k/${PR}),0);}
+  vec3 facciata(){float L=vF.x,h=vF.y,n=vF.z,y=vM.y,x=vM.x,vera=vI.y;int k=int(vF.w+.5);px=max(fwidth(vM),vec2(1e-3));vec4 t0=ft(0,k),t1=ft(1,k),t2=ft(2,k);vec3 c=MUR;
+   float bay=L/n,id=clamp(floor(x/bay),0.,n-1.),dx=x-(id+.5)*bay,lon=smoothstep(.45,1.1,px.x/bay),fine=1.-smoothstep(.03,.13,px.y);
+   #define CX(w) mix(bx(dx,w,px.x),min(1.,(w)/bay),lon)
+   if(t0.y>0.){float r=lato(0.,t0.y,y);c=mix(c,PIE,r);c=mix(c,OMB,r*(1.-smoothstep(.12,.35,px.y))*bx(mod(y,.55)-.275,.045,px.y)*.9);}
+   if(t0.z>.5){float q=t0.z>1.5?abs(x-round(x/bay)*bay):min(x,L-x)-.3;float p=bx(t0.z>1.5?q:q,t0.z>1.5?.45:.6,px.x)*lato(t0.y>0.?t0.y+.2:t1.x+.4,h-t0.x,y);c=mix(c,PIE,p);}
+   for(int j=0;j<3;j++){vec2 q=j==0?t1.xy:j==1?t1.zw:t2.xy;if(q.y>0.){c=mix(c,MUR*.8,lato(q.x-.16,q.x,y));c=mix(c,PIE,lato(q.x,q.x+q.y,y));}}
+   int nr=int(t0.w+.5);for(int j=0;j<${RIGHE};j++){if(j>=nr)break;vec4 r=ft(3+j*2,k);if(y<r.x-.9-px.y||y>r.x+r.y+1.5+px.y)continue;vec4 s=ft(4+j*2,k);
+    float cd=floor(r.w+.5),tp=mod(cd,16.),cap=mod(floor(cd/16.),8.),per=mod(floor(cd/128.),2.),alt=floor(cd/256.),qui=s.x<-.5?1.:floor(mod(s.x/exp2(id),2.));if(alt>.5)qui=mod(id,2.)==alt-1.?1.:0.;qui=mix(qui,alt>.5?.5:s.z,lon);if(qui<.01)continue;
+    float w=min(r.z,bay*(tp>1.5&&tp<5.5?.75:tp>5.5?.7:.58)),m=tp>3.5&&tp<5.5?3.:tp>1.5&&tp<3.5?2.:1.,ar=(tp==1.||tp==3.||tp==5.||tp==8.)?1.:0.,wm=w/m,v=m>1.5?wm*.76:w,du=m>1.5?dx-(clamp(floor((dx+w*.5)/wm),0.,m-1.)-(m-1.)*.5)*wm:dx,e=m>1.5?.12:.34;
+    float a0=r.x,a1=r.x+r.y,kk=clamp(abs(du)/(v*.5),0.,1.),kf=clamp(abs(du)/((v+e)*.5),0.,1.),top=a1-ar*v*.5*(1.-sqrt(1.-kk*kk)),tf=a1+e*.5-ar*(v+e)*.5*(1.-sqrt(1.-kf*kf));
+    if(tp==8.){float rr=length(vec2(dx,y-(a0+a1)*.5));c=mix(c,VET,qui*(1.-lon)*smoothstep(w*.5+px.x*.5,w*.5-px.x*.5,rr));continue;}
+    #define CU(q) (m>1.5?mix(bx(du,q,px.x),min(1.,(q)*m/bay),lon):CX(q))
+    float bordo=tp>5.5?a0:a0-.1;
+    if(per>.5){float pw=min(w*.46,(bay-w)*.5-.12),g=bx(abs(dx)-(w*.5+pw*.5+.06),pw,px.x),hp=lato(a0,a1-ar*r.y*.18,y);g=mix(g,2.*pw/bay,lon);c=mix(c,SHU*mix(.93,.8+.2*step(.5,fract(y/.22)),fine*.6),g*hp*qui);}
+    float fr=CU(v+e)*lato(bordo,tf,y)*qui,ve=CU(v)*lato(a0,top,y)*qui;
+    if(vera>.5)c=mix(c,INK,CU(v+e+.1)*lato(bordo,tf+.05,y)*qui*fine*.55);
+    c=mix(c,PIE,fr);c=mix(c,tp==7.?INK:VET,ve);
+    c=mix(c,MUL,ve*fine*max(m>1.5?0.:bx(du,.06,px.x),bx(y-(a0+(a1-a0)*(ar>.5?.6:.66)),.06,px.y))*.85);
+    if(tp<5.5&&s.y<.5){c=mix(c,PIE,CX(w+.5)*lato(a0-.2,a0-.04,y)*qui);c=mix(c,OMB,CX(w+.5)*lato(a0-.28,a0-.2,y)*qui*.8);}
+    if(cap>.5){float tc=cap>3.5?(mod(id,2.)<.5?2.:3.):cap,b=a1+(ar>.5&&m<1.5?.42:.32),W=(w+.3)*1.44,hh=tc<1.5?.2:tc<2.5?.55:.5,q=clamp((y-b)/hh,0.,1.);float ww=tc<1.5?W:tc<2.5?W*(1.-q):W*sqrt(1.-q);float g=mix(bx(dx,max(ww,.01),px.x),min(1.,ww/bay),lon)*lato(b,b+hh,y)*qui;c=mix(c,PIE,g);c=mix(c,OMB,mix(bx(dx,W,px.x),W/bay,lon)*lato(b-.13,b,y)*qui);if(vera>.5)c=mix(c,INK,mix(bx(dx,W,px.x),W/bay,lon)*lato(b-.04,b+.03,y)*qui*fine*.6);}
+    if(s.y>.5){float g=CX(w+.9)*qui;c=mix(c,PIE,g*lato(a0-.15,a0+.8,y));c=mix(c,OMB,g*lato(a0-.05,a0+.62,y)*mix(.3,.55*step(.5,fract(x/.24)),fine));c=mix(c,INK,g*lato(a0-.24,a0-.15,y)*.7);}}
+   float co=t0.x;c=mix(c,MUR*.78,lato(h-co-.3,h-co,y));c=mix(c,PIE,lato(h-co,h+9.,y));c=mix(c,OMB,bx(y-(h-co*.45),.07,px.y)*.8);
+   return c;}\n`+s.fragmentShader.replace('#include <color_fragment>',`vec3 fc=facciata();float ep=mod(vI.x,16.);vec3 q=fc*mix(1.,.55,uDk)*mix(.93,1.,vI.y);vec4 f=fld(vW);q=mix(q,q*(f.rgb*1.1+.05),f.a*.9*uBl);
+   {vec3 ce=ep<.5?vec3(.2,.27,.35):rmp((ep-1.)/6.,.25);ce=mix(ce,ce*.8+.06,uDk);if(uLo>-.5)ce=mix(mix(vec3(.72,.74,.77),vec3(.07,.075,.085),uDk),mix(vec3(.012,.014,.018),vec3(.95),uDk),ep<.5?0.:band((ep-1.)/6.));float rp=dot(fc,vec3(.333))/.714;q=mix(q,ce*mix(.86,1.,uDk)*mix(1.,rp,.75)+(rp<1.?0.:.0),uEp);
+   q=mix(q,mix(fc*mix(1.,.55,uDk),rmp(vA.x,.25)*rp,smoothstep(.1,.5,vA.y)*band(vA.x)*uT),uHt*uBl);}
+   luce=q*.16;diffuseColor.rgb=q;`).replace('#include <emissivemap_fragment>','totalEmissiveRadiance+=luce;')};
+ const me=new THREE.Mesh(g,m);me.frustumCulled=false;me.receiveShadow=true;return{me,muri}}
