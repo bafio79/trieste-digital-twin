@@ -1356,3 +1356,293 @@
 9|piazza della Valle 1|3|v r+1:3 r-+1:3*1 r-+1:3 r|
 10|via della Valle 3|8|r r r- r- r|
 12|via della Valle 5|7|r!0 r*3 r|
+=169
+7|Chiesa anglicana di via San Michele|3|p|L C
+0|via della Valle 6|5|r r- r-p rp|
+2|via della Valle 4|6|r r- r-p rp|
+4|via della Valle 2|6|r rp r-p*3 rp|R
+6|via San Michele 11|5|r rp r-p*2 rp|R
+17,0,.5|via della Valle 8|6|v r- r-*2 r- r|
+17,.5,1|via della Valle 10|5|r r r- r- r|
+=170
+4,0,.5|via Cappello 3|6|r r r-*2,3 r*2,3 r*2 r|R2
+4,.5,1|via Cappello 1|6|r r r-*2,3 r*2,3 r*2 r|R2
+5|via della Galleria 4|6|r r r*4 r*4 r*4 r|R2
+6|via della Galleria 6|6|r r r*1 r*1 r*1 r|R2
+=171
+24|via della Galleria 8|7|r rp r-p rp|
+1|via Cappello 2|5|r rp r-p rp|
+23,0,.5|via della Galleria 10|6|r r- rt r- r|R
+23,.5,1|via della Galleria 12|6|r r- r- r r|R
+21|via della Galleria 14|6|a r- r- r r|
+19,0,.6|via della Galleria 16|11|v r r r r r r r|
+19,.6,1|via della Galleria 18|6|v r*0,5 r*0,5 r*0,5 r*0,5 r*0,5 r*0,5 r*0,5|
+16|via Testi 1|6|v r*0,5 r*0,5 r*0,5 r*0,5 r*0,5 r*0,5 r*0,5|
+12,0,.6|via San Michele 35|6|v r-p r-p*3 r- r|
+12,.6,1|via San Michele 33|4|v rt rp rp|
+11|via San Michele 31|6|r r- r-*3 r- r|
+13|via Testi, casa di via San Michele 35|7|v r-p r-p*3 r- r|
+=181:172
+0|riva Nazario Sauro 14|13|r r-p rp|R l C
+1,.45,1|riva Nazario Sauro 12|7|v r-p*3 r-p r|
+1,0,.45|riva Nazario Sauro, casa di via dell'Annunziata 1|6|r r-p r- r|
+2|via dell'Annunziata 1-3|9|ra r- r- r|
+3,0,.55|via Cadorna 15|7|r!3 r- r- r|
+3,.55,1|via Cadorna 13|5|r!2 r- r- r|
+4|via Cadorna 17|13|r r-p rp|R l C
+5|via San Giorgio 2|9|r r-p rp|R l C
+=172:173
+0|via Cadorna 22|11|v r r*2,5,8 r*2,5,8 r*2,5,8 r*2,5,8 r*2,5,8 r|
+1|via Cadorna 20|5|v r r r r r r r|
+7|via Cadorna, casa di via San Giorgio 4|5|v r r r r r r r|
+2|via dell'Annunziata 5|5|v r r r r r r r|
+3|via Diaz 21|5|v r r r r r r r|
+4|via Diaz 19|11|v r r*2,5,8 r*2,5,8 r*2,5,8 r*2,5,8 r*2,5,8 r|
+5|via Diaz 19|5|v r r r r r r r|
+6|via San Giorgio 4|5|v r r r r r r r|
+=173:174
+7|via Diaz 20|8|r r rx r|R2 l C
+0|via Diaz 20|7|r r rx r|R2 l C
+1|via Diaz 20|8|r r rx r|R2 l C
+2|via dell'Annunziata 7|10|r r rx r|R2 l C
+5|piazza Hortis 1|8|r r rx r|R2 l C
+4|piazza Hortis 1|7|r!3 r rx r|R2 l C
+3|piazza Hortis 1|8|r r rx r|R2 l C
+6|via San Giorgio 6|10|r r rx r|R2 l C
+=175
+3|Chiesa della Beata Vergine del Soccorso|3|v A|L C
+0|Palazzo Biserini, piazza Hortis 4|15|r!7 rt*6,7,8 r- r|
+9|via Santi Martiri, palazzo Biserini|11|r r- r- r|
+10|via Santi Martiri, palazzo Biserini|7|r r- r- r|
+11|via Ciamician 2-4|10|r r- r- r|
+=178:176
+2,0,.5|via dei Crociferi 3|6|ra r-p rp|
+2,.5,1|via dei Crociferi 1|6|ra r-p rp|
+7|via Gaspara Stampa 5|6|r r- r- r- r r|R C
+8|piazza Cornelia Romana 1|5|r r- r- r- r r|R C
+9|piazza Cornelia Romana 1|9|r!4 r- r- r- r r|R C
+=177
+0|via Vittoria Colonna 8|10|r!5 r r- r- r|R2 l C
+1,.5,1|via Vittoria Colonna 6|5|r r r- r- r|R2 C
+1,0,.5|via Vittoria Colonna 4|5|r rp r-p r-p rp|R
+2|via Vittoria Colonna 2|5|r r r- A r|R2 C
+3|via Benedetto Marcello|11|r r r- A r|R2 C
+5|via Gaspara Stampa 8|6|r!3 r r- r- r|R2 l C
+4|via Gaspara Stampa 6|8|r rp r-p r-p rp|R
+=178
+13|via Santi Martiri 8|6|v r- r- r|
+0|via Santi Martiri 6|7|v r- r- r|
+1,.55,1|via Santi Martiri 4|4|v r-p r-p rp|
+1,0,.55|via Santi Martiri 2|5|r r-p r-p rp|
+12|via Ciamician, casa di via Santi Martiri 8|6|v r- r- r|
+11|via Ciamician 6|5|r r-p r-p r-p rp|R
+10,0,.33|via dei Fabbri 5|6|r r-p r-p r-p rp|R
+10,.33,.68|via dei Fabbri 3|8|a r r- r- r|
+10,.68,1|via dei Fabbri 1|6|v r-p r-p rp|
+=179
+0,.5,1|via dei Fabbri 4|7|a r-p r-p rp|
+0,0,.5|via dei Fabbri 2|7|a r-p r-p rp|
+1|piazza Cornelia Romana, casa di via dei Fabbri 2|9|r r-p r-p rp|
+2|via dei Capuano|14|r r-p r-p rp|
+3|via Ciamician, casa di via dei Fabbri 4|8|r r-p r-p rp|
+=180
+1|piazza Cornelia Romana 2|6|a r-p r-p r-p Ap|R
+33|piazza Cornelia Romana 2, sulla scalinata|7|a r-p r-p r-p Ap|R
+2|piazza Cornelia Romana 3|6|v rp r-p r-p rp|C
+3|piazza Cornelia Romana, angolo via Gaspara Stampa|5|v rp r-p r-p rp|C
+6|via Gaspara Stampa, angolo piazza Cornelia Romana|6|v rp r-p r-p rp|C
+32|via dei Capuano 8|7|v r- r- r- r|
+0|via dei Capuano 4-6|7|v r- r- r- r|
+31|via Ciamician 8|4|r rp rp rp rp|
+=981:181
+1,.5,1|riva Nazario Sauro 18|6|a r-p*2,3 rp|C
+0|riva Nazario Sauro 20|6|v r-p r-p rp|
+9,0,.52|riva Nazario Sauro 22|7|a rp*2,3,4 rp r|
+9,.52,1|riva Nazario Sauro 24|6|v rt*2,3 r-p r|C
+7|piazza Venezia 6|10|r rt r- r|l C
+6,0,.5|via Cadorna 27|5|r rt*2 r- r|
+6,.5,1|via Cadorna 25|6|r!3 rp+2,3:A rp rp|
+5|via Cadorna 23|6|r A- r- r|R
+4|via Cadorna 21|6|a A r- r|
+3|via Cadorna 19|5|r!2 r-p rp|R
+2|via San Giorgio 1|9|r r-p rp|R
+=182
+6|Museo Revoltella, piazza Venezia 5|5|a!2 r*2 rt+1,2,3:A*1,2,3|R C B
+7|Museo Revoltella|11|a r r-|R C B
+5|Museo Revoltella|11|a!5 r r-|R C B
+0|via Cadorna 26|10|r r- r r|R
+4|via Diaz 25|10|r r- r r|R
+1|via Cadorna 24|3|r r-p rt rp|R
+3|via Diaz 27|3|r r-p rt rp|R
+2|via San Giorgio, casa di via Diaz 27|5|r r-p rt*2 rp|R
+=183
+1|via San Giorgio 5|6|v r r-*1,4 r*1,4 r|C
+0,0,.28|via Diaz, casa di via San Giorgio 5|5|v r r-*2 r*2 r|C
+2|via San Giorgio 7|5|v r-*2 r-*2 r r|
+3|piazza Hortis 2-3|5|v rt r- r|
+4|via Torino 1|3|v rt r- r|
+5,.86,1|via Torino 1|4|r rt*1 r- r|
+0,.28,1|via Diaz 22|14|r!3 rt*3 r- r|R
+6|via Torino, angolo via Diaz|5|a rt r-p rp|R
+5,0,.17|via Torino, angolo via Diaz|4|r rt*1 r-p rp|R
+5,.17,.34|via Torino|5|v r-p*2,3 r-p rp|
+=184
+7|largo Papa Giovanni XXIII 8|6|v r*0,4,5 r*0,4,5 r*0,4,5 r*0,4,5 r*0,4,5 r*0,4,5 r|
+8|via Duca d'Aosta, casa di largo Papa Giovanni XXIII 8|5|v r*0,4 r*0,4 r*0,4 r*0,4 r*0,4 r*0,4 r|
+6|via Santi Martiri, casa di largo Papa Giovanni XXIII 8|4|v r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r|
+0|via Duca d'Aosta 5-6|6|v r- r rp|
+1|via Duca d'Aosta 2-4|14|r r- r rp|
+2|via Ciamician, casa di via Duca d'Aosta 2|9|r r- r r|
+3|via Santi Martiri|18|v r- r- r|
+=185
+2|via Santi Martiri 12|4|v r r r r r r|
+1,0,.4|via Santi Martiri 14|4|v r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r|
+1,.4,1|via Santi Martiri 16|7|r r r r r r r|
+10|via Santi Martiri 18|4|v r r r r r r r|
+0|via Santi Martiri 18|3|v r r r r r r r|
+9|salita dei Montanelli 2|4|v r r r r r r|
+8|salita dei Montanelli 4|3|v r r r r r r|
+7|via dei Fabbri 11|5|v r r r r r r|
+6|via dei Fabbri 11|5|v r r r r r|
+5|via dei Fabbri 9|6|v r*1,4 r*1,4 r*1,4 r*1,4 r*1,4|
+4|via Ciamician 5|5|v r*0 r*0 r*0 r*0 r*0 r*0|
+=186
+0|via dei Fabbri 10|8|a r- r|R
+5|salita dei Montanelli, casa di via dei Fabbri 10|9|r r- r|R
+4|via dei Capuano, casa di via dei Fabbri 10|6|r r- r|R
+1,.5,1|via dei Fabbri 8|7|r r- r- r r|
+1,0,.5|via dei Fabbri 6|7|r!3 r-p rt*3 r-p rp|R
+2|via Ciamician 7|9|r r-p rt*4 r-p rp|R
+3,0,.5|via dei Capuano, casa di via dei Fabbri 8|7|r r- r- r r|
+3,.5,1|via dei Capuano, casa di via Ciamician 7|7|r r-p rt r-p rp|R
+=187
+1|via dei Capuano 10|5|r!3 r-p r-p rp|R
+2|via dei Capuano 10, sulla scalinata|4|r r-p r-p rp|R
+0,0,.45|via dei Capuano 12|6|r!2 r-p r-p rp|
+0,.45,1|via dei Capuano 14|7|r r-p rp rp|
+12|salita dei Montanelli, casa di via dei Capuano 14|4|r r- r r|
+=188
+0,0,.27|riva Gulli 2|7|v r-p r-p rp|l C
+0,.27,.53|riva Gulli 4|7|a rp r-p*3 r-p rp|
+0,.53,.8|riva Gulli 6|7|a rp*3 r-p rp|
+0,.8,1|riva Gulli 8|5|v r- r- r|
+1|piazza Venezia 1|9|r r-p r-p rp|l C
+2,0,.25|via del Lazzaretto Vecchio 7|6|r r- r- r|
+2,.25,.5|via del Lazzaretto Vecchio 5|7|r rt*3 r- r|
+2,.5,.75|via del Lazzaretto Vecchio 3|7|ra rp*2,3 r-p rp|R
+2,.75,1|via del Lazzaretto Vecchio 1|6|a r-p r-p rp|l C
+=189
+2,0,.16|piazza Venezia 2-3|4|a r- r- r|R
+2,.16,.6|via del Lazzaretto Vecchio 2|11|ra rt*5 r- r|R
+2,.6,1|via del Lazzaretto Vecchio 4|10|ra rt*4,5 r- r|R
+56,0,.5|via del Lazzaretto Vecchio 6|7|a rt*3 r- r|R
+56,.5,1|via del Lazzaretto Vecchio 8|8|r!3 r-p*2,3,4 r-p rp|R
+50,0,.5|via Corti, casa di via del Lazzaretto Vecchio 8|8|r r-p*3,4 r-p rp|R
+50,.5,1|via Corti 2|7|r!3 r-p r-p rp|
+43|via Corti 4|12|r r- r r|
+40|via dell'Università 3|7|r rt*3 r-p rp|R
+39|via dell'Università 1|8|v r-*2,3 r-*2 r r|
+19|via Torino 2-12|13|r r- r- r|R
+21|via Torino 2|2|r r-*0,1 r-*0,1 r|R
+16|via Torino 18-20|5|a r- r r|L C
+14|via Torino 24|5|a r-*2 r- r|
+11|via Torino 26-30|9|v rt*4 rt r|C
+7|via Torino 32-36|10|a r-*4,5 r- r|
+24|via Duca d'Aosta 1|14|r r- r|R
+=190
+2|Palazzo di largo Papa Giovanni XXIII 7|7|r r- r|L C
+1|largo Papa Giovanni XXIII 7|3|r r- r|R
+3|largo Papa Giovanni XXIII 7|3|r r- r|R
+0|via don Marzari, palazzo di largo Papa Giovanni XXIII 7|12|r r- r|R
+4|salita dei Montanelli 1/1|11|r r- r|R
+5|salita dei Montanelli 3|4|r rp rt rp rp rp|R2 C
+6|salita dei Montanelli 3|4|r rp rt*1 r*1 r*1 r|R2 C
+20|via don Marzari 6|8|v r r r|
+=191
+2|largo Papa Giovanni XXIII 5|5|p r*0,4 r*0,4 r*0,4 r*0,4 r*0,4 r|
+1|via Bonaparte, casa di largo Papa Giovanni XXIII 5|4|p r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r|
+15,0,.5|via Bonaparte 2-2/1|6|v r*1,4 r*1,4 r*1,4 r*1,4 r*1,4|
+15,.5,1|via Bonaparte 4|7|v r r r r r|
+13|via Bonaparte 6|7|r!3 r-*3 r- r|l
+12|via Principe di Montfort 5|8|r r-*0 r- r|l
+9|via Principe di Montfort 3|9|r!4 r*4 rt|R2 C
+7|via don Marzari, palazzo di via Principe di Montfort 3|5|r r rt|R2 C
+3|Palazzo Brambilla-Morpurgo, largo Papa Giovanni XXIII 6|13|r!6 r-p*6 rp|R
+4|via don Marzari 7|11|r r-p rp|R
+=192
+0,0,.5|riva Gulli 10|12|ra r- r- r|R
+0,.5,1|riva Gulli 12|10|ra rt*5 r- r|R
+1|via degli Argento, casa di riva Gulli 10|11|r r- r- r|R
+2,0,.5|via del Lazzaretto Vecchio 11|10|r!5 rt*5 r- r|R
+2,.5,1|via del Lazzaretto Vecchio 9|10|r!5 rt*5 r- r|R
+3|via dei Burlo 2|11|r r- r- r|R
+=193
+0|via del Lazzaretto Vecchio 12|7|ra r-*3 r- r|
+1|via del Lazzaretto Vecchio 10|10|r!5 rt*5 r- r|R
+10|via Baciocchi, casa di via del Lazzaretto Vecchio 12|9|ra r- r- r|
+2,.35,1|via Corti 1|9|r r-*4 r- r|
+2,0,.35|via Corti 1/1|5|v r- r|
+3|via Corti 3|6|r r- r- r r|
+4|Palazzo Morpurgo, via Corti 5|5|a A-b Ab r|R L C
+6,.6,1|Palazzo Morpurgo, via dell'Università 5|6|a A-b Ab r|R L C
+6,0,.6|via dell'Università 7|9|a rt*5 rt r|R C
+=194
+0|riva Grumula 2|19|a r- r-p rp rp|R l C
+1|via dei Burlo 1|10|a r- r-p*1 rp rp|R l C
+2|via del Lazzaretto Vecchio 13|19|a r- r-p*9 rp rp|R l C
+3|via Belpoggio 2|10|a r- r-p*8 rp rp|R l C
+=195
+0|via del Lazzaretto Vecchio 20|5|p r Ab r- r|L C
+8,0,.4|via Belpoggio, casa di via del Lazzaretto Vecchio 20|5|p r Ab r- r|L C
+8,.4,1|via Belpoggio 6|9|r r- r-*2,6 r- r|
+2|via del Lazzaretto Vecchio 18|3|a r r r r r|
+3|via Baciocchi 16|8|a r r r r r|
+6,.5,1|via dell'Università 9|8|v r-p r-p rp|
+6,0,.5|via dell'Università 11|8|r r- r- r r|R
+7|via Belpoggio, casa di via dell'Università 11|4|r r- r- r r|R
+=196
+1|riva Grumula 4|8|a rp r-p r-p rp|R
+0,0,.6|riva Grumula 6|10|a rt*4,5 r- r- r|
+0,.6,1|riva Grumula 8|7|v r*3 r*3 r*3 r*3|R
+2|via Belpoggio 1|8|a rp r-p r-p rp|R
+3|via Belpoggio 3|5|p r Ab A- r|C
+4,.7,1|via del Lazzaretto Vecchio 15|7|p r Ab A- r|C
+4,.25,.7|via del Lazzaretto Vecchio 17|11|v r- r-*3,7 r-*5 r r|
+4,0,.25|via del Lazzaretto Vecchio 19|6|a r r-*2 r*2 r|R2 C
+5|salita al Promontorio 4|6|a r r-*2 r*2 r|R2 C
+6|salita al Promontorio 2|6|v r r r r|R
+=197
+0|via del Lazzaretto Vecchio 22|8|r!4 rt*4 r- r r|R l C
+1|via Belpoggio 5|17|r!8 r-*4,12 r-*8 r r|R l C
+2|via dell'Università 13|9|r!5 r- r- r|
+3|via Belpoggio 5, sull'androna|15|ra r- r- r r|R
+=198
+0|via del Lazzaretto Vecchio 24|13|ra rt*5,6,7 r|
+1|via del Lazzaretto Vecchio 24, sull'androna|13|r r- r|
+2|via dell'Università 15|12|r!6 r-*6 r|
+3|salita al Promontorio, palazzo di via del Lazzaretto Vecchio 24|11|r r-*5 r|
+=199
+1|via dell'Università 10|9|a r- r-*4 r- r|R
+0,0,.4|via dell'Università 12|7|r!3 r-p r-p rp|R
+0,.4,1|via dell'Università 14-16|9|r rp rp rp rp|
+2|via Belpoggio 7|10|r r- r-*3,6 r- r|R
+3|via Belpoggio, angolo interno del civico 9|5|r A- r- r|
+4|via Belpoggio 9|6|r A- r- r|
+5,.5,1|via Belpoggio 11|7|r!3 r- rt r- r|
+5,0,.5|via Belpoggio 13|6|r!3 r*3 A*3 r- r|
+6|salita al Promontorio 10|6|r r r-*2 rt r|R2 C
+7|salita al Promontorio 8|8|v r- r- r r|
+=201
+0|riva Grumula 10|8|a r- A- A- r|R C
+1,.5,1|salita al Promontorio, casa di riva Grumula 10|6|a r- A- A- r|R C
+2,0,.6|via Economo 1/1|8|a r- A- A- r|R C
+1,0,.5|salita al Promontorio, casa di via Economo 1|6|v r r-*1 A- r|C
+2,.6,1|via Economo 1|5|a r-*2 A-*2 A- r|C
+=202
+2|riva Grumula 12|3|r!1 r- r- r|R
+1|riva Ottaviano Augusto 2|14|r r- r- r|
+0|via di Campo Marzio, casa di riva Ottaviano Augusto 2|8|r r- r- r|
+3|via Economo 3-5|16|r r- r- r|
+=206
+15|via Reni 6|4|v r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r|
+14|via Reni 8|5|v r*0,4 r*0,4 r*0,4 r*0,4 r*0,4 r*0,4 r|
