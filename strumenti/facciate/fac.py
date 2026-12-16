@@ -225,4 +225,6 @@ def c1571(n,c): b=md(n) if c else [];o=no(n,*b);return dict(x=eq(n),corn=.5,fasc
 G('Casa di via Dante 12','088',7182,10,**c1571(6,0));G('Casa di via Genova 23','088',7182,11,0,.5,**c1571(9,1))
 G('Casa di via Genova 21','088',7182,11,.5,1,x=eq(10),rust=4.7,corn=.5,fasce=[[4.7,.3],[9.2,.12],[13.6,.12]],righe=[R('r',.2,3,1.4,x=no(10,4)),R('arco',0,3.7,1.8,x=[4]),R('r',6,2.1,1.1,x=[1,2,3,5,6,7,8],cap='-'*7),R('a',6,2.4,1.1,x=[0,9],cap='oo'),R('r',5.8,2.3,1.1,x=[4],bal=1,cap='-'),R('r',10.2,2,1.1,cap='-'*10),R('r',14.6,1.8,1.1)])
 for r in L: r.get('baluc',1) is None and r.pop('baluc')
+import rapide
+RA=rapide.tutte(muro,B,np);L+=RA;print('facciate rapide',len(RA),'totale',len(L))
 open(old.P+'facciate.js','w',encoding='utf-8',newline='').write('// facciate ridisegnate a mano dalle foto indicate (Wikimedia Commons e, dove indicato, schede del Comune di Trieste). Coordinate della mappa; y, h e w in metri, x in frazione della larghezza\nDATI.facciate=[\n'+',\n'.join(json.dumps(q,ensure_ascii=False,separators=(',',':')) for q in L)+'\n];\n')

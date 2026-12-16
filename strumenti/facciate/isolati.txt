@@ -1,0 +1,1228 @@
+# vedi rapide.py per la sintassi
+=048
+1|via Trento 9|6|r r-p*3,4 r-p r|l
+2,0,.35|via Valdirivo 9|3|v!0 r-p r-p r|
+2,.35,1|via Valdirivo 7|6|r!1 r-p rp r|l
+3,0,.26|via Roma 22|4|r r-p r-p r|
+3,.26,1|via Valdirivo 11|12|r!5 r-p r-p rp|
+=049
+0|Palazzo di via Roma 15|13|a r-*6 ro*6 m|R2 C l
+1,.36,1|Palazzo di via Valdirivo 13|13|a r- ro m|R2 C l
+1,0,.36|via Valdirivo 15|7|ar r-p r-p rp|
+2|Palazzo di via Valdirivo 17|5|v 2 r r r r r r+4:2|g4
+3|Palazzo di via Filzi 6-8|10|v 2 r*0 r*0 r*0 r*0 r*0 r|g4
+4|Palazzo di via Torrebianca 16|5|v 2 r*4 r*4 r*4 r*4 r*4 r|g4
+5,0,.25|Palazzo di via Torrebianca 12|3|a r- ro m|R2 C
+6|Palazzo di via Torrebianca 12|3|a r- ro m|R2 C
+7|Palazzo di via Torrebianca 12|4|a r- ro m|R2 C
+=050
+0|Palazzo di via Filzi 9-11|11|v 3 3 3 3 3 3|g4
+1,.6,1|Palazzo di via Valdirivo 19|4|v 3 3 3 3 3 3|g4
+8|Palazzo di via Torrebianca 18|5|v 3 3 3 3 3 3|g4
+1,0,.6|via Valdirivo 21|6|v r*1,4 r*1,4 r*1,4 r*1,4 r|
+2,.38,1|via Valdirivo 23-25|7|v r*1,5 r*1,5 r*1,5 r*1,5 r|
+2,0,.38|via Valdirivo 27|4|a rp rtp rp r|R2 L C
+3|via XXX Ottobre 8|5|a rp rtp*2 rp r|R2 L C
+4|via XXX Ottobre 6|6|v r-p*2,3,4 r-p r-|R l
+5|via Torrebianca 24|4|v r-p r-p r-|R
+6|via Torrebianca 22|7|v r-p r-p*3 r-p r|
+7|via Torrebianca 20|7|a!1 rt*2,3,4 r-*3 r- r|R C
+=051
+0|via XXX Ottobre 9|5|v r-*2 r- r-|
+6|via Torrebianca 26|5|v r- r- r-|
+1|Palazzo di via XXX Ottobre 11|6|v 2 r-*1,2,4 rt*1,4 r- r|R2 C l
+2,.55,1|Palazzo di via Valdirivo 29|6|v 2 r-*0,1,4 rt*0,4 r- r|R2 C l
+2,0,.55|Palazzo di via Valdirivo 31|8|a rp rtp*0 r-p r- r|R2 C
+3|Palazzo di via della Zonta 8|6|a rp rtp*0,5 r-p r-*5 r|R2 C
+4|via della Zonta 6|5|r r-p r-p r-p r|R
+5|via Torrebianca 28|8|v r-p*4 r-p*4 r-p r|R
+=066
+0|via XXX Ottobre 7|11|r!5 r*5 rp|
+1|via Torrebianca 33|6|r r rp|
+9|via XXX Ottobre 3-5|10|a rp rtp*2,3,8 r-p r r|R
+8|Palazzo di via XXX Ottobre 1|4|v r 2*1,2 A*1 r 2|R2 C
+7|Palazzo di via Paganini 4|6|a r 2*0,2,3,5 A*2,3 r 2|R2 C
+6|Palazzo di via Paganini 2|7|v m r r- rt r- r|R2 C l
+5|Palazzo di via della Zonta 2|12|v m r r-*3,8 rt*3,8 r- r|R2 C l
+4|via della Zonta 4|13|ar rtp r-p r|R
+2|via Torrebianca 35|3|r rtp r-p r|R
+=068
+1|via della Zonta 7|9|a r-p r-p r r|R
+2,.28,1|via Torrebianca 37|6|a r-p*5 r-p rp r|R
+0|via della Zonta 5|4|v r- rp r|
+10|via della Zonta 3|7|ar r-p*2,3,4 rtp*3 r-p r|
+9|via della Zonta 1|4|v Ap r-p r-p|
+3|via Torrebianca 39|5|av rt r- r|R l
+2,0,.28|via Torrebianca 39|2|a rt r- r|R
+4|via San Lazzaro 18|7|av!3 rt*3 r- r|R L
+6|via San Lazzaro 16|3|a r-*1 r- r|
+5|via San Lazzaro 16|2|r r- r|
+7,.75,1|via San Lazzaro 16|3|a r- r- r|
+7,0,.75|via San Lazzaro 14|11|r!2,8 r-p r- r|R l
+8,0,.36|via Paganini 4|5|v!3 Ap*3 r-p r-p|
+8,.36,1|via Paganini 6|9|av!4 r-p*4 r-*4 r|R l
+=069
+2|via San Lazzaro 21|4|s m r-p r-p r|R2 l
+3|via Torrebianca 41|6|s m r-p r-p r|R2 l
+4|Palazzo di via Torrebianca 43|5|a r*1 rt*4 r- r- A|R2 C
+5|Palazzo di via Carducci 13|1|v 2*0 r*0 r- r A|R2 C l
+6|Palazzo di via Carducci 13|5|a r*2 rt r- r- A|R2 C
+7|via Reti 2-12|9|v!4 r-p*4 rp r|
+1|via San Lazzaro 19|4|r r- r|
+0|via San Lazzaro 19|4|r!1 r- r r r|
+8|via San Lazzaro 17|4|r r- r|
+=041
+0|Palazzo di corso Cavour 3|10|ar r-*4 r- r|R
+1,0,.16|via Milano 9|5|r r- r- r|
+1,.16,.36|via Milano 7|6|ar rp r-p r-p rp|
+1,.36,.56|via Milano 5|6|r!2 r r- r r|
+1,.56,.85|Palazzo di via Milano 3|10|v 2 2 2 r|
+1,.85,1|via Milano 1|5|v r- r- r|
+2|via Trento 12|2|r r- r- r|
+3|via Trento 12|5|ar r-*2 r- r|
+4|via Trento 12|2|r r- r- r|
+5,0,.2|via Valdirivo 2|7|av r-*3 r- r|
+5,.2,.5|Palazzo di via Valdirivo 4|9|v 2 2 2 r|
+5,.5,.68|via Valdirivo 6|6|v rb r r r|
+5,.68,.84|via Valdirivo 8|5|a r-p*2 r-p rp|
+5,.84,1|via Valdirivo 10|5|ar r- r- r|
+=042
+1|Palazzo di via Trento 13|5|v 2 r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r*0,3|g4
+2|Palazzo di via Milano 11|6|v 2 r*1,3,5 r*1,3,5 r*1,3,5 r*1,3,5 r*1,3,5 r*1,3,5|g4
+3|via Milano 13|4|ar m r- r- r|R
+4|via Milano 13|3|ar r- r|R
+5|Palazzo di via Milano 15-17|10|v r r r r r r|g4
+6|Palazzo di via Roma 26|5|v r r r r r r|g4 l
+7|via Roma 24|5|v!2 r-p*2 r-p rp|
+8,.65,1|via Valdirivo 18|7|v r-p r-p rp|
+8,.4,.65|via Valdirivo 16|5|a r-p*2 r-p rp|
+=043
+0|via Roma 17|10|v!5 r-p*5 r-p rp|
+1|via Roma 17|4|v r-p r-p rp|
+8|via Valdirivo 20|4|v r-p r-p rp|
+2|Palazzo di piazza Vittorio Veneto 2|12|v r- rt*5,6 ro r|R C
+3|Palazzo di via Milano 21|3|v 2 r*1 r*1 r*1 r*1 r*1 r*1 r*1 r|g4
+4|Palazzo di via Filzi 10|12|v 2 r r r r r r r r|g4
+5|Palazzo di via Valdirivo 26|3|v 2 r*0,2 r*0,2 r*0,2 r*0,2 r*0,2 r*0,2 r|g4
+6|Palazzo di via Valdirivo 24|4|v 2 r*0,2 r*0,2 r*0,2 r*0,2 r*0,2 r*0,2 r|g4
+7|via Valdirivo 22|8|v rp*3,4 rtp*4 r-p r|R C
+=044
+0|Palazzo di via Filzi 15|10|a 2 r-b rt*1,8 r- A|R C
+1|Palazzo di via Milano 23|3|a 2 r-b rt*2 r- A|R C
+10|Palazzo di via Valdirivo 28|3|a 2 r-b rt*0 r- A|R C
+2|via Milano 25|7|v r r-*3 rt r|R2 C
+3|via Milano 27|4|a r A-*1,2 rt r- r|R2 C
+4|via Milano 29|4|v r- r- r|
+5|via Milano 31|3|v r- r- r|
+6,.3,1|via XXX Ottobre 14|6|v!3 r-*3 r- r- r|
+6,0,.3|via XXX Ottobre 12|3|v rp*1 rp rp|
+7|via XXX Ottobre 10|3|v 2 r r r r r|
+8|via Valdirivo 36|4|v 2 r r r r r|
+9,0,.5|via Valdirivo 30|9|ar!6 r-p*3,4,5 r-p r-p r|
+9,.5,.72|via Valdirivo 32|4|r r-p r-p r-p r|
+9,.72,1|via Valdirivo 34|6|v r r r r|
+=045
+0|via XXX Ottobre 15|6|r r-*3 r- r|
+1,0,.35|via Milano 35|4|r r- r- r|L
+1,.35,1|via Milano 33|7|r!6 r- r- r|
+2|via Mercadante 4|6|r r- r- r|L
+3|via Mercadante 2|7|a rp*0,3,6 rop r-p rp|R2 l
+4|via Valdirivo 38|9|a rp*0,4,8 rop*4 r-p rp|R2 l
+5|via XXX Ottobre 13|7|a rp*0,3,6 rop r-p rp|R2 l
+=046
+0|Palazzo di via Carducci 7|11|a r rt*0,10 r- r-*0,10 r|R2 C
+1|Palazzo di via Carducci 7|5|a r rt r- r- r|R2 C
+2|Palazzo di via Carducci 7|15|a r rt*5,6,7,8,9 r- r-*5,6,7,8,9 r|R2 C
+3|Palazzo di via Carducci 7|15|a r rt*0,14 r- r-*0,14 r|R2 C
+=047
+2|Palazzo di corso Cavour 1|3|r r r rb r|
+1|Palazzo di corso Cavour 1|7|p r r rb m|
+0|Palazzo di corso Cavour 1|3|r r r rb r|
+3|Palazzo di via Valdirivo 1|9|r r r r*8 r|
+17|Palazzo di via Torrebianca 2|9|r r r r*0 r|
+4|Palazzo di via Valdirivo 1/1|6|v 2 2 2 2 2|
+16|Palazzo di via Torrebianca 2/1|6|v 2 2 2 2 2|
+5|via Valdirivo 3|2|r r- r|
+6|via Valdirivo 3|3|r!1 r- r|
+7|via Valdirivo 5|6|r r- r|
+8|via Valdirivo 5|3|r r- r|
+9|via Valdirivo 5|2|r r- r|
+10|via Trento 10|2|r r- r|
+11|via Trento 8|5|r!2 r-*2 r|
+12|via Trento 8|2|r r- r|
+13|via Torrebianca 6|2|r r- r|
+14|via Torrebianca 4|12|r!3,8 r- r|
+15|via Torrebianca 4|2|r r- r|
+=052
+1|via della Zonta 9|4|v r-p r-p rp|l
+0|via della Zonta 9|8|v r-p*4 r-p r-p r|l
+2,.65,1|via Valdirivo 33|4|v r-p r-p rp|l
+2,0,.65|via Valdirivo 35|6|ar rt*2,3,4 r- r|R C
+3|Palazzo di via Carducci 9|4|a r-p rtp r-p Ap|R2 C
+4|Palazzo di via San Lazzaro 20|8|a r-p rtp*4 r-p rp|R2 C
+5|Palazzo di via Torrebianca 34|5|a r-p rtp r-p rp|R2 C
+6,0,.35|via Torrebianca 30|4|v r-p r-p r-p r|l
+6,.35,1|via Torrebianca 32|6|a r-p*3 r-p r-p r|R
+=053
+0|Palazzo di via San Lazzaro 22|9|v m r- ro r- r|R C l
+1|Palazzo di via Carducci 11|12|a m r-+5,6:2 ro*0,11+5,6:2 r-+5,6:2 r*0,11+5,6:2|R C l
+2|Palazzo di via Torrebianca 36|8|a m r- ro r- r|R C l
+=070
+0|via Reti 1-7|8|r r-p r-p r-p rp|C
+1|via Carducci 15|10|v r-p r-p*4 r-p rp|C l
+2|via Passo San Giovanni 2|7|v r-p r-p*3 rop rp|C l
+3|via Reti 1|4|a r-p r-p r-p rp|C
+=089
+0|Palazzo di via Dante 5-7|12|v r Ao*9 r- r|R
+1|Palazzo di via Ponchielli 1-3|12|a r Ao*5 r- r|R
+2|Palazzo di via Santa Caterina 8|11|v r Ao*5 r- r|R
+7|Palazzo di piazza della Repubblica 2|10|s A r Ab r|R2 C g3.2
+6|Palazzo di piazza della Repubblica 2|3|s A r Ab r|R2 C g3.2
+5|Palazzo di piazza della Repubblica 2|5|s A r r- r|R2 C L g3.2
+4|Palazzo di piazza della Repubblica 2|3|s A r Ab r|R2 C g3.2
+3|Palazzo di via Santa Caterina 4|10|s A r Ab r|R2 C g3.2
+=090
+1|via Santa Caterina 11|10|v m r-p*5 r-p r|
+2|via Ponchielli 3|11|v m r-p r-p r|
+3|via San Lazzaro 12|10|v m r-p r-p r|
+0|via Santa Caterina 9|5|a!3 r-*3 r- r|
+8|via Santa Caterina 7|9|v!2 r rt r- r- r|R2 C
+7|via Mazzini 36|7|v r rt*6 r- r- r|R2 C
+6|via Mazzini 38|7|v rt*0 r- r|
+5|via San Lazzaro 8|10|v rt r- r|
+4|via San Lazzaro 10|5|r!2 m ro r- r r|
+=091
+1|via San Lazzaro 15|9|v r-p*4 r-p rp|
+2,.48,1|via delle Torri 1|6|v r-p r-p rp|
+2,0,.48|via delle Torri 3|6|v r-p r- r|
+3|via Imbriani 14|8|ra r-p r- r|
+0,0,.55|via San Lazzaro 13|5|v r-p*2 ro r r|
+0,.55,1|via San Lazzaro 11|4|v r- r- r- r|
+8,0,.5|via San Lazzaro 9|4|v r- r- r- r|
+8,.5,1|via San Lazzaro 7|4|a rp rt*1 r r m|R
+7|via San Lazzaro 5|9|r!4 rp r-p r-p rp|
+6|via Mazzini 40|12|v rp r-p r-p rp|
+5,0,.45|via Imbriani 4|8|v rp r-p r-p rp|
+5,.45,.7|via Imbriani 8|5|v r-p*2 r-p r*2|
+5,.7,1|via Imbriani 10-12|6|v r-p*3 r-p r|
+=092
+3|Palazzo di piazza San Giovanni 6|11|a r rt*5,10 ro- r|R2 C
+2|Palazzo di piazza San Giovanni 6|7|a r rt*0 r- r|R2 C
+4|Palazzo di piazza San Giovanni 6|3|a r rt*0 r- r|R2 C
+1|via Imbriani 9|4|a r*1 r*1 r r|
+0|via Imbriani 7|10|a r- r-*5 rt r- r|
+14|via Imbriani 5|9|v r-p*3,4,5 r-p r-p rp|R l
+13|via Mazzini 42|7|v r-p*3 r-p*3 r-p rp|R l
+12|via Mazzini 44|7|v r-p*1,5 r-p*1 r-p r-p rp|R C
+11|via Mazzini 46|5|v r-*2 r- r- r|l
+10|Palazzo di via Mazzini 48|6|v rp r-p r-p r-p rp|R L C
+9|Palazzo di piazza Goldoni 10|11|v rp r-p r-p r-p rp|R L C
+8|piazza Goldoni 9|7|r m r-*2,3,4 r r|C
+7|Palazzo di via Gallina 2|2|a r 2*0 r*0 A r*0 r|R C
+6|Palazzo di via Gallina 2|8|a r r-*2,6 r-*2,6 r- r- r|R C
+5|via Gallina 4|6|a r r- r- r|R
+=093
+9|Palazzo di Ponte della Fabra|5|a!2 2 r A*1,3 r r 2|R2 C
+8|Palazzo di via Carducci 29|7|r!0 r r A*1,3 r r 2|C
+10|Palazzo di via Gallina 1|7|r!2 r r A*1,3 r r 2|C
+7|via Carducci 27|6|a r rt*2 r- r r|R2
+6|Palazzo di via Carducci 25|5|v r*0 r*0 r*0 r*0 r*0|g4
+5|via Carducci 23|7|ar r-*3 rt ro r|
+4,0,.47|via Carducci 21|6|v r- ro*3 r|R
+4,.47,1|via Carducci 19|7|a r-p rt-p*3 r-p rp|
+3|Palazzo di via Carducci 17|6|v r r-*5 A r|R2 C l
+2|Palazzo di piazza San Giovanni 3|5|v r r-*4 A r|R2 C l
+1|Palazzo di piazza San Giovanni 3|6|v r r-*0 A r|R2 C l
+0,0,.53|piazza San Giovanni 2|9|v r-p*4 ro-p r-p r|C
+0,.53,1|piazza San Giovanni 1|6|v r- ro*3 r|R
+13|via Gallina 5|6|v r-*2 rt ro r|
+12|Palazzo di via Gallina 3|7|v 2 r r r r r|g4 L
+11|via Gallina 1|5|a r r-*2 r- r r|R2 C
+=130
+1|riva Tre Novembre|3|r r- r- r|
+2,.77,1|via Mazzini 1|9|ar r- r- r|
+2,.55,.77|via Mazzini 3|6|ar!3 r-*3 r-*3 r|
+2,.27,.55|via Mazzini 5|10|v!5 r-p*5 r-p rp|
+2,0,.27|via Mazzini 7|9|v r- rt r|C
+3,.4,1|via Cassa di Risparmio 8|7|r!3 r-*3 rt r|C
+3,0,.4|via Cassa di Risparmio 6|5|v rt*2 r- r|C
+4|via San Nicolò 6|9|v rt*8 r- r|C
+5,.5,1|via San Nicolò 4|6|a!1,3 rt r- r- r|R
+5,0,.5|via San Nicolò 2|6|ra!3 r-p*3 r-p*3 r rp|R
+=131
+0|Palazzo di via Cassa di Risparmio 7|6|v rt rt*2 r- r|C
+7,0,.33|Palazzo di via San Nicolò 8|6|v rt rt r- r|C
+7,.33,.52|via San Nicolò 10|3|a rt r- r- r|
+7,.52,1|via San Nicolò 12|8|a m r-*3,4 r- r- r|R
+6|via San Nicolò 14|7|v r-p r-p r|
+5,0,.5|via Roma 6|6|v r-p*3 r-p r|
+5,.5,1|via Roma 8|5|v r- r- r|
+4|via Mazzini 13|7|v r-*4 r- r|
+3|via Mazzini 11|7|v r-*3 r- r- r|
+2|via Mazzini 9|9|a A-p*6 r-p r-p rp|R
+1|via Cassa di Risparmio 9|5|a A-p r-p r-p rp|R
+=132
+0|via Roma 5|10|r r-p rt*b r|R C B
+9|via San Nicolò 16|5|r r-p rt*1,2,3 r|R C B
+8|via San Nicolò 18|4|v r-p*1 r-p r- r|
+7|via San Nicolò 20|4|a rt*1,2 r- r- r|
+6|via San Nicolò 22|7|v r-p*3 r-p r-p rp|L
+5|via San Nicolò 24|4|v r-p r-p r-p rp r|R
+4,0,.42|via San Spiridione 4|5|v r-p r-p r-p rp r|R
+4,.42,1|Palazzo di via San Spiridione 6|7|a rp*6 rt*3 r- r- r|R2 C
+3|Palazzo di via Mazzini 23|6|a rp*0 rt*3 r- r- r|R2 C
+2,0,.45|via Mazzini 21|6|v!2 r-*2 r- r|
+2,.45,1|via Mazzini 19|7|a r-*3 r- r- r|
+1|via Mazzini 17|5|v rt r- r r|
+=133
+0|Palazzo di via San Spiridione 5|10|a r r- rt r|R2 C l
+11|Palazzo di via San Nicolò 26-28|9|a r r- rt r|R2 C l
+1|Palazzo di via Mazzini 25|6|a r r- rt r|R2 C l
+10|Palazzo di via San Nicolò 30|5|a 2 r A*1,2,3 r A|C
+9|via San Nicolò 32|6|a rt*2 rt*2 r- r|R
+8|Palazzo di via San Nicolò 34-36|4|v 2 r- r-*b r A*b|C L
+7|Palazzo di via Dante 2|3|v 2 r-*0 r-*b r A*b|C L
+6|Palazzo di via Dante 2|4|v 2 r- r-*b r A*b|C L
+5|Palazzo di via Dante 2|3|v 2 r-*2 r-*b r A*b|C L
+4|Palazzo di via Mazzini 33|5|v 2 r- r-*b r A*b|C L
+3|via Mazzini 31|6|a rt*3 rt*3 r- r|R
+2,0,.42|Palazzo di via Mazzini 29|5|a 2 A-*1,2,3 r-*2 r A|C
+2,.42,1|Palazzo di via Mazzini 27|7|v r r r r r r|C L
+=134
+2|piazza Tommaseo, angolo Riva|4|v r-p r-p r|
+3,.37,1|via San Nicolò 1|14|rv r- r- r|
+3,0,.37|via San Nicolò 3|7|ra!3 r-p*3 r-p rp|
+4|Palazzo di via San Nicolò 5|10|a r r- r-*2,7 r- r m|R2 C l
+5|Palazzo di via Cassa di Risparmio|8|a r r- r-*3,4 r- r m|R2 C l
+6|Palazzo di via del Canal Piccolo|5|a r r- r- r- r m|R2 C l
+7|piazza Tommaseo 4|6|r r- r- r|
+8|piazza Tommaseo 4|3|r r-b r- r|
+0|piazza Tommaseo 4|7|r r-*2,3,4 r- r|
+1|piazza Tommaseo 4|5|r r- r- r|
+=136
+0|corso Italia 2|3|v r-p r-p r- r|
+1|via Roma 1-3|9|v r-p r-p r|
+2|via San Nicolò 17-19|10|v!5 r- r- r|
+3|via San Nicolò 21|7|a rt*3 ro*0,3,6 r- r- r|R C
+4|via San Nicolò 23|7|v r- r r r|
+5|Palazzo di via San Spiridione 2|10|v r- r-*4 r r|
+6,.64,1|Palazzo di corso Italia 6|8|v r- r-*2 r r|
+6,.42,.64|corso Italia 4|7|v A*2,3,4 r-p rp m|L C
+6,0,.42|corso Italia 2|11|v r- r- r- m|
+=137
+0|corso Italia 8|5|v r- r- r- r|
+8|corso Italia 8|6|v r-*4 r- r- r|
+7|corso Italia 10|5|v r-+2:A*2 r- r- r|
+6|Palazzo di corso Italia 12-14|11|v v r A-b A r|C
+5|Palazzo di via Dante 1|10|v 2 r- A-*0,5 A r|C
+4|Palazzo di via San Nicolò 33|5|v 2 r- A-*4 A r|C
+3|via San Nicolò 31|4|a rp rp*1 rp r|
+2,.2,.55|via San Nicolò 27|5|v r-p*2 r-p r-p r r|
+2,.55,1|Palazzo di via San Nicolò 25|7|a r 2*6 2 2 r|R C
+1|Palazzo di via San Spiridione 1|7|a r 2*0 2 2 r|R C
+=138
+1|Palazzo di piazza della Repubblica 1|9|a r rtb r- r|R2 C l
+0|Palazzo di via Dante 1-3|15|a r rt r- r|R2 C l
+2|Palazzo di via Santa Caterina 2-4|14|a r rt r- r|R2 C l
+3|Palazzo di corso Italia 16|7|a r rtb r- r|R2 C l
+=139
+1|Palazzo di via Mazzini 37|6|v 2 r r-*2,3 r- r*0,5 2|R2 C
+0,0,.36|Palazzo di via Santa Caterina 3|7|v 2 r r-*2,4 r- r*0,6 2|R2 C
+0,.36,1|Palazzo di corso Italia 18|11|a r r-b r- r- A|R C g5.5
+7|Palazzo di corso Italia 18|1|a r r-*0 r- r- A|R C g5.5
+6|Palazzo di corso Italia 18|11|a r r-b r- r- A|R C g5.5
+5|Palazzo di via San Lazzaro 2|10|a r r-b r- r- A|R C g5.5
+2|via Mazzini 39|4|v r-p r-p rp|
+3|via Mazzini 41|3|v r r m|
+4|via San Lazzaro 4|5|v r r m|
+=140
+0|Palazzo di via San Lazzaro 1-3|14|v r r- rt r|R C
+1|Palazzo di via Mazzini 43|9|v r r- rt r|R C
+2|Palazzo di via Imbriani 2-4|10|v r r- rt r|R C
+3|Palazzo di corso Italia 20|9|v!4 r r- rt r|R C
+=141
+0|Palazzo di corso Italia 22|7|v v 2*3 r-*2,3,4 r-|C L
+10|Palazzo di corso Italia 22-24|9|v v 2*4 r-*3,4,5 r-|C L
+1|via Mazzini 45|3|v rp rp rp|
+2|via Mazzini 45-47|7|v rp rp rp|
+5|via Mazzini 51-55|9|v r r- r- r|
+6|piazza Goldoni 11|5|v r r- r- r|
+7,.4,1|corso Italia 30|4|v r r- r- r|
+7,0,.4|corso Italia 28|3|v r r- r- r|
+8|corso Italia 28|2|v r r- r- r|
+9|corso Italia 26|5|v r r-*2 r- r- r|
+=142
+6|Palazzo di corso Italia 15|2|r r rt r- r- r|R2 C
+7|Palazzo di corso Italia 15|3|v r rt*0,1,2 r- r- r|R2 C
+8|Palazzo di piazza Benco|5|r r rt r- r- r|R2 C
+9|Palazzo di via degli Artisti 10|6|r r rt r- r- r|R2 C
+5|Palazzo di corso Italia 13|4|a v A*1,2 Ab A*1,2 A|C
+4|corso Italia 11|6|v r r-*3 r- r|
+3|corso Italia 9|7|v!3 r- r- m|C
+2,0,.35|Palazzo di corso Italia 7|5|v r r*0,4 r*0,4 r*0,4 r*0,4 r*0,4|g4
+2,.35,1|Palazzo di corso Italia 5|10|v m r r m rb r|g5
+0|Palazzo di via Donota 4|7|v r*b r*b r*b r*b r*b r*b|
+10|via degli Artisti 8|8|r rp rp rp rp rp|
+=143
+0|piazza Benco 4|8|v r- r-*6 r- r- r|
+1,.3,1|corso Italia 17|7|v r- r-*4 r- r- r|
+1,0,.3|corso Italia 19|4|v r- r- r|
+2|corso Italia 21|5|v r-*2 r- r|
+3|corso Italia 23|5|v rt*2 r- r- r|R
+4,.6,1|corso Italia 25|5|v A r-*2 A- A A|C
+4,0,.6|Palazzo di corso Italia 27|7|v v 2*0,3,6 2*2,3,4 2 A|C L
+5|corso Italia 29|9|v!5 r-*5 r-*5 r|
+6|corso Italia 31|9|v r-*3 ro*3 r- r|R
+7|corso Italia 37|6|v r- r-*2 r- r- r|R
+=094
+1|Portici di Chiozza|9|p r 2*b r r r A|R2 C L g6
+0|Palazzo di via Carducci 22|9|p r 2*b r r r A|R2 C L g6
+2|Palazzo di via Muratti|5|a 2 r*b r r r A|R2 C L
+3|Palazzo di via Muratti 1-3|13|v 2 rt r-*5,6 r- r|C
+5|Palazzo di via Carducci 24|9|v 2 rt*2,6 r-*2,4,6 r- 2|C
+4|Palazzo di via Crispi 1|3|a 3 rb 3 r|C
+=095
+0|Palazzo Excelsior, via Muratti 2|4|a 2 rb r r- r A|C B
+1|Palazzo Excelsior, viale XX Settembre 3|3|a 2 rb r r- r A|C B
+2|viale XX Settembre 5|5|v 3 3|C L g5
+3|via del Toro 1|9|v 3 3|C L g5
+7|via Muratti 4|10|ar!3 r-*0,8 r- r|
+6|via Muratti 4|3|a r- r- r|
+5|via Crispi 4|5|ra r-*2 r- r|
+=071
+12|via Carducci 14|5|v r- rt r- r|C
+11|via Battisti 2|6|v!5 r-*5 rt r- r|C
+10,0,.4|via Battisti 2|4|v r- rt r- r|C
+10,.4,1|via Battisti 4|7|a r-*3 r-*1,5 r- r|C
+14|via Carducci 16|6|a r-*4 r- r|C
+9,0,.48|Palazzo di via Battisti 6|9|a r*3,4,5 rt r- r|R2 C l
+9,.48,1|Palazzo di via Battisti 8|11|a r-*0,4,5,6,10 At*0,4,5,6,10 A- r|R C l
+8|Grattacielo di via Battisti 10|7|v r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6 r*0,6|g5
+2|via San Francesco 7|13|r m r- r 2|R L
+=072
+6|via Battisti 14|11|a r rt-p*0,1,2 r-p rp|R C
+5|Palazzo di via Battisti 16|7|a 2 r-*1,2,3,4,5 A*1,5 A*2,3,4 r 2|R2 C l
+4|Palazzo di via Donizetti 1|6|a 2 r-*2 A*2 A r r|R2 C l
+3,0,.5|Palazzo di via Donizetti 3|9|r r r-*0,2,6 A-*2 r- r|R2 C l
+3,.5,1|Palazzo di via Donizetti 5|9|v r r*3,4,5 r- r-*0,8 r|R2 C l
+2|Palazzo di via San Francesco 17|6|v r r r- r-*3 r|R2 C l
+1|via San Francesco 15|5|a rt r- r|R
+0|via San Francesco 13|6|a r- r- r- r|R C
+8,0,.45|via Palestrina 6|5|a r-p*3 r-p r-p r|R
+8,.45,1|via Palestrina 8|7|a!2 r-p*3 r-p r-p r|R
+7|via Palestrina 10-12|13|r!6 r-p rt-p r-p r|R
+=073
+7|Palazzo di via Battisti 18|13|v r r-*0,5,6,7,8 rt*0,2,10 2 r|R2 C l
+6|Palazzo di via Zanetti 7|9|v r r-*8 rt*0,8 r r|R2 C l
+8|Palazzo di via Donizetti 2|9|v r r-*0 rt*0,8 r r|R2 C l
+2|Tempio israelitico, portico|6|p A|R C g6
+3|Tempio israelitico, portico|4|p A|R C g6
+=074
+8|Palazzo di via Battisti 20|11|a r*0,10 r-*4,5,6 r-p r|R2 C l
+9|Palazzo di via Zanetti|9|a r r- r-p r|R2 C l
+7,0,.38|via Battisti 22|9|a r- rt r- r|R C
+7,.38,.64|via Battisti 24|6|a r*2,3 r-p*0,5 r-p rp|R C
+7,.64,1|via Battisti 26|9|v r-*4 rt-p*1,7 r-p rp|R2 C
+6,0,.55|via Rismondo 13|8|v r-p rt-p r-p rp|R2 C
+6,.55,1|Palazzo di via Rismondo 11|6|r 2 A*1 A A*4 2|R2 C
+5|via Rismondo 9|5|r r- r-b r-b r|R2 C
+4|via Rismondo 7|7|a r- r- r r|R
+3|via San Francesco 25|9|a r- r- r r|R
+2,0,.5|via San Francesco 23|7|a r- r- r|R2
+2,.5,1|via San Francesco 21|7|v r*b r*b r*b r*b r*b|
+1|piazza Giotti 6|5|v r*b r*b r*b r*b r*b r*b r*b|
+0|piazza Giotti 6|5|v r*b r*b r*b r*b r*b r*b r*b|
+11|piazza Giotti 5|6|a r- r|R
+10|piazza Giotti 5|8|a r- r|R
+=075
+12|Palazzo di via Battisti 1|10|a r 2*1,4,7 A A 2|R C
+11|Palazzo di largo Barriera|3|a r 2*b 2 A 3|R C
+10|Palazzo di viale XX Settembre 2|10|a r 2*1,4,7 A A 2|R C
+0|via Battisti 3|9|v r- r-*1,7 r- r- r|C
+1|via Battisti 5|3|v!1 r-*1 r-*1 r-p r|R
+2|via Battisti 7|6|v r*1 r- A r- A r|
+3,.5,1|via Battisti 9|4|v r- r- r|
+3,0,.5|via Battisti 11|3|v r-*1 r r|
+4|via Battisti 13|11|v r- r- r r|
+5|via Xidias|12|a r- r- r|R
+6|viale XX Settembre 16|11|a rt*5 r- r|R
+7|viale XX Settembre 14|10|v r-*4 r- r- r|
+9|viale XX Settembre 12|9|v r-p*3,4 r-p rp m|
+=076
+0|Palazzo di via Battisti 15|9|v r r r r r|L g4.5
+11|Palazzo di via Xidias|9|v r r r r r|L g4.5
+1|Palazzo di via Battisti 17|7|a r rt+3:A|R C B
+2|via Battisti 19-21|9|v r- r- r- r- r|
+3,0,.42|via Battisti 25|5|a rp rt-p*2 r-p rp|R2 C
+3,.42,1|via Battisti 23|7|v r r- r- r r|R2
+4,.62,1|via Polonio 1|6|a rp rt-p r-p rp|R2 C
+4,.2,.62|via Polonio 3|7|a m r-p*3 r-p r-p rp|R2 C
+4,0,.2|via Polonio 5|3|v 2 2 r*0,2 2*1 2*b|
+6|via Polonio 7|8|r!6 r- r- r r|
+7,.55,1|viale XX Settembre 24|9|r!4 r-*4 r-*4 r r|
+7,0,.55|viale XX Settembre 22|10|a r-*2,7 r-*4,5 r- r|R2 C
+8|Teatro di viale XX Settembre 20|10|v r r r r r|L g6
+9|viale XX Settembre 18|9|a r-*4 r- r|R
+10|via Xidias|5|a r- r- r|R
+=077
+0|Scuola di via Battisti 27|16|r rt r- r|R C
+1,.6,1|via Gatteri 1|6|r rt r- r|R C
+1,0,.6|via Gatteri 3|9|r r- r- 2|C l
+2|Scuola di via Giotto 2/1|14|r!7 r- r- 2|C l
+3,.4,1|via Polonio 6|10|r r- r- 2|C l
+3,0,.4|via Polonio 2-4|7|r r- r- r|R C
+=078
+4|Scuola di viale XX Settembre 26|13|r!6 rt r|R C
+3|Scuola di via Gatteri|8|r rt r|R C
+5|Scuola di via Polonio|4|r rt r|R C
+1|Scuola di via Giotto 1|9|r rt r|R C
+=079
+1|Palazzo di via Battisti 31|9|a r At*4 r- r- r|R2 C
+2|Palazzo di via Rossetti 1|6|a r At*2,3 r- r- r|R2 C
+0|via Battisti 29|5|v r-p*2 rp r|
+3,.48,1|via Rossetti 3|6|a r r-*5 r- r- r|R2 C
+3,0,.48|via Rossetti 5|6|a r r- r- r- r|R2 C
+4|via Giotto 4|5|r r r- r- r|R2 C
+5|via Giotto 2|10|r r- r- r|
+6,.68,1|via Gatteri 4|6|r r-*2 r- r|
+6,0,.68|via Gatteri 2|13|v m r r|
+=080
+6|via Gatteri 6|7|ra r- r-|R L C
+0|via Giotto 3|5|ra r- r-|R C
+5|viale XX Settembre 28|5|v r-*0 r-*0|R L C
+4|viale XX Settembre 30|7|v 2 r*3,4,5,6 r*3,4,5,6 r*3,4,5,6 r*3,4,5,6 r*3,4,5,6 r*3,4,5,6|g5
+3|via Rossetti 7|15|v 2 r*4,5,6,7,8 r*4,5,6,7,8 r*4,5,6,7,8 r*4,5,6,7,8 r*4,5,6,7,8 r*4,5,6,7,8|g5
+=096
+3|viale XX Settembre 11|6|v r-p*1,2,3 r-p r|
+2|viale XX Settembre 9|6|v rp r-*1 r- r- r|
+1|viale XX Settembre 7|4|v r- rp rp r|
+0,0,.55|via del Toro 2|6|v r- r-p r-p rp|
+0,.55,1|via del Toro 4|5|v 2 r 2 r 2|L
+12|via del Toro 6|5|v rp m|
+11|via del Toro 8|5|a rp rt-p*4 r-p rp|R2 C l
+10|via Crispi 10|5|a rp rt-p*0 r-p rp|R2 C l
+9|via Crispi 12|4|v r-p rp rp|
+8|via Crispi 14|5|v r*b r*b r*b r*b r*b|L
+7|via Crispi 16|4|a r-p rp*3 Ap rp|R2 C
+6|via Nordio 7|5|a r-p rp*0 Ap rp|R2 C
+5,0,.6|via Nordio 5|5|ar r- r|R
+5,.6,1|via Nordio 3|4|v r-p rp rp|
+4|via Nordio 1|7|a r-p r-p r|
+=135
+0|Palazzo di piazza della Borsa 13|3|v 2*0,1 A r 2|R2 C
+8|Palazzo di piazza della Borsa 13|3|v 2 A r 2|R2 C
+7,0,.27|piazza della Borsa 12|3|a r-*1 r r|R L C
+7,.27,.62|piazza della Borsa 11|5|v rtb r- r- r|
+7,.62,1|piazza della Borsa 10|4|a Ab Ab A A|C L
+6|piazza della Borsa 9|11|r!5 ro*4,5,6 r|R2 C
+5|via Roma 2|5|r ro*2 r|R2 C
+2,.6,1|via San Nicolò 9|9|r r- r- r|
+=097
+0|via Nordio 2|5|v A-p A-p A-p r|l
+1|viale XX Settembre 13|4|a A-p*1,2 A-p A-p r|l
+2|viale XX Settembre 15|3|v r r r|
+3|viale XX Settembre 17|5|v rp rp rp|
+4|viale XX Settembre 19|5|a r-p*2 rt-p*2 r-p r|C
+5,0,.42|via Timeus 3|9|v 2 r r r|
+5,.42,1|via Timeus 1|10|a r-p rt-p*5 r-p rp|R C
+6|via Crispi 24|4|v 2 r r r|
+7,.35,1|via Crispi 20|9|a rt-p r-p r-p|R C
+7,0,.35|via Crispi 18|5|a r-p r-p rp|R C
+8|via Nordio 8|4|a r-p r-p rp|R C
+9|via Nordio 6|4|v r-p r-p rp|
+10|via Nordio 4|4|v r-p rp rp|
+=098
+0,.5,1|viale XX Settembre 21|5|v r- r-*2 r- r|
+11,0,.28|via Timeus|4|v r- r- r- r|
+11,.28,1|via Timeus 2-4|12|a r-p*5 r- rp|R
+10|via Timeus 6|4|v r-*0 rp*0 r|
+9,.35,1|via Crispi 28|4|a r-p r-p r|
+9,0,.35|via Crispi 26|3|v rp*0 rp r|
+8|via Crispi 30|3|v r*b r*b r*b r*b r*b r*b|
+7|via Crispi 34|5|a r-p*2 r-p r-p rp|
+6|via Crispi 36|6|v rp r-p rp|R
+5,0,.5|via Paduina 7|6|v rp r-p rp|R
+5,.5,1|via Paduina 5|5|v r-p*1 rp*1,3 r-p*1 r|R
+4|via Paduina 3|4|a A-p rp r|
+3|via Paduina 1|5|a A-p rp r m|
+2|viale XX Settembre 27|3|a A-p*1 rp r m|
+=099
+2|viale XX Settembre 33|8|v r-p*1,5 rt-p*5 r-p r|
+1|viale XX Settembre 31|3|v r-b r r|
+0|viale XX Settembre 29|5|v r-p r-p rp|R
+3,.58,1|via Brunner 1|7|v r-p rt-p r-p r|
+3,0,.58|via Brunner 3|9|r r-p r-p r|R
+4|via Brunner 5|4|v r*2 r- r-|R
+5|via Crispi 40|8|r r*5 r- r-|R C
+6|via Crispi 38|7|r!1 r- r- m|
+7,.42,1|via Paduina 4|10|r!4 r- r- m|
+7,0,.42|via Paduina 2|8|r r-p r-p rp|R2
+=100
+1|Palazzo di viale XX Settembre 35|11|v 2 r*0,3,7,10 r r-*0,10 r A|R L C
+0|Palazzo di via Brunner 2|7|v 2 r*0,3,5 r r-*0 r A|R L C
+2|Palazzo di via Gatteri 5|7|v 2 r*1,3,6 r r-*6 r A|R L C
+8|Palazzo di via Brunner 4|5|v 2 2*0,1,3,4 rt r*1,2,3 r r|C
+3|Palazzo di via Gatteri 7|5|v 2 2*0,1,3,4 rt*2 r*1,2,3 r r|C
+7|Palazzo di via Brunner 6|5|r rp rt-p*3,4 r-p r-p rp|R2 C
+6|Palazzo di via Crispi 42|7|r rp rt-p*0,1 r-p r-p rp|R2 C
+5|Palazzo di via Crispi 44|7|a r Ab*0,6+0,6:2 r-+0,6:2 r+0,6:2 r|R2 C
+4|Palazzo di via Gatteri 9|5|a r Ab*0,4+0,4:2 r-+0,4:2 r+0,4:2 r|R2 C
+=101
+0,.45,1|viale XX Settembre 37|7|a r-*3 r- r- r|R l
+0,0,.45|viale XX Settembre 39|6|a r-*3 r-*3 r- r|R l
+1|via Rossetti 9|6|a r- r- r- r|R l
+2|Palazzo di via Rossetti 11|4|a 2 A*1,2 A r 2|R2 C
+3|via Rossetti 13|7|r!3 ro-p r-p rp|R2
+4|via Crispi 52|4|r r-p r-p rp|R
+5|via Crispi 50|7|r rp r-p r-p rp|R2 C
+6|via Crispi 46|5|v r*0,4 r*0,4 r*0,4 r*0,4 r*0,4 r*0,4|g4
+7|via Crispi 46|4|p r r r r r r|g4
+8|via Gatteri 12|4|v r*0,3 r*0,3 r*0,3 r*0,3 r*0,3 r*0,3|g4
+9,.55,1|via Gatteri 10|6|a rp rt-p*3 r-p rp|R C
+9,0,.55|via Gatteri 8|9|r!4 r- r- r- r|R l
+=102
+5,0,.48|Palazzo di via Carducci 22|7|a r r-*3,6 r-*6 r-*6 r|R2 C l
+0,.6,1|Palazzo di via Crispi 1|8|a r r-*7 r-*7 r-*7 r|R2 C l
+0,0,.33|via Crispi 5|7|r!3 r-*3 r- r- r|
+1,.35,1|via San Zaccaria 1|8|r r- r- r- r|
+5,.48,1|Palazzo di via Carducci 24|7|a r r-*2,3,4 A A A|R2 C L
+4|largo Santorio 5|4|v r r-p*2 r-p rp|
+3,0,.4|largo Santorio 5|9|v r r-p*4 r-p rp|
+3,.4,.7|Palazzo di via Ginnastica 2|6|v r-*0,5 A*1,2,3,4 A*0,5 r-|R2 C
+3,.7,1|via Ginnastica 4|5|v r-p*2 r-p rp|
+2|via San Zaccaria 5|8|r r-p r-p r|
+1,0,.35|via San Zaccaria 3|5|ar rt*2 r- r- r|R
+=103
+0|via Crispi 7|9|v r- r-|R
+5,0,.25|via San Zaccaria 2|5|v r- r-|R
+5,.25,.55|Palazzo di via San Zaccaria 4|6|a r A-*3 m|R2 C l
+5,.55,1|Palazzo di via San Zaccaria 6|10|a At A|R C
+4,0,.5|Palazzo di via Ginnastica 6|4|a At*2 A|R C
+4,.5,1|via Ginnastica 8|5|v r- r-p r|
+3,0,.45|via del Toro 9|5|v r- r-p r|
+3,.45,1|via del Toro 7|6|v r-p r-p r|
+2|via del Toro 5|5|a r-p*3 r-p r-p rp|R
+1|via del Toro 3|4|v r- r-|R
+=104
+0,0,.5|via del Toro 10|5|a r-p*3 r-p rp|
+0,.5,1|via del Toro 12|5|v r-p r-p r-p r|
+8|via del Toro 14|4|r r- r- r r|R
+7|via del Toro 16|5|v r-p rp|
+6|via Ginnastica 10|3|v r-p rp|
+5,0,.35|via Ginnastica 12|4|v r-p*2 r-p r-p r|
+5,.35,1|Palazzo di via Ginnastica 14|9|r 2 r 2|R C
+4,0,.6|Palazzo di via Nordio 11|6|r 2 r 2|R C
+4,.6,1|via Nordio 9|4|r r-p r-p r|R
+=105
+1,0,.2|via Crispi 19|4|v r- r- r|
+1,.2,.5|via Crispi 17|7|a r-p r-p rp|
+1,.5,.75|via Crispi 15|6|v r-p r-p rp|
+1,.75,1|via Crispi 13|5|v r- r- m|
+0,0,.45|via Nordio 10|8|v r- r- m|
+2,.55,1|via Timeus 5|6|v r- r- r|
+2,0,.55|via Timeus 7|7|ar r- r r|
+3|via Timeus 9|7|a r-p rp|
+4|via Ginnastica 20|8|ra r-p rp|
+5,0,.5|via Ginnastica 16|4|v r-p r-p rp|
+6|via Nordio 16|5|v r-p r-p rp|
+5,.5,1|via Ginnastica 18|5|a r-p rp rp r|
+=106
+0|via Timeus 8|5|a r-p r-p rp|
+1|via Crispi 21|4|v r-p r-p rp|
+2,.55,1|via Crispi 23|5|v r r r r|
+2,0,.55|via Crispi 25-27|7|r r-p r-p r-p rp|R
+12|via Timeus 12|4|v r-p rp rp|
+11|Palazzo di via Timeus 14|7|a A-p A-p r-p rp|R C l
+10|Palazzo di via Ginnastica 22|6|a A-p A-p r-p rp|R C l
+9|via Ginnastica 24|4|v 2 r*b r*b r*b r*b|
+8|via Ginnastica 26|4|v r-p r-p rp|
+7,0,.4|via Ginnastica 28|4|v r-p r-p rp|
+7,.4,1|via Ginnastica 30|5|a r-*2 r-p r-p r|
+6|via Paduina 15|4|v r-p r-p r-p r|
+=107
+1,.5,1|via Crispi 31|7|a r-p r-p r-p rp|R2 C
+1,0,.5|via Crispi 33|7|a rp r-p r-p rp|R2 C
+0|via Paduina 6|7|a r-p r-p r-p rp|R2 C
+7|via Paduina 6/1|4|v r*0,1 r*0,1 r*0,1 r*0,1 r*0,1 r*0,1|g4
+6|via Paduina 6/2|5|v r r*3,4 r*3,4 r*3,4 r*3,4 r*3,4|g4
+5|via Ginnastica 32|7|v r r*4,5,6 r*4,5,6 r*4,5,6 r*4,5,6 r*4,5,6|g4
+2,.7,1|via Brunner 7|4|r r-p r-p r-p rp|R2 C
+2,.35,.7|via Brunner 9|5|r r-p rt-p r-p rp|R2 C
+2,0,.35|via Brunner 11|4|r rp rt-p r-p rp|R2
+3|via Brunner 13|5|a r- r|R
+4,.5,1|via Ginnastica 36|5|a r- r|R
+=108
+6|via Brunner 10|5|a r- r- r- r|R2 C l
+5|via Ginnastica 38|7|a r-*3 r- r- r|R2 C l
+3,.4,1|via Gatteri 13|8|r!5 r-p*3 r-p r-p rp|R
+=109
+1,.5,1|via Crispi 41|7|a r-p*3 r-p rp|R L
+1,0,.5|via Crispi 43|7|a r-p r-p rp|R
+0,0,.45|via Gatteri 14|4|a r-p r-p rp|R
+2|via Crispi 45|6|r rp r-p r-p r-p rp|R2 C
+3,.65,1|via Rossetti 15|6|r rp r-p r-p*2 r-p rp|R2 C
+3,.38,.65|via Rossetti 17|5|r r-p r-p*2 r-p r-p rp|R
+3,0,.38|via Rossetti 19|8|r r-*4,7 r- r- r|R C
+4,.5,1|via Ginnastica 52|6|r r-*0 r-*2 r- r|R C
+4,0,.5|via Ginnastica 50|7|a r-p A-p*3 rp rp|R
+=110
+7|Palazzo di largo Santorio|2|v 2b r-*1 r-*1 r|R C l
+0|via Ginnastica 1|12|a rt*0,5 r- r- m|R C
+6|via Tarabocchia 2|12|a rt*5 r- r- m|R C
+5|via Tarabocchia 4|7|r!2 r- r-*5 r- r|R
+4|Palazzo di via Slataper 2|4|a r rt- r- rp|R2 C
+3,0,.5|Palazzo di via del Toro 13|5|a r rt- r- rp|R2 C
+3,.5,1|via del Toro 11|5|a A-p A-p r-p rp|R
+2|via Ginnastica 5|4|a A-p*2 A-p r-p rp|R
+1|via Ginnastica 3|5|v r-p r-p rp|
+=111
+0|via Ginnastica 7|4|a r- r-p r-p r|R2 l
+5|via del Toro 18|8|a r- r-p r-p r|R2 l
+4|via Slataper 4|4|a r- r-p r-p r|R2 l
+1,.3,1|Palazzo di via Ginnastica 9|8|a r-*4 rt r- r|R2 C
+3,0,.62|Palazzo di via Slataper 6|7|a r-p*3 rt-p r-p rp|R2 C
+1,0,.3|Palazzo di via Nordio 15|3|r A-+1:3 A- r|R C l
+3,.62,1|Palazzo di via Slataper 8|4|r!1 A- A- r|R C l
+2|Palazzo di via Nordio 15|8|r!4 A-+3,4:3 A-+3,4:2 r|R C l
+=112
+0|Palazzo di via Nordio 18|5|v 3|g5
+1|via Ginnastica 11|4|v 3|g5
+2,.65,1|via Ginnastica 13|4|v r-p r-p rp|
+2,0,.65|via Ginnastica 15|8|r r-p r-p r|
+3,.5,1|via Timeus 11|4|r r-p r-p r|
+3,0,.5|via Timeus 13|4|r r- r- r|
+4|via Slataper 12|8|v r- r- r|
+5|Palazzo di via Slataper 10|7|a r-p r-p rt-p r-p r|R2 C l
+6|Palazzo di via Nordio 20|4|a r-p*3 r-p rt-p r-p r|R2 C l
+=113
+6|Palazzo di via Timeus 16|9|a r-p rt-p*8 r-p r-p r|R2 C l
+0|Palazzo di via Ginnastica 17|4|a r-p*1 r-p r-p r-p r|R2 C l
+5|Palazzo di via Slataper 14|4|a r-p*0 r-p r-p r-p r|R2 C l
+1,0,.22|via Ginnastica 29|3|r r-p r-p r|
+1,.22,.4|via Ginnastica 25-27|4|r rp rp rp|
+1,.4,.57|via Ginnastica 23|4|v rt r- r|
+1,.57,.8|via Ginnastica 21|5|a r-p r-p*2 r-p r|
+1,.8,1|via Ginnastica 19|3|v rp rp*b rp|
+2,0,.5|via Paduina 19|4|r r- r- r|
+2,.5,1|via Paduina 17|5|r r-p r-p r|
+3|via Slataper 26|4|r r- r- r|
+4,0,.55|via Slataper 16-18|5|v r*b r*b r*b r*b r*b r*b r*b|g4
+4,.55,1|via Slataper 22|5|v r*0,2,4 r*0,2,4 r*0,2,4 r*0,2,4 r*0,2,4 r*0,2,4 r*0,2,4|g4
+=114
+0|Palazzo di via Ginnastica 31|15|r r ro*6,7,8 r- r|R C L
+1|Palazzo di via Brunner 15|8|r r ro*4 r- r|R C l
+2|Palazzo di via Slataper 28|15|r r ro*7 r- r|R C l
+3|Palazzo di via Paduina 8|8|r r ro*4 r- r|R C l
+=115
+0|via Brunner 12|5|a r- r-p r-p r-p r|R C l
+1|via Ginnastica 33|6|a r- r-p r-p r-p r|R C l
+2|via Ginnastica 35|7|a r-p r-p r-p r-p r|R C l
+3|via Ginnastica 37|5|a r-p r-p*2 rp|R
+4|via Gatteri 15|5|a r-p r-p rp|R
+5|via Gatteri 17|6|v r- rt r- r|R
+7|Palazzo di via Gatteri 23|6|a 2 A*2 A-*2 r r|R2 C
+8|via Gatteri 25|3|a rp|R C
+9|via Stuparich 8|5|a rp|R C
+10|Palazzo di via Stuparich 6|3|r 2 A*1 r- r r|R2 C
+11|Palazzo di via Stuparich 4|12|r r r-*3,8 r-*3,8 r-*3,8 r|R2 C
+12|Palazzo di via Stuparich 2|4|v 3 r*2 r*2 r r|C
+13|Palazzo di via Brunner 14|7|v 3 r*1 r r r|C
+=116
+0|via Gatteri 22|7|r r-p r-p r-p rp|
+2|via Ginnastica 39|4|r r-p r-p r-p rp|
+3|via Ginnastica 41|5|a r-p rt-p*2 r-p rp|R2 C
+4,.5,1|via Ginnastica 43|8|a r-p rt-p r-p r-p rp|R2 C
+4,0,.5|via Ginnastica 45|7|v r-p r-p rt-p r-p rp|R
+5|via Rossetti 21|5|v r-p r-p rt-p r-p rp|R
+6|via Rossetti 23|8|v r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7|g4
+7|via Rossetti 23/1|3|v r*1,2 r*1,2 r*1,2 r*1,2 r*1,2 r*1,2 r*1,2|g4
+8|via Stuparich 18|9|v r*0,4,8 r*0,4,8 r*0,4,8 r*0,4,8 r*0,4,8 r*0,4,8 r*0,4,8|g4
+10|via Stuparich 14|5|r r-p ro-p r-p rp|R2 C
+9|via Stuparich 16|5|r r-p ro-p r-p rp|R2 C
+=117
+0,.75,1|via Gatteri 30|4|v r- r- r- r- r|R2
+10,0,.5|via Gatteri 30|6|r r- r- r- r- r|R2
+10,.5,1|via Gatteri 32|6|r r-p rt-p r-p rp|R2
+9|via Gatteri 32|5|r r-p rt-p r-p rp|R2
+0,.42,.75|via Stuparich 7|5|r r-p rt-p r-p rp|R2
+0,0,.42|via Stuparich 9|7|a r-p r-p r-p rp|R
+1|via Canova 1|4|r r-p r-p rp|R
+8|via Palladio 2|6|r r-p rt-p*3 r-p rp|R2 C
+=118
+9|Palazzo di via Canova 2-4|10|r r r*2,4,6 r*2,4,6 r*2,4,6 r|R2 C
+0|Palazzo di via Stuparich 11|5|r r r*2 r*2 r*2 r|R2 C
+1|Palazzo di via Stuparich 11|3|v r r*1 r*1 r r|C
+2|Palazzo di via Rossetti 27|2|v 3 3 3 r r|C
+3|Palazzo di via Rossetti 27|6|v r*1,4 r*1,4 r*1,4 r r|C
+4|Palazzo di via Rossetti 27|3|a r*1 r*1 r*1 r r|C
+5|Palazzo di via Palladio 8|4|a r*1 r*1 r*1 r r|C
+6|Palazzo di via Palladio 8|5|a r*b r*1,3 r*1,3 r r|C
+7|Palazzo di via Palladio 6|3|r r r*1 r*1 r r|R2 C
+8|Palazzo di via Palladio 6|4|r r r*0 r*0 r*0 r|R2 C
+=119
+0|via Gatteri 34|7|v r-p r-p r-p r|
+1|via Palladio 1|5|v r-p r-p r-p r|
+2|via Palladio 1|5|v r r r r r|
+3|via Palladio 3|8|v r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7 r*4,5,6,7|g4
+4|via Canova 3|9|v r*3,4,5 r*3,4,5 r*3,4,5 r*3,4,5 r*3,4,5 r*3,4,5 r*3,4,5|g4
+6|via Buonarroti 4|7|v 3*2,3,4 3*2,3,4 3*2,3,4 3*2,3,4 3*2,3,4 3*2,3,4|g5
+7|via Buonarroti 2|8|v r*1,2,5,6 r*1,2,5,6 r*1,2,5,6 r*1,2,5,6 r*1,2,5,6 r*1,2,5,6|g5
+8|via Gatteri 36|5|v r*1,2,3 r*1,2,3 r*1,2,3 r*1,2,3 r*1,2,3 r*1,2,3|g5
+=120
+9|via Canova 6-8|10|v r*1,2,4,5,7,8 r*1,2,4,5,7,8 r*1,2,4,5,7,8 r*1,2,4,5,7,8 r*1,2,4,5,7,8|g4
+8|via Buonarroti 4|2|v r r r r r|g4
+7|via Buonarroti 6|5|v r*0,3 r*0,3 r*0,3 r*0,3|g4
+6|via Buonarroti 8|5|v r*2 r*2 r*2 r*2 r|C
+5|via Rossetti 31|1|v 3 3 3 3 3|
+4|via Rossetti 31|6|v r*3 r*3 r*3 r r|C
+3|via Rossetti 29|1|v 3 3 3 3 3|
+2|via Palladio 5|4|v r*2 r*2 r*2 r*2 r|C
+1|via Palladio 3|5|v r*0,3 r*0,3 r*0,3 r*0,3|g4
+=121
+4|Palazzo di via della Pietà 6|4|r r-p r-*1 r-p r r|R2 C L
+5|Palazzo di via della Pietà 6|7|r r-p r-*3 r-p r r|R2 C
+6|via della Pietà 4|8|r r-p r-p r-p rp|R2 C
+7|via Gatteri 40|5|a r- r-*2 r- r|R C l
+8|via Gatteri 38|6|a r- r-*3 r|
+0|via Gatteri 38|5|r r- r- r|
+1|via Buonarroti 1|4|r!0 r-p rp|
+2|via Buonarroti 3|8|v r*6,7 r*0,6,7 r*0,6,7 r*0,6,7|g4
+3|via Canova 7-9|5|v r*0,1,3,4 r*0,1,3,4 r*0,1,3,4 r*0,1,3,4|g4
+=122
+2|via Buonarroti 11|6|v r-p r-p r-p rp|
+1|via Buonarroti 9|3|a r-*1 r-p rp|R2
+0,0,.4|via Buonarroti 7|4|v r r r|g4
+0,.4,1|via Buonarroti 5|5|r!2 rt-p rp|R C
+3|via Rossetti 33-35|8|v r-p r-p r-p rp|
+7,0,.5|via Canova 10|5|v r-p rt-p rp|R2 C
+7,.5,1|via Canova 12|5|r r-p rt-p rp|R2 C
+6|via della Pietà 8|5|r!2 r-p rt-p rp|R2 C
+=124
+0|Palazzo di via delle Erbette 2|5|r r rt-p r-p rp|R
+1|Palazzo di via Tarabocchia 3|8|v r rt-p r-p rp|R
+2|Palazzo di via Tarabocchia 5|13|v r-p*5,6,7 r-p r-p rp|C
+3|Palazzo di via della Maiolica 16|7|v r-p r-p r-p rp|C
+4|Palazzo di via della Sorgente 8|12|a r-p r-p r-p rp|R C
+5|via della Sorgente 6|6|r r r-p r-p rp|R
+=125
+0,.5,1|via Slataper 1|7|a r- r- r|g5
+0,0,.5|via Slataper 3|6|a r-p r-p rp|g5
+1|via Slataper 5|3|v r r r r r r r|g4
+2|Piazza dell'Ospitale, casa d'angolo con via Slataper|11|v rb r*0,1,3,4,6,7,9 r*0,1,3,4,6,7,9 r*0,1,3,4,6,7,9 r*0,1,3,4,6,7,9 r*0,1,3,4,6,7,9 r*0,1,3,4,6,7,9|g4
+3|via Tarabocchia 10|5|v rb r*1,2,3 r*1,2,3 r*1,2,3 r*1,2,3 r*1,2,3 r*1,2,3|g4
+4,.5,1|via Tarabocchia 8|6|a r- r-p rp|g5
+4,0,.5|via Tarabocchia 6|7|a r- r- r|g5
+=126
+0|Palazzo di via Carducci 32-34|12|a A- A- A- r|R C
+4|Palazzo di via della Sorgente 1|9|a A- A- A- r|R C
+9|Palazzo di via della Sorgente 3|5|a r- r- r- r|R C
+22|via Carducci 36|1|v r|
+21|Mercato coperto di via Carducci|5|v 3|g4
+20|Mercato coperto di via Carducci|9|s 3|g4.5
+3|Palazzo di via Carducci 28|5|v rp r-p rp m|
+5|Palazzo di Largo Santorio 1|5|v rp r-p rp m|
+1,0,.75|Palazzo di via Carducci 30|5|a r r- A- r m|R2 C
+1,.75,1|Palazzo di via Carducci 30|1|a 3 3b 3 3 3|R2 C l
+2,0,.25|Palazzo di via Carducci 30|1|a 3 3b 3 3 3|R2 C l
+2,.25,1|Palazzo di via della Sorgente 2|5|a r r- A- r m|R2 C
+6,.62,1|Largo Santorio 2|4|v rp r-p r-p rp|
+6,0,.62|via Tarabocchia 1|7|a r- r- r|g5 C
+7|via Tarabocchia 1|4|v r- r- r|g5 C
+8|via delle Erbette 3|4|v r|
+=127
+11|Palazzo di Largo Barriera Vecchia 1-2|7|v r r r r r r|g4
+10|Palazzo di Largo Barriera Vecchia 2|2|v r r r r r|g4
+12|Palazzo di Largo Barriera Vecchia 1|5|v r r r r r|g4
+13|via della Maiolica 3|4|v r*0 r*1,2 r*0,3 r|g4
+14|via della Maiolica 5-7|10|r r r r|L
+15|via della Maiolica 13|2|a r-p r-p rp|R
+0|via della Maiolica 13|7|a r-p r-p*3 rp|R C
+1|via della Maiolica 15|3|a Ap rp r|R
+2,.65,1|via della Maiolica 15|5|a Ap rp r|R
+=128
+1|Palazzo di via San Maurizio 15|10|v r- r- r|R C
+2,.45,1|Palazzo di via San Maurizio 15|7|v r- r- r|R C
+0|via San Maurizio 13|7|v r r|g5
+10,0,.32|via San Maurizio 11|8|v r-p rp m|
+10,.32,.6|via San Maurizio 9|7|a r r m|
+10,.6,.8|via San Maurizio 7|4|v r-p rp m|
+10,.8,1|via San Maurizio 5|4|v r-p r-p m|
+=129
+0,.72,1|via Foschiatti 4|5|v r-p r-p rp m|
+0,0,.72|via della Fonderia 1-5|12|v r-p r-p rp m|
+7|via Foschiatti 4|8|v r-*0 r-p r-p m|
+6,0,.4|via Foschiatti 4|5|v r-p r-p r-p m|
+6,.4,1|via Foschiatti 6|7|v r-p r-p r-p m|
+5,0,.42|Piazza dell'Ospitale 8|5|v r- r- r- r|
+5,.42,1|Piazza dell'Ospitale 7|7|a r-p*2,4 r-p r-p rp|
+1|Piazza dell'Ospitale 5-6|5|v r r r r r r r|g4
+2|Piazza dell'Ospitale 5-6|2|v rb rb rb rb rb rb rb|g4
+3|Piazza dell'Ospitale 5-6|3|v r*1 r*1 r*1 r*1 r*1 r*1 r*1|g4
+4|Piazza dell'Ospitale 5-6|2|v rb rb rb rb rb rb rb|g4
+=002
+5,0,.33|Palazzo di viale Miramare 31|7|v r r-*0,3,6 r- r r|R C l
+5,.33,.65|Palazzo di viale Miramare 29|7|v rp r-p r-p rp m|R C
+5,.65,1|Palazzo di viale Miramare 27|7|a r r- r- r m|R C
+0|Palazzo di via Somma 1|7|v r r-*6 r- r r|R C l
+1|via Somma 3|6|r rp r-p r-p rp m|R2
+2,.76,1|via Boccaccio 20|4|r rp r-p r-p rp m|R2
+2,.5,.76|via Boccaccio 18|6|r r-p r-p r-p rp m|R2
+2,.25,.5|via Boccaccio 16|6|r r-p r-p r-p rp m|R2
+2,0,.25|via Boccaccio 14|5|r rp r-p r-p rp m|R
+3|via Boccaccio 14|5|v rp r-p r-p rp m|R
+4|Palazzo di via Leopardi 2|8|r rp r-p r-p rp m|R C
+=003
+5|Palazzo di via Leopardi, angolo Tor San Piero|7|r r rt-*0,6 A- r- m|R C l
+4|Palazzo di via Tor San Piero, angolo Leopardi|6|r r rt-*0 A- r- m|R C l
+6|Palazzo di via Boccaccio 29, angolo Leopardi|6|r r rt-*5 A- r- m|R C l
+3|Palazzo di via Tor San Piero 12-14|13|r r- r r- r m|C
+7|via Boccaccio 29|3|r r- r r- r m|C
+0|via Boccaccio 29|3|r r- r r- r m|C
+1|via Boccaccio 29|4|r r- r r- r m|C
+2|Palazzo di via Boccaccio 29|6|r r- r r- r m|C
+=004
+8|Palazzo di viale Miramare 23|8|a A-b r r-*2,3,4,5 r|R C l
+7|Palazzo di viale Miramare 23, angolo Gazzoletti|7|a A-b r r-*2,3,4 r|R C l
+6|Palazzo di via Gazzoletti 2|6|2 A 2 Ab r|L
+5|Palazzo di via Gazzoletti 2|2|2 A 2 Ab r|L
+0|Palazzo di viale Miramare 25|6|r r- r*0,5 A*0,5 r|R C
+1,.55,1|Palazzo di viale Miramare 25|4|r r-*1,2 r*1,2 Ab r|R C
+1,0,.55|via Leopardi 1|5|r!2 r-pb r-p*0,2,4 r-pb Ap|R
+2|via Boccaccio 12|4|r rp r-p r-p Ap|R
+3|via Boccaccio 12|6|r rp r-p r-p Ap|R
+=126
+10,0,.6|via della Sorgente 9|8|a r-p r-p r-p r|R
+10,.6,1|via della Sorgente 7|5|v r r r r|
+11|via della Maiolica 14|7|a r-p r-p r-p r|R
+16|Mercato coperto, lato via della Maiolica|10|s 3|g4.5
+=127
+2,0,.65|via della Maiolica 17|7|r Ap rp|R C
+3|via Tarabocchia 7|6|r Ap rp|R C
+4|via Tarabocchia 9|6|v r- r|g6 C
+5,.42,1|via San Maurizio 16|8|v r- r|g6 C
+5,0,.42|via San Maurizio 14|6|v r-p r-p m|
+6|via San Maurizio 6-8|9|v r r r|
+7|via San Maurizio 6-8|4|v r r r|
+8|via San Maurizio 6-8|9|v r r r|
+9,0,.6|via San Maurizio 2|11|v r r r r r r|g4
+9,.6,1|via San Maurizio 4|7|v r r r r r r|g4
+=005
+2|via Leopardi 3-5|4|v r*0,1 r*0,1 r*0,1 r*0,1 r*0,1 r*0,1 r*0,1|g3.5
+3|via Leopardi 3-5|3|v r*2 r*2 r*2 r*2 r*2 r*2 r*2|g3.5
+1|via Leopardi 3-5|4|v r*2,3 r*2,3 r*2,3 r*2,3 r*2,3 r*2,3|g3.5
+0|via Boccaccio 27|6|v r*0,1,4,5 r*0,1,4,5 r*0,1,4,5 r*0,1,4,5 r*0,1,4,5|g3.5
+8,0,.5|via Boccaccio 25|7|a rp rt-p*3 r-p r-p Ap|R L C
+8,.5,1|Palazzo di via Boccaccio 23|8|r!3 r r-+3,4:A r- r- r|R2 C
+7|Palazzo di via Boccaccio 21|6|r r r-*5 r-*5 r- A|R2 C
+6|Palazzo di via Monti 2|7|r r r-*0,6 r-*3 r- A|R2 C
+5|Palazzo di via Tor San Piero 2|6|r r r-*0 r-*0 r- A|R2 C
+4,0,.3|Palazzo di via Tor San Piero 4|8|a r r-+3,4:A r- r- r|R2 C
+4,.3,.58|via Tor San Piero 6|7|r!3 rp rt-p*3 r-p r-p Ap|R L C
+4,.58,1|via Tor San Piero 8|10|v r*2,3,6,7 r*2,3,6,7 r*2,3,6,7 r*2,3,6,7 r*2,3,6,7 r*2,3,6,7 r*2,3,6,7|g3.5
+=006
+1|via Boccaccio 19|7|a r r*3 r*0,3,6 r*3 r|C
+0|Palazzo di via Boccaccio 17|7|r!3 r-p rt-p*3 r-p r-p rp|R2 C l
+6,0,.45|via Boccaccio 15|9|r!4 rp rt-p r-p rp m|R2
+6,.45,1|Palazzo di via Boccaccio 13|8|r r r-*4 r-*4 r r|R2 C L
+5|Palazzo di via Ariosto 2|10|r r r-*0,4 r-*4 r r|R2 C L
+4,0,.26|Palazzo di via Udine 38|9|v r r- r- r r|R2 C L
+4,.26,.5|via Udine 40|7|r!3 r-p r-p r-p rp|R2 C
+4,.5,.75|via Udine 42|8|r!3 r- r- r- r|R2 C
+4,.75,1|via Udine 44|7|a r r*3 r*3 r*3 r|C
+3|via Monti 1|5|a 2 2 2 r r|C
+2|via Monti 1|5|a r r*4 r*4 r r|C
+=007
+5,0,.5|Palazzo di viale Miramare 19|8|a rt-*0,4 r- r-*0,5 r|R C l
+5,.5,1|Palazzo di viale Miramare 17|8|a rt-*3,7 r- r-*7 r|R C l
+0|Palazzo di via Ariosto 1|7|r rt-*6 r- r-*6 r|R C l
+4|Palazzo di via Tasso 2|7|r rt-*0 r- r-*0 r|R C l
+1|Palazzo di via Ariosto 3|5|r r-p*0 r-p r-p*0 rp|R C l
+2,0,.35|Palazzo di via Boccaccio 4|7|r r-p rt-p r-p rp m|R2 C l
+2,.35,.68|Palazzo di via Boccaccio 6|7|a r-p rt-p r-p rp m|R2 C
+2,.68,1|Palazzo di via Ariosto 3|6|r r-p*5 r-p r-p*5 rp|R C l
+3|Palazzo di via Tasso 4|5|r r-p rt-p r-p rp m|R2 C l
+=008
+0|via Ariosto 5|10|v rp rt-p r-p rp m|R2
+1|via Udine 36|6|a rp rt-p r-p rp m|R2
+2|Palazzo di via Udine 34|5|r r- A- A- A A|R2 C
+3|via Udine 32|6|v rp rt-p r-p rp m|R2
+4|via Udine 32|5|v rp rt-p r-p rp m|R2
+5|Palazzo di via Tasso 6|5|r r r-p r-p rp m|R2 C l
+6,.66,1|Palazzo di via Boccaccio 7|6|r r r-p r-p rp m|R2 C l
+6,.36,.66|via Boccaccio 9|6|r rp rp rp rp rp|
+6,0,.36|via Boccaccio 11|7|r r- r-p r-p rp m|R C L
+=009
+1|Palazzo di via Tasso 3|5|r rp r-p*0,3 r-p*0 r-p rp|R2 C l
+2|Palazzo di via Boccaccio 4|6|r rp r-p*2,5 r-p*2,5 r-p rp|R2 C l
+3,.45,1|Palazzo di via Boccaccio 2|7|r!3 r-p*3 r-p r-p rp|R C
+5,0,.35|viale Miramare 15|6|v r- r- r- r|R
+5,.35,.68|viale Miramare 13|8|a r- A- A- A|
+0|viale Miramare 15|8|r r- r- r- r|R
+=010
+5,0,.35|via Boccaccio 5|7|r r r-p r-p rp m|R2 C
+5,.35,.68|via Boccaccio 3|7|v r-p rt-p r-p rp m|R2 C
+5,.68,1|Palazzo di via Boccaccio 1|6|r r r- r- r m|R2 C L
+4|Palazzo di via Boccaccio 1|5|r r r- r- r m|R2 C L
+0|via Boccaccio 5|5|r r r-p r-p rp m|R2 C
+1|Palazzo di via Udine 30|5|v rp rt-p r-p rp m|R2
+2,.7,1|Palazzo di via Udine 30|6|v rp rt-p r-p rp m|R2
+2,.36,.7|Palazzo di via Udine 28|7|v r- r- r- r- r|R2
+2,0,.36|Palazzo di via Udine 26|8|v r-p r-p r-p r-p m|R2
+3|Palazzo di via Udine 26|3|v r-p r-*1p r-p rp m|R2
+=011
+10|viale Miramare 9|12|v r*1,4,8,10 r*1,4,8,10 r*1,4,8,10 r*1,4,8,10 r*1,4,8,10 r*1,4,8,10 r*1,4,8,10|g4
+9|via degli Stella, testata|2|r r+0:r r r r r r r|
+7|via degli Stella 2|5|v rb rb rb rb rb rb rb|g4
+=012
+18|Palazzina Parisi, viale Miramare 5|9|a A-+0,8:2|C
+5|via Udine 18-20|13|v r-p r-p r-p r|
+17|viale Miramare 3|6|v r r r|g4
+16|viale Miramare 1-3|3|v 2 2 2|g4
+15|viale Miramare 1|3|v r r r|g4
+11|via Pauliana 2|6|r 2 2 2|g4
+=013
+17|Stazione Centrale|7|a A-b+0,6:r|R C B l
+16|Stazione Centrale|5|a|C
+19|Stazione Centrale|5|a|C
+21|Stazione Centrale, lato via Gioia|18|a|C
+14|Stazione Centrale, lato viale Miramare|16|a|C
+=015
+7|Palazzo di piazza della Libertà 7|7|r!3 r r-*2,3,4|R2 C B
+0|Palazzo di piazza della Libertà 7|1|r r 3-b r|R2 C B l
+6|Palazzo di piazza della Libertà 7|1|r r 3-b r|R2 C B l
+1|Palazzo di piazza della Libertà 7|1|r r r- r|R2 C B l
+5|Palazzo di piazza della Libertà 7|1|a r r- r|R2 C B l
+4|Palazzo di piazza della Libertà 7, lato via Tivarnella|8|r r r-|R2 C B
+2|Palazzo di piazza della Libertà 7, lato via Pauliana|8|r!3 r r-|R2 C B
+=016
+3|Palazzo di corso Cavour 6|13|a r r- r- r|R2 C l
+4|Palazzo di corso Cavour 6|9|a r r- r- r|R2 C l
+0|Palazzo di corso Cavour 6, lato mare|8|a r r- r- r|R2 C l
+1|Palazzo di corso Cavour 6, lato piazza della Libertà|7|a r r- r- r|R2 C l
+2|Palazzo di corso Cavour 6, lato piazza della Libertà|3|a r r- r- r|R2 C l
+=019
+9,0,.68|Palazzo di piazza della Libertà 6|8|v r A-*0,7 A- r|R2 C l
+9,.68,1|Palazzo di piazza della Libertà 5|3|a r- r- r m|R C l
+8|Palazzo di piazza della Libertà 5|3|a!1 r-b r-b r- 2|R C B
+7|Palazzo di piazza della Libertà 5|3|a r- r- r m|R C l
+6|Palazzo di piazza della Libertà 5, lato via Sant'Anastasio|10|a!5 r- r- r m|R C l
+5|via Sant'Anastasio 4|3|r!0 r-|R B
+4|Palazzo di via Sant'Anastasio 6|6|r 2 2- r r|R2 C l
+3|Palazzo di via Udine 10|9|r r r- r r|R2 C l
+2|via Udine 12|7|a r- r-p rp m|R2 C
+1,0,.45|via Tivarnella 5|7|a r- r-p rp m|R2 C
+1,.45,1|via Tivarnella 3|8|a r-p r-p r-p rp|R2 C
+0|Palazzo di via Tivarnella 1|6|a r A- A- r|R2 C l
+=020
+1|Palazzo di piazza della Libertà 3|13|v r r-*3 r- r|C
+0|Palazzo di piazza della Libertà 3|4|v r r- r- r|C
+2|Palazzo di piazza della Libertà 3, lato via Cellini|14|a!10 r r-*4,10 r- r|C
+3|Palazzo di via Ghega 2|13|v r r- r- r|C
+=021
+1|Palazzo di piazza della Libertà 4|14|a r-*0,1,12,13 A-*0,1,12,13 r|R C l
+0|Palazzo di piazza della Libertà 4, lato via Cellini|12|a r-*0,1 A-*0,1 r|R C l
+2|Palazzo di via Sant'Anastasio 1|8|a r- A- r|R C l
+12|Palazzo di via Cellini 1|7|v r-*3 r- r- r|C L
+11|Palazzo di via Ghega 4|6|v r-*0,2 r- r*0,2 r|C L
+10|Palazzo di via Ghega 6|10|v r-*6 r|g6 C
+9,0,.6|via Ghega 8|9|v r-*4 r r|
+9,.6,1|via Ghega 10|6|v r r r|
+8|via Ghega 10|5|v r r r|
+7|via de Rittmeyer 4|8|a r-*0 r- r- r|C
+6|via de Rittmeyer 6|6|a r r-*1 r- r|R2 C
+5|via Ghiberti 2|7|a r r-*3 r- r|R2 C
+4|via Ghiberti 4|9|v 3 r*0,4,8 r*0,4,8 r*0,4,8|g4
+3|via Ghiberti 6|6|r r-*2 r- r- r|R2 C
+=022
+0|via Ghiberti 7|9|r r r r|
+1|via Sant'Anastasio 3|10|r r r r|
+2|via Udine 8|6|r r r r|
+3|via Udine 6|6|v r r-*2 r- r|R C
+4,.45,1|via Udine 4|5|v r-*2 r- r- r r|C
+4,0,.45|Palazzo di via Udine 2|5|v r r- r- r r|R C
+5|Palazzo di via de Rittmeyer 8|3|v r r-*1 r- r r|R C
+6,0,.5|via Ghiberti 3|7|r!3 r- r- r- r r|C
+6,.5,1|Palazzo di via Ghiberti 1|8|r r r- r- r r|R C
+7|via Ghiberti 5|6|a 2|R
+=023
+9|Palazzo di via Ghega 12|13|r!6 r A-*6 m|R C l
+0|Palazzo di via Ghega 12, lato via de Rittmeyer|13|v r A- m|R C l
+8|Palazzo di via Ghega 12, lato via Martiri della Libertà|13|v r A- m|R C l
+1|Palazzo di via Ghega 12, lato giardino|3|r A|
+=024
+45|Palazzo di piazza Dalmazia 4|4|v r-*1,2 r- r- r|R C
+46|Palazzo di via Martiri della Libertà 1|8|v!4 r-*4 r- r- r|R C
+44|Palazzo di via di Romagna 2|7|v r- r- r- r|R C
+47|Palazzo di via Martiri della Libertà 3|7|a r A-*0,6 r- r m|R2 C
+0|via Martiri della Libertà 5|10|a r-*5 r r|
+=025
+4|Palazzo di piazza della Libertà 2|1|a r 3-b 2 2 A|R2 C B
+3|Palazzo di piazza della Libertà 2|4|a r r- 2- 2|R2 C
+2|Palazzo di piazza della Libertà 2|6|a r r-*2,3 2- 2 A|R2 C B
+1|Palazzo di piazza della Libertà 2|4|a r r- 2- 2|R2 C
+0|Palazzo di corso Cavour 15|3|a r r-b 2-b 2 A|R2 C B
+5|Palazzo di piazza della Libertà 2|2|a r r-b 2- 2 A|R2 C B
+6|Palazzo di piazza della Libertà 2, lato via Ghega|6|a r r- 2- 2|R2 C
+13|Palazzo di via della Geppa 2-4|8|a r r- 2- 2 A|R2 C
+14|Palazzo di via della Geppa 2|5|a r r- 2- 2|R2 C
+12|Palazzo di via della Geppa 4|5|a r r- 2- 2|R2 C
+8|Palazzo di via Ghega 3|10|a r*0,5,9 r-*0,5,9 r- r|R2 C l
+9|Palazzo di via Trento 18|9|a r*0,4 r-*0,4,5,8 r- r|R2 C l
+10|Palazzo di via della Geppa 6|10|a r*0,9 r-*0,9 r- r|R2 C l
+=026
+1|Palazzo di via Ghega 5|6|v!2 r-*2 r r|R C
+2|via Ghega 7|7|v r*3 r r r r|
+3,.5,1|Palazzo di via Ghega 9|7|a r*3,4,5 r|g6.5 C
+3,0,.5|Palazzo di via Ghega 11|6|v r- r|g6 C l
+4|Palazzo di via Roma 30|9|r r-*4 r|g5.5 R C l
+5|Palazzo di via della Geppa 14|6|r r- r|g5.5 R C l
+6|via della Geppa 12|6|a r-*2 r r r|
+7|via della Geppa 10|7|v rp rp m|
+8|via della Geppa 8|6|r r- r r|R C
+0|via Trento 17|9|r r- r r|R C
+=027
+0,0,.55|Palazzo di via Roma 23|5|a r-*3 r|g5 C
+0,.55,1|via Roma 21|4|v r-p r-p rp m|
+1|Palazzo di via Ghega 13|7|a r- r|g5 C
+2|via Ghega 15|8|v!2 r-*3,4,5 r- r r|C
+3|via Ghega 17|7|v r r r r m|
+4|Palazzo di via Ghega 19|7|v r- r- r|g5.5 C
+5|Palazzo di piazza Dalmazia 1|10|v!6 r-*6 r-*6 r|g5.5 C l
+6|Palazzo di piazza Dalmazia 1|6|v r- r- r|g5.5 C
+7|via della Geppa 20|6|a r-p r-p rp|
+8|via della Geppa 18|7|v r-p r-p rp rp rp|
+9|via della Geppa 16|7|v r-p r-p rp m|
+=028
+0|Palazzo di corso Cavour 13|7|r!3 A r*2,3,4 A 2|R2 C l
+1|Palazzo di corso Cavour 13, lato via della Geppa|5|r A r A 2|R2 C l
+2|Palazzo di corso Cavour 13, lato via della Geppa|11|r A r A 2|R2 C
+6|Palazzo di corso Cavour 13, lato via Galatti|11|r A r A 2|R2 C
+7|Palazzo di corso Cavour 13, lato via Galatti|5|r A r A 2|R2 C l
+3,.5,1|via della Geppa 9|7|a r r- r- r m|R2 C
+3,0,.5|Palazzo di via Trento 16|6|a r*0 r- r- r|R2 C l
+4|Palazzo di via Trento 16|11|a r*0,5,10 r- r- r|R2 C l
+5,.5,1|Palazzo di via Galatti 10|6|a r*5 r- r- r|R2 C l
+5,0,.5|via Galatti 6-8|7|a r r- r- r m|R2 C
+=029
+0|via Trento 15|10|a r r*0 r*0 r*0 r|C
+1|via Trento 15|4|a r r r r r|C
+7|via Galatti 12|3|a r r*1 r*1 r*1 r|C
+2,0,.3|Palazzo di via della Geppa 19|7|v rp r- r|
+2,.3,.62|via della Geppa 17|9|a r-p r r|
+2,.62,1|via della Geppa 15|10|a rp rp rp rp|
+3|Palazzo di via Roma 28|11|v rp r-*5 r|
+4|Palazzo di via Galatti 18|8|v rp r-*4 r|
+5|via Galatti 16|5|v r- r- r r|
+6|via Galatti 14|9|a rp r-p rp rp|
+=030
+5|Palazzo di piazza Vittorio Veneto 4|11|v r*0,10 r-*0,10 m|C
+0|Palazzo di via Roma 19-21|11|v r*0,10 r-*0,10 m|C
+1|Palazzo di via della Geppa 21|12|v r*0,11 r-*0,11 m|C
+2|Palazzo di via Filzi 14, lato via della Geppa|11|v r r r r r|g6 C
+3|Palazzo di via Filzi 14|9|v!3,4,5 r*3,4,5 r r r r|g6 C
+4|Palazzo di via Filzi 14, lato via Galatti|11|v r r r r r|g6 C
+=033
+0|corso Cavour 9|6|v 2*0 2*0 2*0 2*0 2*0 2|
+1|corso Cavour 11|3|v 3 3 3|
+2|via Galatti 1|14|v r r r|
+15,0,.62|via Milano 2|11|v r r r r r r|
+15,.62,1|via Milano 2|5|v 3 3 3 3 3 3|
+16|corso Cavour 7|5|v r r r r r r|
+9|via Corsi 2|5|v rb rb rb rb rb rb|
+8|Palazzo di via Corsi 4|17|r!7 r-*7,8,9 r- r|g5 C
+=034
+0|Chiesa evangelica luterana|3|a|
+5|Chiesa evangelica luterana|3|a|
+=035
+0|Scuola di largo Panfili, via Corsi|5|r!2 r- r- r|R C
+1|Scuola di largo Panfili|1|r r- r- r|R C
+7|Scuola di largo Panfili|1|r r- r- r|R C
+2|Scuola di largo Panfili|7|r r- r- r|R C
+3|Scuola di largo Panfili|1|r r- r- r|R C
+5|Scuola di largo Panfili|1|r r- r- r|R C
+4|Scuola di largo Panfili, lato via Trento|5|r r- r- r|R C
+6|Scuola di largo Panfili, lato via Milano|7|r r- r- r|R C
+=036
+7|Palazzo delle Poste|5|a r 2- r 2|R2 C B L
+6|Palazzo delle Poste|6|r r r- r A|R2 C
+8|Palazzo delle Poste|6|r r r- r A|R2 C
+5|Palazzo delle Poste|2|r r r- r 2|R2 C l
+9|Palazzo delle Poste|2|r r r- r 2|R2 C l
+3|Palazzo delle Poste, lato via Galatti|17|r!7,8,9 r r- r A|R2 C
+2|Palazzo delle Poste, lato via Galatti|2|r r r- r 2|R2 C l
+4|Palazzo delle Poste, lato via Galatti|2|r r r- r 2|R2 C l
+11|Palazzo delle Poste, lato via Milano|17|r!8 r r- r A|R2 C
+10|Palazzo delle Poste, lato via Milano|2|r r r- r 2|R2 C l
+12|Palazzo delle Poste, lato via Milano|2|r r r- r 2|R2 C l
+=037
+0|Palazzo di piazza Vittorio Veneto 3|7|a r r-*2,3,4 r r|R2 C B L
+1|Palazzo di piazza Vittorio Veneto 3|8|a r r-*1,5 r r|R2 C
+5|Palazzo di piazza Vittorio Veneto 3|8|a r r-*2,6 r r|R2 C
+4|Palazzo di piazza Vittorio Veneto 3, lato via Milano|11|a r r- r r|R2 C l
+2|Palazzo di piazza Vittorio Veneto 3, lato via Galatti|11|a r r- r r|R2 C l
+3|Palazzo di via Filzi 12|23|a r r-*6,16 r r|R2 C l
+=038
+2,0,.45|Palazzo di piazza Oberdan 2|7|a r-*0 r- r|C
+2,.45,1|Palazzo di piazza Oberdan 1|8|v r-*3,4 r-*3,4 r|C
+1,0,.45|Palazzo di via Galatti 13|7|a r-*3 r-*3 r|C
+3,.55,1|Palazzo di via del Lavatoio 4|9|a r-*8 r- r|C
+=039
+1|via Filzi 19|5|a r r- r- r|R2
+2|via del Lavatoio 1|9|a r r-*4 r- r|R2
+0|via Filzi 17|7|r!3 r-p*3 r-p rp|R
+3,0,.5|via del Lavatoio 5|8|a r-p r-p r-p rp|
+3,.5,1|via del Lavatoio 3|8|a r r- r- r|R2
+4|via XXX Ottobre 18|6|v r-p*2,3 r-p r-p rp|
+5|Palazzo di via XXX Ottobre 16|6|v r r-*0,3 r- A|g5.5 C L
+6|Palazzo di via Milano 18|9|v r r-*4,8 r- A|g5.5 C L
+7|via Milano 16|7|a!4 r- r m|
+8,0,.48|via Milano 12|5|a r-p r-p rp|R
+8,.48,1|via Milano 14|5|a rp r-p r-p rp|
+=054
+0|Palazzo di via del Coroneo 1|13|a r- r- r- r|R C
+20|Palazzo di via Carducci 8-10|15|a r- r- r- r|R C
+2|Palazzo di via del Coroneo 3|9|a rp r-p*0,8 r-p rp|R2 C l
+3|via del Coroneo 5|5|v r r r r r r r|
+14|Palazzo di via Carducci 12|7|a r-*2,3,4 r r|g5
+15|Palazzo di via Carducci 12|2|a r- r|g5
+13|Palazzo di via Carducci 12|2|a r- r|g5
+12|Palazzo di via San Francesco d'Assisi 2|11|a r- r r|g5
+7|via San Francesco d'Assisi 16|10|v r- r- r r|R
+6,0,.42|via da Palestrina|7|v r-*3 r- r r|R
+6,.42,1|via da Palestrina 1|10|a r-p*4,8 r-p rp rp|R
+# 940 = scheda 040, 931 = scheda 031 (abbinate a mano al blocco giusto del modello)
+=940
+1|Palazzo di piazza Oberdan 3|3|a 2 rt*1 A|R2 C
+0|Palazzo di via XXX Ottobre 19|6|a 2 rt r- A|R2 C
+2|Palazzo di via Carducci 3|8|a 2 rt r- A|R2 C
+7|Palazzo di via XXX Ottobre 17|6|v r- r-*2,3 rt*2,3 r- r|R2 C l
+6,0,.5|Palazzo di via Milano 20|4|v r- r-*1,2 rt r- r|R2 C l
+6,.5,1|Palazzo di via Milano 22|4|v r- r-*1,2 rt r- r|R2 C l
+=055
+0,0,.4|via del Coroneo 15|5|r r+1,2,3:A r|R C
+0,.4,.75|via del Coroneo 13|7|a r- rt r|R
+0,.75,1|via del Coroneo 11|5|v rp r-p*2 rp|
+1|via del Coroneo 17|12|a r r-*0,8 r|
+2|via Zanetti 1-3|17|a r r- r|
+3|piazza Giotti 1|6|a r-p rp rp|
+4|piazza Giotti 1|5|a r-p rp rp|
+5|via San Francesco d'Assisi 26|9|a r-p*4 rp rp|
+6,0,.35|via San Francesco d'Assisi 18|8|a r- rt*0 r|R C l
+6,.35,.65|via San Francesco d'Assisi 20|8|v r r r r r|
+7,.55,1|via da Palestrina 2|4|a r- rt*3 r|R C l
+7,0,.55|via da Palestrina 4|5|a rp rp r|
+8|via da Palestrina 6|7|v rp rp r|
+=056
+0|via Zanetti 2|5|r r r-*2 r|R
+12,0,.5|via Zanetti 2|6|r!4 r r- r|R
+12,.5,1|via Zanetti 4|5|r r r- r|R2
+8,0,.3|via San Francesco d'Assisi 28|8|v r- r-p r-p r|R2
+9|piazza Giotti 2|4|v r- r-p r-p r|R2 l
+10|piazza Giotti 2|5|v r- r-p r-p r|R2 l
+11|via Zanetti 6|7|v r- r-p r-p r|R2 l
+4|via Rismondo 1|10|a r- r- r- r|R2 C B
+=148
+0|riva Tre Novembre 3|3|v r- r- r- r|
+1,.58,1|piazza Tommaseo 1|9|v r-*3,4,5 r- r- r|
+1,0,.58|piazza Tommaseo 2|12|a r- r- r- r|L
+2|piazza Verdi, testata verso via dell'Arsenale|3|a r- r- r- r|l
