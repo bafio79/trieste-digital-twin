@@ -71,7 +71,7 @@ function muriFacciate(T,B,FAC,RIC,comune){
   let d=0;for(let v=0;v<B.cnt[e];v++){const x=px(v)-x0,y=py(v)-y0,u=x*ux+y*uy,o=x*uy-y*ux;if(u>-.2&&u<L+.2&&o>d&&o<.8)d=o}
   const p=(pq&255)/255*L,q=(pq>>8)/255*L,P=u=>[x0+ux*u+uy*d,y0+uy*u-ux*d],a=P(p),b=P(q),h=B.h[e]/10,z=B.z[e]/10-10,ch=tp+'/'+B.h[e];let k=chiavi.get(ch);
   if(k===undefined){const r=daTipo(RIC.tipi[tp],h);r.righe=r.righe.map(r=>riga(r.y,r.h,r.w,r.t,capi[r.cap]||0,r.pers,r.alt,-1,0,1,r.rip));k=metti(r,h);chiavi.set(ch,k)}
-  const i=FAC.length+j;A.set([...a,...b],i*4);Q.set([z,h,nb,k],i*4);E.set([e,0],i*2)}
+  const i=FAC.length+j;if(NUDI.has(e))continue;A.set([...a,...b],i*4);Q.set([z,h,nb,k],i*4);E.set([e,0],i*2)}
  const muri=e=>{const r=[];for(let i=0;i<N;i++)if(E[i*2]===e)r.push({vera:FAC[i]||null,segno:i<FAC.length?'':/^Y/.test(RIC.tipi[u16(5,i-FAC.length)])?RIC.tipi[u16(5,i-FAC.length)].slice(2):'',a:[A[i*4],A[i*4+1]],b:[A[i*4+2],A[i*4+3]]});return r};
  const PR=Math.max(1,Math.floor(4096/COL)),alt=Math.ceil(ric.length/PR),D=new Float32Array(PR*COL*alt*4);ric.forEach((v,i)=>D.set(v,((i/PR|0)*PR*COL+i%PR*COL)*4));
  const tex=new THREE.DataTexture(D,PR*COL,alt,THREE.RGBAFormat,THREE.FloatType);tex.needsUpdate=true;

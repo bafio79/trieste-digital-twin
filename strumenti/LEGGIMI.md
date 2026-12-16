@@ -13,6 +13,9 @@ Script Python che preparano i dati della mappa. Servono `numpy`, `shapely`; per 
 
 Come si disegnano: tutte le facciate, vere e ricostruite, sono un solo oggetto disegnato dalla scheda grafica (`muriFacciate` in `facciate.js`). Entro circa 480 m (320 sul telefono) le vere si ridisegnano con balconi e cornici in rilievo, al massimo circa 260 insieme, 110 sul telefono (`vicine()` in `app.js`).
 
+- `edifici/tetti.py`: **i tetti a falde**, calcolati dalla pianta di ogni edificio; riscrive `data/tetti.js`. Ogni lato libero genera una falda, i lati contro un vicino alto uguale diventano timpani. Pendenze e tetti piani si regolano in `falda()`. Non sono rilevati. La mappa li disegna con `tetti()` in `app.js`.
+- `monumenti.js` (nella cartella principale, scritto a mano): **chiese e monumenti modellati sulle foto**. Ogni monumento ha un'origine, un asse verso l'esterno della facciata e una quota; i pezzi (`colonna`, `frontone`, `cup`, `cella`, `rosone`, `balaustra`, `statua`…) si mettono in metri lungo l'asse. In cima: `QUOTE` corregge l'altezza dei volumi, `SENZA_TETTO` toglie le falde generate, `NUDI` toglie le finestre generate. I numeri sono quelli dei volumi in `edifici`: se si rigenera la geometria vanno ricontrollati.
+
 Il Canal Grande è in `app.js` (`CANALE`): i due bacini sono misurati sul terreno LiDAR della Regione, i ponti sono schematici.
 
 Regola: una facciata è "dal vero" solo se viene da una foto aperta. Quelle ricostruite non hanno balconi né portoni e la scheda dell'edificio le dichiara tali. Chiese, capannoni, rimesse e annessi (tipi `Y|…`) hanno un segno generico, e la scheda lo dice; i muri ciechi che spuntano sopra i vicini hanno solai e finestrelle. Restano lisci solo i volumi coperti da altri.
