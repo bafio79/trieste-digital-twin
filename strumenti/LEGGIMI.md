@@ -28,7 +28,7 @@ Cameo nascosto: "Il tuffo" (Santarossa, Moro) sopra lo scalone di San Giovanni. 
 
 **Solo luoghi pubblici** (`pubblici.py`): toglie da `data/meta.js` attività commerciali e studi privati, ricalcola "A piedi", "Farmacie e ospedali" e "Aree cani", elimina il tema sui negozi. Va rilanciato se `meta.js` viene rigenerato.
 
-**Solo open data**: niente cifre riprese da giornali o da privati. Tolti per questo le denunce del Sole 24 Ore, Ires, il calendario delle crociere, i cani registrati. Resta fuori dalla definizione stretta BusOne (posizioni dei bus, uso non commerciale).
+**Solo open data**: niente cifre riprese da giornali o da privati. Tolti per questo le denunce del Sole 24 Ore, Ires, il calendario delle crociere. I cani registrati vengono dal comunicato del Comune (sito in CC BY 4.0), non dai giornali. Resta fuori dalla definizione stretta BusOne (posizioni dei bus, uso non commerciale).
 
 Regola per i beni storici: **mai finestre inventate** su chiese, campanili, mura, castelli, torri e resti antichi. O si modellano sulle foto libere, o restano ciechi e la scheda lo dice. Prima di modellare, controllare che il volume sia quello giusto con la pianta e il nome della via.
 
