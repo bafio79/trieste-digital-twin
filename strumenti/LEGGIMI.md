@@ -20,6 +20,11 @@ Il Canal Grande è in `app.js` (`CANALE`): i due bacini sono misurati sul terren
 
 Cameo nascosto: "Il tuffo" (Santarossa, Moro) sopra lo scalone di San Giovanni. Modello in `monumenti.js`, tocco, ricerca e avvicinamento in `app.js` (`TUFFO`, `cameo`). Non va messo negli elenchi. Scalone dal LiDAR; misure della scultura stimate dai disegni.
 
+**Città che si muove** (`vita.js`, dati in `data/vita.js`, preparati da `vita/genera.py`):
+- Bus: **veri**, dal GPS (`pullBus` in `app.js`). `aggancia()` li mette sul percorso della linea, `segui()` li fa avanzare tra un segnale e l'altro, al massimo 75 secondi. Toccando una fermata si leggono gli arrivi previsti. Percorsi e fermate cambiano con l'orario: rilanciare `genera.py` con il GTFS nuovo (quello usato vale fino al 28 febbraio 2027). Un bus che non si aggancia resta alla posizione GPS.
+- Auto e persone: **simulate**, il sito lo dichiara sempre. Quantità e ipotesi sono in testa a `FL`, `UN`, `PED` in `vita.js`.
+- Navi: calendario di Trieste Terminal Passeggeri (2026 e 2027); ogni anno va aggiunto quello nuovo.
+
 Regola per i beni storici: **mai finestre inventate** su chiese, campanili, mura, castelli, torri e resti antichi. O si modellano sulle foto libere, o restano ciechi e la scheda lo dice. Prima di modellare, controllare che il volume sia quello giusto con la pianta e il nome della via.
 
 Regola: una facciata è "dal vero" solo se viene da una foto aperta. Quelle ricostruite non hanno balconi né portoni e la scheda dell'edificio le dichiara tali. Chiese, capannoni, rimesse e annessi (tipi `Y|…`) hanno un segno generico, e la scheda lo dice; i muri ciechi che spuntano sopra i vicini hanno solai e finestrelle. Restano lisci solo i volumi coperti da altri.
