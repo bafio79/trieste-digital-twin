@@ -25,6 +25,8 @@ Cameo nascosto: "Il tuffo" (Santarossa, Moro) sopra lo scalone di San Giovanni. 
 - Auto e persone: **simulate**, il sito lo dichiara sempre. Quantità e ipotesi sono in testa a `FL`, `UN`, `PED` in `vita.js`.
 - Navi: calendario di Trieste Terminal Passeggeri (2026 e 2027); ogni anno va aggiunto quello nuovo.
 
+**Etichette delle icone** (`sotto()` e `tip()` in `app.js`): col mouse al passaggio, col dito al tocco. Le attività commerciali (alimentari, negozi, bar e ristoranti, animali) restano volutamente senza: le esclude `infoP()`. I pulsanti usano l'attributo `data-tip="Titolo|dettaglio"`.
+
 Regola per i beni storici: **mai finestre inventate** su chiese, campanili, mura, castelli, torri e resti antichi. O si modellano sulle foto libere, o restano ciechi e la scheda lo dice. Prima di modellare, controllare che il volume sia quello giusto con la pianta e il nome della via.
 
 Regola: una facciata è "dal vero" solo se viene da una foto aperta. Quelle ricostruite non hanno balconi né portoni e la scheda dell'edificio le dichiara tali. Chiese, capannoni, rimesse e annessi (tipi `Y|…`) hanno un segno generico, e la scheda lo dice; i muri ciechi che spuntano sopra i vicini hanno solai e finestrelle. Restano lisci solo i volumi coperti da altri.
