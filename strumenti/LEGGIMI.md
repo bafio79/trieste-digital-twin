@@ -22,10 +22,13 @@ Cameo nascosto: "Il tuffo" (Santarossa, Moro) sopra lo scalone di San Giovanni. 
 
 **Città che si muove** (`vita.js`, dati in `data/vita.js`, preparati da `vita/genera.py`):
 - Bus: **veri**, dal GPS (`pullBus` in `app.js`). `aggancia()` li mette sul percorso della linea, `segui()` li fa avanzare tra un segnale e l'altro, al massimo 75 secondi. Toccando una fermata si leggono gli arrivi previsti. Percorsi e fermate cambiano con l'orario: rilanciare `genera.py` con il GTFS nuovo (quello usato vale fino al 28 febbraio 2027). Un bus che non si aggancia resta alla posizione GPS.
-- Auto e persone: **simulate**, il sito lo dichiara sempre. Quantità e ipotesi sono in testa a `FL`, `UN`, `PED` in `vita.js`.
-- Navi: calendario di Trieste Terminal Passeggeri (2026 e 2027); ogni anno va aggiunto quello nuovo.
+- Auto e persone: **non ci sono**. Per Trieste non esiste un dato aperto in tempo reale e si è scelto di non simularle.
 
-**Etichette delle icone** (`sotto()` e `tip()` in `app.js`): col mouse al passaggio, col dito al tocco. Le attività commerciali (alimentari, negozi, bar e ristoranti, animali) restano volutamente senza: le esclude `infoP()`. I pulsanti usano l'attributo `data-tip="Titolo|dettaglio"`.
+**Etichette delle icone** (`sotto()` e `tip()` in `app.js`): col mouse al passaggio, col dito al tocco. Ogni icona ha la sua etichetta. I pulsanti usano l'attributo `data-tip="Titolo|dettaglio"`.
+
+**Solo luoghi pubblici** (`pubblici.py`): toglie da `data/meta.js` attività commerciali e studi privati, ricalcola "A piedi", "Farmacie e ospedali" e "Aree cani", elimina il tema sui negozi. Va rilanciato se `meta.js` viene rigenerato.
+
+**Solo open data**: niente cifre riprese da giornali o da privati. Tolti per questo le denunce del Sole 24 Ore, Ires, il calendario delle crociere, i cani registrati. Resta fuori dalla definizione stretta BusOne (posizioni dei bus, uso non commerciale).
 
 Regola per i beni storici: **mai finestre inventate** su chiese, campanili, mura, castelli, torri e resti antichi. O si modellano sulle foto libere, o restano ciechi e la scheda lo dice. Prima di modellare, controllare che il volume sia quello giusto con la pianta e il nome della via.
 
