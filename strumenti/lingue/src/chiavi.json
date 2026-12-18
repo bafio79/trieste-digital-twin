@@ -786,5 +786,17 @@
 "nave navi crociere crociera porto molo marittima prossima calendario",
 "#. Nave in porto secondo il calendario del terminal: orari indicativi, il molo è scelto da noi.",
 "#. La nave trasparente è prevista dal calendario del terminal e non è ancora arrivata. Il molo è scelto da noi.",
-"2026 e 2027, documento pubblico, orari indicativi. Non dice se la nave è davvero arrivata: piena nelle ore in cui il calendario la dà in porto, trasparente se attesa entro un giorno. Ormeggio e forma delle navi sono schematici."
+"2026 e 2027, documento pubblico, orari indicativi. Non dice se la nave è davvero arrivata: piena nelle ore in cui il calendario la dà in porto, trasparente se attesa entro un giorno. Ormeggio e forma delle navi sono schematici.",
+"Traffico e pedoni",
+"Traffico intenso.",
+"Traffico rallentato.",
+"Traffico scorrevole.",
+"I bus sono in orario. Misura di # min fa.",
+"I bus ci mettono il #% in più dell’orario. Misura di # min fa.",
+"Le macchinine dicono quanto vanno piano i bus rispetto al loro orario, sullo stesso tratto: piccole e chiare, il traffico scorre; grandi e rosse, i bus sono rallentati. Solo sulle strade dei bus. Per auto e pedoni a Trieste non esiste un dato aperto in tempo reale.",
+"Ad oggi non esiste una fonte aperta in tempo reale per il traffico delle auto e per i pedoni a Trieste: il Comune ha sei telecamere conta-traffico, ma i loro dati non sono pubblicati. Il traffico è quindi stimato dai bus in diretta: le macchinine confrontano il tempo vero dei bus tra due segnali GPS con il tempo medio dell’orario sullo stesso tratto, solo sulle strade dei bus. Per i pedoni non c’è nulla di simile e la mappa non li mostra. Anche per le navi non c’è un dato aperto sulla posizione reale (AIS): si usa il calendario del terminal.",
+"Stimato dai bus GPS",
+"Traffico, in diretta",
+"tratti misurati, dai bus",
+"Le prime misure arrivano in un paio di minuti."
 ]

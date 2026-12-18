@@ -791,3 +791,19 @@ it:(marzo 2019) e	(marec 2019) in
 786	#. Prosojna ladja je napovedana v koledarju terminala in še ni priplula. Pomol smo izbrali mi.
 787	2026 in 2027, javni dokument, okvirne ure. Ne pove, ali je ladja res priplula: polna v urah, ko jo koledar navaja v pristanišču, prosojna, če je pričakovana v enem dnevu. Privez in oblika ladij sta shematska.
 770	Koledar
+it:Ad oggi non esiste una fonte aperta in tempo reale per il traffico delle auto e per i pedoni a Trieste: il Comune ha sei telecamere conta-traffico, ma i loro dati non sono pubblicati. Per questo la mappa non mostra auto né persone in movimento. Anche per le navi non c’è un dato aperto sulla posizione reale (AIS): si usa il calendario del terminal.	Danes v Trstu ni odprtega vira v realnem času za promet avtomobilov in pešcev: občina ima šest kamer za štetje prometa, a njihovi podatki niso objavljeni. Zato zemljevid ne prikazuje avtomobilov ali ljudi v gibanju. Tudi za ladje ni odprtih podatkov o dejanskem položaju (AIS): uporablja se koledar terminala.
+it:Traffico e pedoni	Promet in pešci
+789	Gost promet.
+790	Upočasnjen promet.
+791	Promet teče.
+792	Avtobusi vozijo po voznem redu. Izmerjeno pred # min.
+793	Avtobusi potrebujejo #% več časa od voznega reda. Izmerjeno pred # min.
+794	Avtomobilčki kažejo, kako počasi vozijo avtobusi glede na vozni red na istem odseku: majhni in svetli, promet teče; veliki in rdeči, avtobusi so upočasnjeni. Samo na avtobusnih progah. Za avtomobile in pešce v Trstu ni odprtih podatkov v realnem času.
+795	Danes v Trstu ni odprtega vira v realnem času za promet avtomobilov in pešcev: občina ima šest kamer za štetje prometa, a njihovi podatki niso objavljeni. Promet je zato ocenjen iz avtobusov v živo: avtomobilčki primerjajo dejanski čas avtobusov med dvema signaloma GPS s povprečnim časom voznega reda na istem odseku, samo na avtobusnih progah. Za pešce ni nič podobnega in jih zemljevid ne prikazuje. Tudi za ladje ni odprtih podatkov o dejanskem položaju (AIS): uporablja se koledar terminala.
+it:Traffico, in diretta	Promet, v živo
+it:Traffico, in diretta: #	Promet, v živo: #
+it:Stimato dai bus GPS	Ocenjeno iz GPS avtobusov
+it:# tratti misurati, dai bus	# izmerjenih odsekov, iz avtobusov
+it:Le prime misure arrivano in un paio di minuti.	Prve meritve pridejo v nekaj minutah.
+it:# in servizio, dal GPS	# v obratovanju, iz GPS
+it:Bus, in diretta: #	Avtobusi, v živo: #

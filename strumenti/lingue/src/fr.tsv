@@ -208,3 +208,16 @@ it:Area cani, #	Espace canin, #
 779	#, au port jusqu’à #
 780	Paquebots au port
 782	Aucun paquebot attendu aujourd’hui.
+789	Trafic dense.
+790	Trafic ralenti.
+791	Trafic fluide.
+792	Les bus sont à l’heure. Mesuré il y a # min.
+793	Les bus mettent #% de plus que l’horaire. Mesuré il y a # min.
+794	Les petites voitures montrent à quel point les bus sont lents par rapport à leur horaire sur le même tronçon : petites et claires, ça roule ; grandes et rouges, les bus sont ralentis. Seulement sur les lignes de bus. À Trieste, il n’existe pas de données ouvertes en temps réel sur les voitures et les piétons.
+it:Traffico, in diretta	Trafic, en direct
+it:Traffico, in diretta: #	Trafic, en direct : #
+it:Stimato dai bus GPS	Estimé d’après le GPS des bus
+it:# tratti misurati, dai bus	# tronçons mesurés, d’après les bus
+it:Le prime misure arrivano in un paio di minuti.	Les premières mesures arrivent dans quelques minutes.
+it:# in servizio, dal GPS	# en service, d’après le GPS
+it:Bus, in diretta: #	Bus, en direct : #

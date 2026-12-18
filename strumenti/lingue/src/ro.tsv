@@ -208,3 +208,16 @@ it:Area cani, #	Parc pentru câini, #
 779	#, în port până la #
 780	Nave de croazieră în port
 782	Azi nu este așteptată nicio navă de croazieră.
+789	Trafic intens.
+790	Trafic încetinit.
+791	Trafic fluid.
+792	Autobuzele sunt la timp. Măsurat acum # min.
+793	Autobuzele au nevoie cu #% mai mult decât orarul. Măsurat acum # min.
+794	Mașinuțele arată cât de încet merg autobuzele față de orar pe același tronson: mici și deschise, traficul curge; mari și roșii, autobuzele sunt încetinite. Doar pe traseele de autobuz. Pentru mașini și pietoni la Trieste nu există date deschise în timp real.
+it:Traffico, in diretta	Trafic, în direct
+it:Traffico, in diretta: #	Trafic, în direct: #
+it:Stimato dai bus GPS	Estimat din GPS-ul autobuzelor
+it:# tratti misurati, dai bus	# tronsoane măsurate, din autobuze
+it:Le prime misure arrivano in un paio di minuti.	Primele măsurători sosesc în câteva minute.
+it:# in servizio, dal GPS	# în serviciu, din GPS
+it:Bus, in diretta: #	Autobuze, în direct: #

@@ -15,7 +15,8 @@ for f in sorted(glob.glob(os.path.join(QUI, 'src', '*.tsv'))):
         k = a[3:] if a.startswith('it:') else K[int(a)]
         if k.count('#') != b.count('#'):
             print(f'{c}:{n} numero di # diverso: {k!r} -> {b!r}')
-        if b != k: D[k] = b
+        # uguale all'italiano: si tiene, altrimenti comparirebbe l'inglese
+        if b != k or c != 'en': D[k] = b
     js = f'LINGUA({json.dumps(c)},' + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + ');\n'
     open(os.path.join(RAD, 'lingue', c + '.js'), 'w', encoding='utf-8', newline='').write('// traduzione automatica di Claude, da strumenti/lingue\n' + js)
     print(c, len(D), 'frasi', len(js.encode()) // 1024, 'KB')

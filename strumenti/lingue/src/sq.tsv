@@ -208,3 +208,16 @@ it:Area cani, #	Park për qen, #
 779	#, në port deri në #
 780	Anije turistike në port
 782	Sot nuk pritet asnjë anije turistike.
+789	Trafik i rënduar.
+790	Trafik i ngadalësuar.
+791	Trafiku rrjedh.
+792	Autobusët janë në orar. Matur para # min.
+793	Autobusët vonojnë #% më shumë se orari. Matur para # min.
+794	Makinat e vogla tregojnë sa ngadalë ecin autobusët krahasuar me orarin në të njëjtin segment: të vogla dhe të çelëta, trafiku rrjedh; të mëdha dhe të kuqe, autobusët janë ngadalësuar. Vetëm në linjat e autobusëve. Për makinat dhe këmbësorët në Trieste nuk ka të dhëna të hapura në kohë reale.
+it:Traffico, in diretta	Trafiku, drejtpërdrejt
+it:Traffico, in diretta: #	Trafiku, drejtpërdrejt: #
+it:Stimato dai bus GPS	Vlerësuar nga GPS i autobusëve
+it:# tratti misurati, dai bus	# segmente të matura, nga autobusët
+it:Le prime misure arrivano in un paio di minuti.	Matjet e para vijnë për disa minuta.
+it:# in servizio, dal GPS	# në shërbim, nga GPS
+it:Bus, in diretta: #	Autobusët, drejtpërdrejt: #

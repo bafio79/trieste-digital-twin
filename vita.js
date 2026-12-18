@@ -33,6 +33,15 @@ function vita(T,B,D,A){
  function disegnaBus(L){let w=0,k=0;const g=lim(st.d/520,1,2);for(const b of L){if(b.mare){if(k<12)metti(traghetto,k++,b.x,b.y,0,b.dx||1,b.dy||0,0,1);continue}if(w>=NB)break;const dx=b.dx??1,dy=b.dy??0,la=b.g?1.65:0,x=b.x+dy*la,y=b.y-dx*la;metti(bus,w++,x,y,Math.max(0,hgt(x,y))+.12,dx,dy,lim((hgt(x+dx*5,y+dy*5)-hgt(x-dx*5,y-dy*5))/10,-.25,.25),g)}bus.count=w;traghetto.count=k;bus.instanceMatrix.needsUpdate=traghetto.instanceMatrix.needsUpdate=true}
  const capolinea=b=>b.g?Q.fn[pf[po[b.g.p+1]-1]]:'';
  const roma=d=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).map(q=>[q.type,q.value]));return{g:`${p.year}-${p.month}-${p.day}`,o:`${p.hour}:${p.minute}`,h:+p.hour+p.minute/60}};
+ // ---------- traffico stimato dai bus: tempo vero tra due segnali GPS contro il tempo medio della linea sullo stesso tratto.
+ // Non è un conteggio di auto: dice solo se i bus, su quella strada, vanno più piano del solito.
+ const NT=900,TR=new Map(),auto=schiera(forma().box(0,.02,0,4.7,.03,2.1,OMB).box(0,.3,0,4.2,.62,1.76,'#ffffff').box(-.2,.9,0,2.5,.56,1.6,'#9aa1a9',.74).box(-.2,1.44,0,1.75,.06,1.36,'#ffffff').fine(),NT);
+ auto.instanceColor=new THREE.InstancedBufferAttribute(new Float32Array(NT*3).fill(1),3);
+ function tratto(p,s0,s1,dt,t){if(s1-s0<80||dt<20||dt>600||s0<30)return;const pr=tempo(p,s1)-tempo(p,s0);if(pr<20)return;const r=lim(dt/pr,.4,4);
+  for(let s=s0;s<=s1;s+=35){const[x,y,dx,dy]=punto(p,s),k=Math.round(x/35)+','+Math.round(y/35),o=TR.get(k),f=o&&t-o.t<900;TR.set(k,{x,y,dx,dy,r:f?(o.r+r)/2:r,t,n:f?o.n+1:1})}}
+ const CA=new THREE.Color(),C0=new THREE.Color('#9fb6cc'),C1=new THREE.Color('#f2a33a'),C2=new THREE.Color('#d33a2c');
+ const lento=r=>lim((r-1.1)/.8,0,1); // 0: scorre (come da orario o meglio), 1: quasi il doppio del tempo
+ function disegnaAuto(ora){let w=0;const g=lim(st.d/450,1,3.2);for(const[k,q]of TR){if(ora-q.t>1200){TR.delete(k);continue}if(w>=NT)break;const v=lento(q.r);v<.5?CA.copy(C0).lerp(C1,v*2):CA.copy(C1).lerp(C2,v*2-1);const x=q.x+q.dy*1.7,y=q.y-q.dx*1.7;metti(auto,w,x,y,Math.max(0,hgt(x,y))+.1,q.dx,q.dy,0,g*(.7+v*1.5));auto.setColorAt(w++,CA)}auto.count=w;auto.instanceMatrix.needsUpdate=true;auto.instanceColor.needsUpdate=true;return w}
  // ---------- navi da crociera alla Stazione Marittima. Misure delle navi indicative: lunghezza, larghezza
  const NAVI={'Artemis':[60,11],'Athena':[60,11],'Wind Spirit':[134,16],'Marina':[239,32],'MSC Splendida':[333,38],'Allura':[241,32],'Sonata':[241,32],'Aurelia':[181,25],'Norwegian Aura':[344,42],'Marella Discovery 2':[264,32],'Marella Explorer':[262,32],'Enchanted Princess':[330,38],'Oosterdam':[285,32],'Mein Schiff 4':[293,36],'AIDAblu':[253,32],'Queen Elizabeth':[294,32],'Disney Wish':[341,39],'Azura':[290,36],'Aroya':[335,40],'Seven Seas Prestige':[257,33],'Amangati':[183,23],'Orient Express Corinthian':[220,25],'Silver Spirit':[211,27],'Silver Nova':[244,30],'Silver Dawn':[213,27],'Amera':[205,28],'Costa Deliziosa':[294,32]};
  // ormeggi: spigolo a terra, direzione del molo, verso l'acqua. Il calendario non dice il molo: prima il lato nord-est, poi il sud-ovest
@@ -54,4 +63,4 @@ function vita(T,B,D,A){
   sc=[...qui.map(v=>[v,'qui']),...attese.map(v=>[v,'attesa'])].slice(0,2),k=sc.map(q=>q[1]+q[0].join()).join('|');let cambia=false;
   if(k!==chiave){chiave=k;cambia=true;for(const m of[...porto.children]){porto.remove(m);m.geometry.dispose()}sc.forEach(([v,s],i)=>{const[L,W]=NAVI[v[3]]||[200,28],[c,dd,o]=MOLI[i],t=14+L/2,u=W/2+3,m=nave(L,W,s==='attesa');m.position.set(c[0]+dd[0]*t+o[0]*u,-.6+.2,-(c[1]+dd[1]*t+o[1]*u));m.rotation.y=Math.atan2(dd[1],dd[0]);m.userData={nome:v[3],stato:s,giorno:v[0]===r.g?'oggi':'domani',arrivo:v[1],fino:v[2],x:m.position.x,y:-m.position.z};porto.add(m)})}
   return{qui,attese,dopo,cambia,nomi:porto.children.map(m=>m.userData)}}
- return{navi,aggancia,segui,disegnaBus,capolinea,roma,bus,palina,traghetto,fermate:{x:i=>FP[i*2],y:i=>FP[i*2+1],nome:i=>Q.fn[i],id:i=>Q.fi[i],indice:f=>fi.get(f),n:Q.fi.length}}}
+ return{navi,auto,tratto,disegnaAuto,lento,traffico:()=>TR,aggancia,segui,disegnaBus,capolinea,roma,bus,palina,traghetto,fermate:{x:i=>FP[i*2],y:i=>FP[i*2+1],nome:i=>Q.fn[i],id:i=>Q.fi[i],indice:f=>fi.get(f),n:Q.fi.length}}}

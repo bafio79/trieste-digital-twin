@@ -208,3 +208,16 @@ it:Area cani, #	Köpek parkı, #
 779	#, saat #’e kadar limanda
 780	Limandaki yolcu gemileri
 782	Bugün beklenen yolcu gemisi yok.
+789	Yoğun trafik.
+790	Yavaş trafik.
+791	Trafik akıcı.
+792	Otobüsler saatinde. # dk önce ölçüldü.
+793	Otobüsler tarifeden %# daha uzun sürüyor. # dk önce ölçüldü.
+794	Küçük arabalar, aynı kesimde otobüslerin tarifeye göre ne kadar yavaş gittiğini gösterir: küçük ve açık renk, trafik akıyor; büyük ve kırmızı, otobüsler yavaşlamış. Yalnızca otobüs hatlarında. Trieste’de araçlar ve yayalar için açık gerçek zamanlı veri yok.
+it:Traffico, in diretta	Trafik, canlı
+it:Traffico, in diretta: #	Trafik, canlı: #
+it:Stimato dai bus GPS	Otobüs GPS’inden tahmin
+it:# tratti misurati, dai bus	# kesim ölçüldü, otobüslerden
+it:Le prime misure arrivano in un paio di minuti.	İlk ölçümler birkaç dakika içinde gelir.
+it:# in servizio, dal GPS	# seferde, GPS’ten
+it:Bus, in diretta: #	Otobüsler, canlı: #

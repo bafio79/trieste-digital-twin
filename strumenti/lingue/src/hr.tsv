@@ -208,3 +208,16 @@ it:Area cani, #	Park za pse, #
 779	#, u luci do #
 780	Kruzeri u luci
 782	Danas se ne očekuje nijedan kruzer.
+789	Gust promet.
+790	Usporen promet.
+791	Promet teče.
+792	Autobusi voze po voznom redu. Izmjereno prije # min.
+793	Autobusima treba #% više od voznog reda. Izmjereno prije # min.
+794	Autići pokazuju koliko sporo voze autobusi u odnosu na vozni red na istoj dionici: mali i svijetli, promet teče; veliki i crveni, autobusi su usporeni. Samo na autobusnim linijama. Za automobile i pješake u Trstu nema otvorenih podataka u stvarnom vremenu.
+it:Traffico, in diretta	Promet, uživo
+it:Traffico, in diretta: #	Promet, uživo: #
+it:Stimato dai bus GPS	Procijenjeno iz GPS-a autobusa
+it:# tratti misurati, dai bus	# izmjerenih dionica, iz autobusa
+it:Le prime misure arrivano in un paio di minuti.	Prva mjerenja stižu za par minuta.
+it:# in servizio, dal GPS	# u prometu, iz GPS-a
+it:Bus, in diretta: #	Autobusi, uživo: #

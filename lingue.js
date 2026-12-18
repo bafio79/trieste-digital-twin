@@ -10,7 +10,7 @@ const LINGUE=[
 const CODICI=LINGUE.map(l=>l[0]),D={},ATTR=['title','aria-label','placeholder','data-tip','alt'];
 let L='it',dz=null,re=[],fatto=new WeakMap,orig=new WeakMap,oa=new WeakMap,mo=null,attesa=[];
 window.LINGUA=(c,d)=>{D[c]=d;const f=attesa.filter(a=>a[0]===c);attesa=attesa.filter(a=>a[0]!==c);f.forEach(a=>a[1]())};
-const carica=c=>new Promise(ok=>{if(D[c]||c==='it')return ok();attesa.push([c,ok]);const s=document.createElement('script');s.src=`lingue/${c}.js?v=1`;s.onerror=()=>{D[c]={};ok()};document.head.appendChild(s)});
+const carica=c=>new Promise(ok=>{if(D[c]||c==='it')return ok();attesa.push([c,ok]);const s=document.createElement('script');s.src=`lingue/${c}.js?v=2`;s.onerror=()=>{D[c]={};ok()};document.head.appendChild(s)});
 const NUM=/^-?\d{1,3}(?:\.\d{3})+(?:,\d+)?$|^-?\d+,\d+$/;
 function numero(v){if(L==='it'||!NUM.test(v))return v;const n=+v.replace(/\./g,'').replace(',','.'),d=(v.split(',')[1]||'').length;return n.toLocaleString(L,{minimumFractionDigits:d,maximumFractionDigits:d})}
 function prepara(){
@@ -23,6 +23,8 @@ function tr(s,prof=0){
  if(v===undefined){for(const[r,o,dd]of re){const m=t.match(r);if(m){const g=m.slice(1).map(x=>NUM.test(x)?numero(x):dd[x.trim()]??(prof<2&&/[ ,]/.test(x)?tr(x,prof+1):null)??x);let i=0;v=o.replace(/#(\d)?/g,(_,n)=>n?g[n-1]??'':g[i++]??'');break}}}
  // 'Tipo, luogo' nei cartellini: si traduce il tipo, il nome resta
  if(v===undefined){const m=t.match(/^(.+?), (.+)$/);if(m&&dz[m[1]]!==undefined)v=dz[m[1]]+(L==='zh'?'，':L==='ar'||L==='ur'||L==='fa'?'، ':', ')+(dz[m[2]]??m[2])}
+ // messaggi su più righe: riga per riga
+ if(v===undefined&&t.includes('\n')&&!prof)v=t.split('\n').map(r=>tr(r,1)??r).join('\n');
  if(v===undefined)return null;const a=s.match(/^\s*/)[0],b=s.match(/\s*$/)[0];return a+v+b}
 function testo(n,forza){
  const f=fatto.get(n);if(f===n.data&&!forza)return;if(f!==n.data)orig.set(n,n.data);const o=orig.get(n),v=L==='it'?o:tr(o)??o;if(n.data!==v)n.data=v;fatto.set(n,v)}

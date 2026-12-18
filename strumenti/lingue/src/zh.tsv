@@ -208,3 +208,16 @@ it:Area cani, #	遛狗区，#
 779	#，在港至 #
 780	在港邮轮
 782	今天没有预计抵达的邮轮。
+789	交通拥堵。
+790	交通缓慢。
+791	交通顺畅。
+792	公交准点。# 分钟前测得。
+793	公交比时刻表多用 #% 的时间。# 分钟前测得。
+794	小汽车表示同一路段上公交比时刻表慢多少：小而浅色，交通顺畅；大而红色，公交变慢。仅限公交线路。的里雅斯特没有汽车和行人的开放实时数据。
+it:Traffico, in diretta	交通，实时
+it:Traffico, in diretta: #	交通，实时：#
+it:Stimato dai bus GPS	根据公交 GPS 估算
+it:# tratti misurati, dai bus	已测 # 个路段，来自公交
+it:Le prime misure arrivano in un paio di minuti.	几分钟后会有第一批数据。
+it:# in servizio, dal GPS	# 辆运营中，来自 GPS
+it:Bus, in diretta: #	公交，实时：#
