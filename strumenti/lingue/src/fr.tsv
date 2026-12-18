@@ -221,3 +221,101 @@ it:# tratti misurati, dai bus	# tronçons mesurés, d’après les bus
 it:Le prime misure arrivano in un paio di minuti.	Les premières mesures arrivent dans quelques minutes.
 it:# in servizio, dal GPS	# en service, d’après le GPS
 it:Bus, in diretta: #	Bus, en direct : #
+13	voitures
+15	nuit
+16	chiens
+17	logement
+39	environ
+43	sport
+44	toits
+45	verdure
+60	centre
+64	aires de jeux
+65	travail
+69	écoles
+71	rues
+72	bureaux
+80	Bus
+97	à pied
+100	animaux
+102	enfants
+108	personnes
+109	services
+110	véhicules
+132	habitants
+160	sécurité
+164	Et le chien ?
+172	Étape # : #
+179	, mer # °C
+192	agriculture
+222	Combien ça coûte ?
+229	, vent # km/h
+282	Avec qui travaillera-t-elle ?
+284	Et après les devoirs ?
+317	fonctionnaires
+344	Chaque symbole vaut # #
+360	Respire-t-on en juillet ?
+362	Et toi, où habiterais-tu ?
+367	Rentre-t-on tranquille ?
+398	Emma va-t-elle à l’école à pied ?
+401	Mais à huit heures, tout le monde sort
+403	En ce moment au Molo Bandiera # °C
+411	Le secret, ce sont les arbres
+413	Marta cherche un logement à Trieste
+416	Maintenant, mettons tout ensemble
+427	Qui croisera-t-elle dans l’escalier ?
+435	Sans voiture, ce sont les pas qui comptent
+441	Météo : # °C, #, vent # km/h
+480	Si les actifs étaient 100 personnes
+521	Chaque symbole vaut une personne sur cent.
+549	Comptages sur deux jours ouvrables de mars 2019.
+552	se sentent en sécurité en marchant seuls la nuit
+553	Et s’il a soif : la ville compte 231 fontaines.
+566	Un ménage sur deux est composé d’une seule personne.
+583	Deux données côte à côte expliquent plus que cent tableaux.
+590	Une donnée qu’on voit est une donnée dont on peut discuter.
+601	Savoir lesquels c’est est le premier pas pour planter un arbre.
+602	Six jeunes sur dix ont une aire de jeux à moins de 300 mètres
+606	Marta et Emma sont inventées. Les données qui suivent sont vraies.
+615	Plus la couleur est intense, plus le quartier convient à Marta et Emma. En tête :
+624	La ville compte 120 écoles publiques, de la maternelle au lycée.
+639	Les lignes relient les points de même valeur, comme les isobares de la météo.
+651	Les vols à la tire sont moins de la moitié de la moyenne italienne, les vols avec violence en revanche plus nombreux.
+658	D’environ 2 800 € le mètre carré dans le centre historique à moins de 1 900 dans la périphérie sud.
+665	Presque partout, oui. Neuf habitants sur dix ont une école ou une crèche à moins de 500 mètres.
+671	Deux Triestins sur trois se sentent en sécurité en marchant seuls la nuit, un peu plus que la moyenne italienne.
+684	Change les critères, cherche ta rue, touche un point de la carte. Ces données étaient déjà à toi. Maintenant, tu les vois.
+687	Prix abordable, fraîcheur, école, aire de jeux et espace canin à proximité. Des archives différentes deviennent une seule carte.
+704	Si Trieste était un immeuble de 100 locataires, 29 auraient au moins 65 ans et 10 moins de 15. Emma serait une précieuse rareté.
+707	Le satellite mesure la température des toits et des rues. Dans le centre historique, elle atteint en moyenne 43 °C ; sur la Costiera, elle s’arrête à 38.
+708	Chaque colonne est une rue où la Commune a compté les véhicules. Entre 8 et 9 heures, il en passe 9 000. C’est l’heure de la cloche de l’école.
+709	Bus, pharmacie, école, aire de jeux, poste. Dans le centre, Marta trouve presque tout à moins de 500 mètres. Sur le plateau, beaucoup moins.
+712	Six jeunes sur dix ont une aire de jeux à moins de 300 mètres. Mais plus d’une aire sur trois se trouve là où, l’été, le sol dépasse 42 degrés.
+715	Dans un tableau, ce sont onze lignes de chiffres. Ici, elles deviennent un relief : le centre historique et la Costiera sont les sommets, les quartiers plus abordables les vallées.
+717	La donnée change, la ville reste. Là où c’était rouge, la verdure manque presque toujours. Entre les quartiers les plus verts et les plus gris, il y a 5 degrés.
+721	Elle sera en bonne compagnie : à Trieste, il y a plus de chiens que d’enfants. L’espace, c’est une autre histoire : seuls trois Triestins sur dix ont un espace canin à moins de 500 mètres.
+723	Avec elle arrivent Emma, sept ans, et un chien. Elle n’a pas de voiture et supporte mal la chaleur de l’été. Elle pourrait passer des semaines entre annonces et bouche-à-oreille. Ou demander à la ville.
+800	industrie et construction
+801	Un sur cinq travaille à son compte
+802	commerce, hôtels et restaurants
+803	transports, entrepôts et communications
+804	administrations, écoles, santé et autres services
+805	finance, immobilier, professions libérales et services aux entreprises
+808	Sur 100 Triestins qui travaillent, 34 sont dans les administrations, les écoles, la santé et les autres services. Un sur cinq travaille à son compte.
+it:Ora al Molo Bandiera # °C, vento # km/h, mare # °C	En ce moment au Molo Bandiera # °C, vent # km/h, mer # °C
+157	les autres
+191	Beaucoup de verdure
+245	jusqu’à 14 ans
+260	de 15 à 64 ans
+274	65 ans et plus
+353	100 Triestins, le soir
+646	Choisis ce qui compte pour toi : la carte s’assombrit là où la ville te ressemble le plus.
+676	Chaque jour, la ville produit des chiffres. Ils sont publics et appartiennent à tous, mais presque personne ne les a jamais vus.
+it:Più è intenso, più la zona somiglia a Marta ed Emma. In testa: #.	Plus la couleur est intense, plus le quartier convient à Marta et Emma. En tête : #.
+328	Plus de chiens que d’enfants
+252	Chiens enregistrés
+371	Enfants de moins de 15 ans
+258	Services à pied
+325	Loin du trafic
+152	Dégradé
+91	Relief

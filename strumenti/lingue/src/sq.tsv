@@ -221,3 +221,101 @@ it:# tratti misurati, dai bus	# segmente të matura, nga autobusët
 it:Le prime misure arrivano in un paio di minuti.	Matjet e para vijnë për disa minuta.
 it:# in servizio, dal GPS	# në shërbim, nga GPS
 it:Bus, in diretta: #	Autobusët, drejtpërdrejt: #
+13	makina
+15	errësirë
+16	qen
+17	shtëpi
+39	rreth
+43	sport
+44	çati
+45	gjelbërim
+60	qendër
+64	kënde lojërash
+65	punë
+69	shkolla
+71	rrugë
+72	zyra
+80	Autobus
+97	në këmbë
+100	kafshë
+102	fëmijë
+108	njerëz
+109	shërbime
+110	automjete
+132	banorë
+160	siguri
+164	Po qeni?
+172	Etapa #: #
+179	, deti # °C
+192	bujqësi
+222	Sa kushton?
+229	, era # km/h
+282	Me kë do të punojë?
+284	Po pas detyrave?
+317	nëpunës publikë
+344	Çdo simbol vlen # #
+360	A merret frymë në korrik?
+362	Po ti, ku do të jetoje?
+367	A kthehesh i qetë në shtëpi?
+398	A shkon Emma në shkollë në këmbë?
+401	Por në tetë dalin të gjithë
+403	Tani në Molo Bandiera # °C
+411	Sekreti janë pemët
+413	Marta kërkon shtëpi në Trieste
+416	Tani i bashkojmë të gjitha
+427	Kë do të takojë në shkallë?
+435	Pa makinë, numërojnë hapat
+441	Moti: # °C, #, era # km/h
+480	Sikur të punësuarit të ishin 100 veta
+521	Çdo simbol vlen një person në njëqind.
+549	Numërime në dy ditë pune të marsit 2019.
+552	ndihen të sigurt duke ecur vetëm në errësirë
+553	Dhe nëse ka etje: në qytet ka 231 çezma.
+566	Një familje në dy përbëhet nga një person i vetëm.
+583	Dy të dhëna pranë njëra-tjetrës shpjegojnë më shumë se njëqind tabela.
+590	Një e dhënë që shihet është një e dhënë për të cilën mund të diskutohet.
+601	Të dish cilat janë është hapi i parë për të mbjellë një pemë.
+602	Gjashtë të rinj në dhjetë kanë një kënd lojërash brenda 300 metrave
+606	Marta dhe Emma janë të sajuara. Të dhënat që vijnë janë të vërteta.
+615	Sa më e fortë ngjyra, aq më shumë zona u përshtatet Martës dhe Emmës. Në krye:
+624	Në qytet ka 120 shkolla shtetërore, nga kopshti te e mesmja.
+639	Vijat bashkojnë pikat me të njëjtën vlerë, si izobaret e motit.
+651	Vjedhjet me xhepa janë më pak se gjysma e mesatares italiane, grabitjet përkundrazi më shumë.
+658	Nga rreth 2.800 € për metër katror në qendrën historike në më pak se 1.900 në periferinë jugore.
+665	Pothuajse kudo mundet. Nëntë banorë në dhjetë kanë një shkollë ose çerdhe brenda 500 metrave.
+671	Dy triestinë në tre ndihen të sigurt duke ecur vetëm në errësirë, pak mbi mesataren italiane.
+684	Ndrysho kriteret, kërko rrugën tënde, prek një pikë në hartë. Këto të dhëna ishin tashmë të tuat. Tani i sheh.
+687	Çmim i arsyeshëm, freski, shkollë, kënd lojërash dhe hapësirë për qen afër. Arkiva të ndryshme bëhen një hartë e vetme.
+704	Sikur Triesti të ishte një pallat me 100 banorë, 29 do të ishin të paktën 65 vjeç dhe 10 nën 15. Emma do të ishte një rrallësi e çmuar.
+707	Sateliti mat temperaturën e çative dhe rrugëve. Në qendrën historike arrijnë mesatarisht 43 °C, në Costiera ndalen në 38.
+708	Çdo shtyllë është një rrugë ku Bashkia ka numëruar automjetet. Mes orës 8 dhe 9 kalojnë 9.000. Është e njëjta orë me ziles së shkollës.
+709	Autobus, farmaci, shkollë, një kënd lojërash, posta. Në qendër Marta gjen pothuajse gjithçka brenda 500 metrave. Në pllajë shumë më pak.
+712	Gjashtë të rinj në dhjetë kanë një kënd lojërash brenda 300 metrave. Por më shumë se një në tre ndodhet aty ku verës toka kalon 42 gradë.
+715	Në një tabelë janë njëmbëdhjetë rreshta numrash. Këtu bëhen reliev: qendra historike dhe Costiera janë majat, zonat më të përballueshme luginat.
+717	Ndryshon e dhëna, qyteti mbetet. Ku më parë ishte e kuqe, tani gjelbërimi pothuajse gjithmonë mungon. Mes zonave më të gjelbra dhe atyre më gri ka 5 gradë.
+721	Do të jetë në shoqëri të mirë: në Trieste ka më shumë qen se fëmijë. Hapësira është tjetër histori: vetëm tre triestinë në dhjetë kanë një hapësirë për qen brenda 500 metrave.
+723	Me të vijnë Emma, shtatë vjeç, dhe një qen. Nuk ka makinë dhe verës vuan nga vapa. Mund të kalonte javë mes njoftimeve dhe fjalëve gojë më gojë. Ose të pyeste qytetin.
+800	industri dhe ndërtim
+801	Një në pesë punon për vete
+802	tregti, hotele dhe restorante
+803	transport, magazina dhe komunikim
+804	zyra publike, shkolla, shëndetësi dhe shërbime të tjera
+805	financë, pasuri të paluajtshme, profesione dhe shërbime për bizneset
+808	Nga 100 triestinë që punojnë, 34 janë në zyra publike, shkolla, shëndetësi dhe shërbime të tjera. Një në pesë punon për vete.
+it:Ora al Molo Bandiera # °C, vento # km/h, mare # °C	Tani në Molo Bandiera # °C, era # km/h, deti # °C
+157	të tjerët
+191	Shumë gjelbërim
+245	deri në 14 vjeç
+260	nga 15 deri në 64 vjeç
+274	65 vjeç e lart
+353	100 triestinë, në mbrëmje
+646	Zgjidh çfarë ka rëndësi për ty: harta errësohet aty ku qyteti të përshtatet më shumë.
+676	Çdo ditë qyteti prodhon numra. Janë publikë dhe u përkasin të gjithëve, por pothuajse askush nuk i ka parë ndonjëherë.
+it:Più è intenso, più la zona somiglia a Marta ed Emma. In testa: #.	Sa më e fortë ngjyra, aq më shumë zona u përshtatet Martës dhe Emmës. Në krye: #.
+328	Më shumë qen se fëmijë
+252	Qen të regjistruar
+371	Fëmijë nën 15 vjeç
+258	Shërbime në këmbë
+325	Larg trafikut
+152	Hijëzim
+91	Reliev

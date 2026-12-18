@@ -221,3 +221,101 @@ it:# tratti misurati, dai bus	# kesim ölçüldü, otobüslerden
 it:Le prime misure arrivano in un paio di minuti.	İlk ölçümler birkaç dakika içinde gelir.
 it:# in servizio, dal GPS	# seferde, GPS’ten
 it:Bus, in diretta: #	Otobüsler, canlı: #
+13	arabalar
+15	karanlık
+16	köpekler
+17	ev
+39	yaklaşık
+43	spor
+44	çatılar
+45	yeşillik
+60	merkez
+64	oyun alanları
+65	iş
+69	okullar
+71	sokaklar
+72	ofisler
+80	Otobüs
+97	yürüyerek
+100	hayvanlar
+102	çocuklar
+108	insanlar
+109	hizmetler
+110	araçlar
+132	sakinler
+160	güvenlik
+164	Peki köpek?
+172	Durak #: #
+179	, deniz # °C
+192	tarım
+222	Ne kadar tutar?
+229	, rüzgâr # km/h
+282	Kiminle çalışacak?
+284	Peki ödevden sonra?
+317	kamu çalışanları
+344	Her simge # # değerinde
+360	Temmuzda nefes alınır mı?
+362	Peki sen nerede yaşardın?
+367	Eve rahat dönülür mü?
+398	Emma okula yürüyerek gidiyor mu?
+401	Ama saat sekizde herkes çıkıyor
+403	Şu an Molo Bandiera’da # °C
+411	Sır ağaçlarda
+413	Marta Trieste’de ev arıyor
+416	Şimdi hepsini birleştirelim
+427	Merdivende kiminle karşılaşacak?
+435	Arabasız, adımlar önemli
+441	Hava: # °C, #, rüzgâr # km/h
+480	Çalışanlar 100 kişi olsaydı
+521	Her simge yüz kişiden birini temsil eder.
+549	Mart 2019’da iki iş gününde yapılan sayımlar.
+552	karanlıkta yalnız yürürken kendini güvende hissediyor
+553	Susarsa da: şehirde 231 çeşme var.
+566	Her iki haneden biri tek kişiden oluşuyor.
+583	Yan yana iki veri yüz tablodan fazlasını anlatır.
+590	Görülen bir veri, tartışılabilen bir veridir.
+601	Hangileri olduğunu bilmek, ağaç dikmenin ilk adımıdır.
+602	Her on gençten altısının 300 metre içinde bir oyun alanı var
+606	Marta ile Emma hayali. Sonraki veriler gerçek.
+615	Renk ne kadar yoğunsa, bölge Marta ile Emma’ya o kadar uygun. Başta:
+624	Şehirde anaokulundan liseye 120 devlet okulu var.
+639	Çizgiler, hava haritasındaki izobarlar gibi aynı değerdeki noktaları birleştirir.
+651	Yankesicilik İtalya ortalamasının yarısından az, gasp ise daha fazla.
+658	Tarihi merkezde metrekaresi yaklaşık 2.800 €’dan güney banliyöde 1.900’ün altına.
+665	Neredeyse her yerde. Her on sakinden dokuzunun 500 metre içinde bir okulu veya kreşi var.
+671	Her üç Triestelıdan ikisi karanlıkta yalnız yürürken kendini güvende hissediyor, İtalya ortalamasının biraz üstünde.
+684	Ölçütleri değiştir, sokağını ara, haritada bir noktaya dokun. Bu veriler zaten seninti. Artık onları görüyorsun.
+687	Uygun fiyat, serinlik, okul, oyun alanı ve köpek alanı yakında. Farklı arşivler tek bir haritaya dönüşüyor.
+704	Trieste 100 kiracılı bir apartman olsaydı, 29’u en az 65, 10’u 15 yaşın altında olurdu. Emma değerli bir nadirlik olurdu.
+707	Uydu, çatıların ve sokakların sıcaklığını ölçer. Tarihi merkezde ortalama 43 °C’ye ulaşır, Costiera’da 38’de kalır.
+708	Her sütun, Belediyenin araç saydığı bir sokak. Saat 8 ile 9 arasında 9.000 araç geçiyor. Okul zilinin çaldığı saat.
+709	Otobüs, eczane, okul, oyun alanı, postane. Merkezde Marta neredeyse her şeyi 500 metre içinde bulur. Platoda çok daha az.
+712	Her on gençten altısının 300 metre içinde bir oyun alanı var. Ama her üç alandan biri, yazın toprağın 42 dereceyi aştığı yerde.
+715	Bir tabloda on bir satır sayıdır. Burada bir rölyefe dönüşür: tarihi merkez ve Costiera zirveler, daha uygun bölgeler vadiler.
+717	Veri değişir, şehir kalır. Önce kırmızı olan yerde şimdi yeşillik neredeyse hep eksik. En yeşil ve en gri bölgeler arasında 5 derece fark var.
+721	İyi bir arkadaşlığı olacak: Trieste’de çocuktan çok köpek var. Alan ise başka konu: Triestelıların yalnızca onda üçünün 500 metre içinde köpek alanı var.
+723	Onunla birlikte yedi yaşındaki Emma ve bir köpek geliyor. Arabası yok ve yaz sıcağından bunalıyor. Haftalarca ilanlar ve kulaktan kulağa arasında geçirebilir. Ya da şehre sorabilir.
+800	sanayi ve inşaat
+801	Beşte biri kendi hesabına çalışıyor
+802	ticaret, oteller ve restoranlar
+803	ulaşım, depolama ve iletişim
+804	kamu daireleri, okullar, sağlık ve diğer hizmetler
+805	finans, emlak, serbest meslekler ve iş hizmetleri
+808	Çalışan her 100 Triestelıdan 34’ü kamu daireleri, okullar, sağlık ve diğer hizmetlerde. Beşte biri kendi hesabına çalışıyor.
+it:Ora al Molo Bandiera # °C, vento # km/h, mare # °C	Şu an Molo Bandiera’da # °C, rüzgâr # km/h, deniz # °C
+157	diğerleri
+191	Bol yeşillik
+245	14 yaşa kadar
+260	15–64 yaş
+274	65 yaş ve üstü
+353	100 Triesteli, akşam
+646	Senin için önemli olanı seç: harita, şehrin sana en çok uyduğu yerde koyulaşır.
+676	Şehir her gün sayılar üretir. Herkese açıktır ve herkesindir, ama neredeyse kimse onları görmemiştir.
+it:Più è intenso, più la zona somiglia a Marta ed Emma. In testa: #.	Renk ne kadar yoğunsa, bölge Marta ile Emma’ya o kadar uygun. Başta: #.
+328	Çocuktan çok köpek
+252	Kayıtlı köpekler
+371	15 yaş altı çocuklar
+258	Yürüme mesafesinde hizmetler
+325	Trafikten uzak
+152	Renk geçişi
+91	Rölyef

@@ -10,7 +10,7 @@ const LINGUE=[
 const CODICI=LINGUE.map(l=>l[0]),D={},ATTR=['title','aria-label','placeholder','data-tip','alt'];
 let L='it',dz=null,re=[],fatto=new WeakMap,orig=new WeakMap,oa=new WeakMap,mo=null,attesa=[];
 window.LINGUA=(c,d)=>{D[c]=d;const f=attesa.filter(a=>a[0]===c);attesa=attesa.filter(a=>a[0]!==c);f.forEach(a=>a[1]())};
-const carica=c=>new Promise(ok=>{if(D[c]||c==='it')return ok();attesa.push([c,ok]);const s=document.createElement('script');s.src=`lingue/${c}.js?v=2`;s.onerror=()=>{D[c]={};ok()};document.head.appendChild(s)});
+const carica=c=>new Promise(ok=>{if(D[c]||c==='it')return ok();attesa.push([c,ok]);const s=document.createElement('script');s.src=`lingue/${c}.js?v=3`;s.onerror=()=>{D[c]={};ok()};document.head.appendChild(s)});
 const NUM=/^-?\d{1,3}(?:\.\d{3})+(?:,\d+)?$|^-?\d+,\d+$/;
 function numero(v){if(L==='it'||!NUM.test(v))return v;const n=+v.replace(/\./g,'').replace(',','.'),d=(v.split(',')[1]||'').length;return n.toLocaleString(L,{minimumFractionDigits:d,maximumFractionDigits:d})}
 function prepara(){

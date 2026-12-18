@@ -221,3 +221,101 @@ it:# tratti misurati, dai bus	# izmjerenih dionica, iz autobusa
 it:Le prime misure arrivano in un paio di minuti.	Prva mjerenja stižu za par minuta.
 it:# in servizio, dal GPS	# u prometu, iz GPS-a
 it:Bus, in diretta: #	Autobusi, uživo: #
+13	auto
+15	mrak
+16	psi
+17	stan
+39	oko
+43	sport
+44	krovovi
+45	zelenilo
+60	centar
+64	igrališta
+65	posao
+69	škole
+71	ceste
+72	uredi
+80	Autobus
+97	pješice
+100	životinje
+102	djeca
+108	ljudi
+109	usluge
+110	vozila
+132	stanovnici
+160	sigurnost
+164	A pas?
+172	Etapa #: #
+179	, more # °C
+192	poljoprivreda
+222	Koliko košta?
+229	, vjetar # km/h
+282	S kim će raditi?
+284	A nakon zadaće?
+317	javni službenici
+344	Svaki simbol vrijedi # #
+360	Može li se u srpnju disati?
+362	A ti, gdje bi živio?
+367	Vraća li se kući mirno?
+398	Ide li Emma u školu pješice?
+401	Ali u osam svi izlaze
+403	Sada na Molu Bandiera # °C
+411	Tajna su stabla
+413	Marta traži stan u Trstu
+416	Sad spojimo sve zajedno
+427	Koga će sresti na stubištu?
+435	Bez auta važni su koraci
+441	Vrijeme: # °C, #, vjetar # km/h
+480	Kad bi zaposleni bili 100 ljudi
+521	Svaki simbol vrijedi jednu osobu od sto.
+549	Brojanja u dva radna dana u ožujku 2019.
+552	osjećaju se sigurno hodajući sami po mraku
+553	A ako je žedan: u gradu ima 231 česma.
+566	Svako drugo kućanstvo čini jedna osoba.
+583	Dva podatka jedan uz drugi objašnjavaju više od sto tablica.
+590	Podatak koji se vidi podatak je o kojem se može raspravljati.
+601	Znati koja su to mjesta prvi je korak da se posadi stablo.
+602	Šestero mladih od desetero ima igralište unutar 300 metara
+606	Marta i Emma su izmišljene. Podaci koji slijede su stvarni.
+615	Što je boja jača, to zona više odgovara Marti i Emmi. Na vrhu:
+624	U gradu ima 120 državnih škola, od vrtića do srednjih.
+639	Linije spajaju točke iste vrijednosti, kao izobare na vremenskoj karti.
+651	Džepnih krađa ima upola manje od talijanskog prosjeka, a razbojništava više.
+658	Od oko 2.800 € po kvadratnom metru u starom gradu do manje od 1.900 na južnoj periferiji.
+665	Gotovo svugdje može. Devet stanovnika od deset ima školu ili vrtić unutar 500 metara.
+671	Dva od tri Tršćanina osjećaju se sigurno hodajući sami po mraku, nešto više od talijanskog prosjeka.
+684	Promijeni kriterije, potraži svoju ulicu, dodirni točku na karti. Ovi podaci već su bili tvoji. Sad ih vidiš.
+687	Pristupačna cijena, svježina, škola, igralište i prostor za pse u blizini. Različiti arhivi postaju jedna karta.
+704	Da je Trst zgrada sa 100 stanara, 29 bi imalo barem 65 godina, a 10 manje od 15. Emma bi bila dragocjena rijetkost.
+707	Satelit mjeri temperaturu krovova i cesta. U starom gradu u prosjeku dosežu 43 °C, na Costieri se zaustavljaju na 38.
+708	Svaki stupac je ulica na kojoj je Općina brojila vozila. Između 8 i 9 prođe ih 9.000. To je isto vrijeme kad zvoni školsko zvono.
+709	Autobus, ljekarna, škola, igralište, pošta. U centru Marta nađe gotovo sve unutar 500 metara. Na Krasu mnogo manje.
+712	Šestero mladih od desetero ima igralište unutar 300 metara. No više od jednog igrališta od tri nalazi se tamo gdje se tlo ljeti zagrije iznad 42 stupnja.
+715	U tablici je to jedanaest redaka brojeva. Ovdje postaju reljef: stari grad i Costiera su vrhovi, pristupačnije zone doline.
+717	Mijenja se podatak, grad ostaje. Gdje je prije bilo crveno, sad gotovo uvijek nedostaje zelenila. Između najzelenijih i najsivijih zona razlika je 5 stupnjeva.
+721	Bit će u dobrom društvu: u Trstu ima više pasa nego djece. S prostorom je druga priča: samo tri Tršćanina od deset imaju prostor za pse unutar 500 metara.
+723	S njom dolaze Emma, sedam godina, i pas. Nema auto i ljeti teško podnosi vrućinu. Mogla bi tjednima tražiti po oglasima i preko poznanika. Ili pitati grad.
+800	industrija i graditeljstvo
+801	Svaki peti radi za sebe
+802	trgovina, hoteli i restorani
+803	promet, skladišta i komunikacije
+804	javni uredi, škole, zdravstvo i druge usluge
+805	financije, nekretnine, profesije i poslovne usluge
+808	Od 100 Tršćana koji rade, 34 su u javnim uredima, školama, zdravstvu i drugim uslugama. Svaki peti radi za sebe.
+it:Ora al Molo Bandiera # °C, vento # km/h, mare # °C	Sada na Molu Bandiera # °C, vjetar # km/h, more # °C
+157	ostali
+191	Puno zelenila
+245	do 14 godina
+260	od 15 do 64 godine
+274	65 godina i više
+353	100 Tršćana, navečer
+646	Odaberi što ti je važno: karta tamni ondje gdje ti grad najviše odgovara.
+676	Grad svaki dan proizvodi brojeve. Javni su i pripadaju svima, ali ih gotovo nitko nikad nije vidio.
+it:Più è intenso, più la zona somiglia a Marta ed Emma. In testa: #.	Što je boja jača, to zona više odgovara Marti i Emmi. Na vrhu: #.
+328	Više pasa nego djece
+252	Registrirani psi
+371	Djeca mlađa od 15
+258	Usluge pješice
+325	Daleko od prometa
+152	Sjenčanje
+91	Reljef
