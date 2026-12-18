@@ -1,4 +1,4 @@
-// La città che si muove: bus veri (GPS). Niente traffico o passanti simulati.
+// La città che si muove: bus veri (GPS) e navi da crociera dal calendario del terminal. Niente traffico o passanti simulati.
 // Dati in data/vita.js (strumenti/vita/genera.py). D: dati; A: {hgt,st}
 function vita(T,B,D,A){
  const{hgt,st}=A,K=D.K,by=q=>Uint8Array.from(atob(q),c=>c.charCodeAt(0)),u2=q=>new Uint16Array(by(q).buffer),pt=q=>Float32Array.from(u2(q),v=>v/K);
@@ -33,4 +33,25 @@ function vita(T,B,D,A){
  function disegnaBus(L){let w=0,k=0;const g=lim(st.d/520,1,2);for(const b of L){if(b.mare){if(k<12)metti(traghetto,k++,b.x,b.y,0,b.dx||1,b.dy||0,0,1);continue}if(w>=NB)break;const dx=b.dx??1,dy=b.dy??0,la=b.g?1.65:0,x=b.x+dy*la,y=b.y-dx*la;metti(bus,w++,x,y,Math.max(0,hgt(x,y))+.12,dx,dy,lim((hgt(x+dx*5,y+dy*5)-hgt(x-dx*5,y-dy*5))/10,-.25,.25),g)}bus.count=w;traghetto.count=k;bus.instanceMatrix.needsUpdate=traghetto.instanceMatrix.needsUpdate=true}
  const capolinea=b=>b.g?Q.fn[pf[po[b.g.p+1]-1]]:'';
  const roma=d=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).map(q=>[q.type,q.value]));return{g:`${p.year}-${p.month}-${p.day}`,o:`${p.hour}:${p.minute}`,h:+p.hour+p.minute/60}};
- return{aggancia,segui,disegnaBus,capolinea,roma,bus,palina,traghetto,fermate:{x:i=>FP[i*2],y:i=>FP[i*2+1],nome:i=>Q.fn[i],id:i=>Q.fi[i],indice:f=>fi.get(f),n:Q.fi.length}}}
+ // ---------- navi da crociera alla Stazione Marittima. Misure delle navi indicative: lunghezza, larghezza
+ const NAVI={'Artemis':[60,11],'Athena':[60,11],'Wind Spirit':[134,16],'Marina':[239,32],'MSC Splendida':[333,38],'Allura':[241,32],'Sonata':[241,32],'Aurelia':[181,25],'Norwegian Aura':[344,42],'Marella Discovery 2':[264,32],'Marella Explorer':[262,32],'Enchanted Princess':[330,38],'Oosterdam':[285,32],'Mein Schiff 4':[293,36],'AIDAblu':[253,32],'Queen Elizabeth':[294,32],'Disney Wish':[341,39],'Azura':[290,36],'Aroya':[335,40],'Seven Seas Prestige':[257,33],'Amangati':[183,23],'Orient Express Corinthian':[220,25],'Silver Spirit':[211,27],'Silver Nova':[244,30],'Silver Dawn':[213,27],'Amera':[205,28],'Costa Deliziosa':[294,32]};
+ // ormeggi: spigolo a terra, direzione del molo, verso l'acqua. Il calendario non dice il molo: prima il lato nord-est, poi il sud-ovest
+ const MOLI=[[[7359,4893],[-.711,.703],[.703,.711]],[[7278,4808],[-.654,.756],[-.756,-.654]]];
+ function nave(L,W,vetro){const f=forma(),hs=L>240?9.5:L>120?6.5:3.6,pi=L>300?10:L>240?8:L>180?6:L>120?3:2,dk=2.9,s=new THREE.Shape(),a=L/2,w=W/2;s.moveTo(-a,-w*.82);s.lineTo(-a*.9,-w);s.lineTo(a*.55,-w);s.quadraticCurveTo(a*.86,-w*.7,a,0);s.quadraticCurveTo(a*.86,w*.7,a*.55,w);s.lineTo(-a*.9,w);s.lineTo(-a,w*.82);
+  const g=new THREE.ExtrudeGeometry(s,{depth:hs+.8,bevelEnabled:false,curveSegments:8});g.rotateX(-Math.PI/2);g.translate(0,-.8,0);f.add(g,'#eef1f4');f.box(-L*.02,hs*.42,0,L*.8,.9,W+.06,'#5d6570');
+  for(let i=0;i<pi;i++){const k=1-i*.022,l=L*(.8-i*.012-(i>pi-3?.16:0)),x=-L*.055-i*L*.004;f.box(x,hs+i*dk,0,l,dk-.35,W*.93*k,'#f7f8fa');f.box(x,hs+i*dk+dk-.35,0,l+1,.35,W*.97*k,'#dfe3e8');f.box(x,hs+i*dk+.75,0,l-2,1.15,W*.93*k+.12,'#66707b')}
+  const t=hs+pi*dk;f.box(L*.2,t,0,L*.05,dk,W*.9,'#f7f8fa');f.box(L*.2,t+.8,0,L*.05+.2,1.2,W*.9+.2,'#49515b');f.box(-L*.24,t,0,L*.055,L>120?8:3,W*.36,'#4b525b',.8);f.box(L*.14,t,0,.6,L>120?9:5,.6,'#c6cbd1');
+  if(L>180)for(const z of[-1,1])for(let i=0;i<Math.round(L/22);i++)f.box(-L*.36+i*15,hs+.2,z*(W/2+.1),9,2,2,'#c9ced4');
+  const m=new THREE.Mesh(f.fine(),vetro?trasp:mat);if(vetro){m.renderOrder=6}else m.castShadow=m.receiveShadow=true;return m}
+ // la nave prevista è un vetro chiaro all'ormeggio; quella in porto secondo il calendario è piena
+ const trasp=new THREE.MeshLambertMaterial({vertexColors:true,transparent:true,opacity:.3,depthWrite:false});
+ const porto=new THREE.Group();T.s.add(porto);let chiave='';
+ // in porto: oggi, tra arrivo e partenza. Attesa: arriva entro 24 ore, o oggi e domani senza orario.
+ function navi(quando=new Date()){const r=roma(quando),d=roma(new Date(+quando+864e5)),ora=r.g+' '+r.o,fra=d.g+' '+r.o,
+  qui=D.navi.filter(v=>v[0]===r.g&&v[1]&&v[2]&&v[1]<=r.o&&r.o<v[2]),
+  attese=D.navi.filter(v=>v[1]?(v[0]+' '+v[1])>ora&&(v[0]+' '+v[1])<=fra:v[0]===r.g||v[0]===d.g),
+  dopo=D.navi.find(v=>(v[0]+' '+(v[1]||'00:00'))>ora&&!qui.includes(v)),
+  sc=[...qui.map(v=>[v,'qui']),...attese.map(v=>[v,'attesa'])].slice(0,2),k=sc.map(q=>q[1]+q[0].join()).join('|');let cambia=false;
+  if(k!==chiave){chiave=k;cambia=true;for(const m of[...porto.children]){porto.remove(m);m.geometry.dispose()}sc.forEach(([v,s],i)=>{const[L,W]=NAVI[v[3]]||[200,28],[c,dd,o]=MOLI[i],t=14+L/2,u=W/2+3,m=nave(L,W,s==='attesa');m.position.set(c[0]+dd[0]*t+o[0]*u,-.6+.2,-(c[1]+dd[1]*t+o[1]*u));m.rotation.y=Math.atan2(dd[1],dd[0]);m.userData={nome:v[3],stato:s,giorno:v[0]===r.g?'oggi':'domani',arrivo:v[1],fino:v[2],x:m.position.x,y:-m.position.z};porto.add(m)})}
+  return{qui,attese,dopo,cambia,nomi:porto.children.map(m=>m.userData)}}
+ return{navi,aggancia,segui,disegnaBus,capolinea,roma,bus,palina,traghetto,fermate:{x:i=>FP[i*2],y:i=>FP[i*2+1],nome:i=>Q.fn[i],id:i=>Q.fi[i],indice:f=>fi.get(f),n:Q.fi.length}}}

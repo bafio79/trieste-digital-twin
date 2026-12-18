@@ -1,0 +1,210 @@
+0	Autobus
+7	Stanovanje
+25	Grad
+37	Prikaz
+46	Dalje
+47	Svijetlo
+48	Zatvori
+53	Jezik
+54	Kartica
+79	Izgled
+81	Djeca
+88	Ljudi
+93	Usluge
+131	Saobraćaj
+153	Sigurnost
+112	Okolina
+114	Približi
+140	Udalji
+123	Natrag
+143	Ko smo
+145	Izbliza
+148	U brojkama
+150	Jezik: #
+162	Automatski
+167	Uživo
+184	Priča
+216	Kako funkcionira
+217	Kakav je kvart
+236	Doba dana
+237	Okreni prema sjeveru
+242	Svi izvori
+253	Izvori i licencije
+264	Istraži grad
+265	Istraži mapu
+286	Radovi i zatvaranja
+289	Položaj s GPS-a
+291	Pronađi svoj kvart
+300	Započni priču
+315	Saobraćaj uživo
+331	Natrag na sve teme
+357	Tražim autobuse koji dolaze…
+372	Ulica, kvart ili tema
+375	Nema aktualnih obavijesti.
+394	Još podataka o ovoj temi
+396	Šta prikazati na mapi
+399	Izvori, licencije i projekt
+409	Zatvori mapicu mjesta
+437	Pogled odozgo ili pod kutom
+439	Šta želiš saznati o Trstu?
+445	‹ Sve usluge u kvartu
+451	Stanica: dodirni za dolaske
+464	Povećaj ili smanji mapicu
+465	Trenutno nema autobusa u saobraćaju.
+499	Trieste in chiaro, natrag na početak
+501	# od # na ovom mjestu: dodirni ponovo
+542	Dolasci nisu dostupni. Pokušaj ponovo uskoro.
+545	Nema rezultata. Pokušaj s jednom riječju.
+557	Traži ulicu, kvart, spomenik ili temu
+560	Nema prijavljenih autobusa u sljedećih sat i pol
+581	Saobraćajne obavijesti nisu dostupne. Pokušaj ponovo uskoro.
+589	Položaji autobusa nisu dostupni. Pokušaj ponovo uskoro.
+620	Ili dodirni točku u gradu da otkriješ šta je u blizini.
+648	# autobusa u saobraćaju, s GPS-a. Dodirni autobus ili, izbliza, stanicu za dolaske.
+653	# aktualnih obavijesti. Trokut: radovi i zabrane. Crveni krug: zatvaranja i nesreće.
+727	Ostali jezici su jezici najbrojnijih zajednica u Trstu (Istat, strani stanovnici na dan 1. januara 2025.). Mašinski prevod: Claude. Interfejs je preveden, dulji tekstovi su na engleskom.
+230	Autobusi uživo
+248	Autobusi, uživo
+279	Obavijesti uživo
+269	Vrijeme uživo
+33	Tamno
+27	Zaustavi
+341	Pokreni dan
+9	Izađi
+120	Apoteka
+121	Apoteke
+55	Škola
+56	Škole
+165	Javna česma
+166	Javne česme
+141	Park za pse
+142	Parkovi za pse
+182	Autobusna stanica
+183	Autobusne stanice
+202	Dječje igralište
+221	Dječja igrališta
+126	Hitna služba
+89	Hitne službe
+147	Hitne službe
+268	Mjesto kulture
+285	Sportski objekt
+423	Javni ured ili pošta
+454	Bolnica ili zdravstveni centar
+431	Jaslice ili vrtić
+381	Javni uredi i pošte
+310	Apoteke i bolnice
+303	Policija i hitne službe
+235	Jaslice i vrtići
+198	Historijsko naslijeđe
+297	Crkve i spomenici
+180	Vrijedi posjetiti
+384	Upisano kulturno dobro,
+155	Trajekt
+30	Linija
+36	Prema
+158	stiže
+151	Sljedeći:
+178	, # u kvartu
+293	#, do 500 metara
+466	Kvartovi i sela, od najbližeg
+478	Kvartovi i sela, od najbolje opremljenog
+386	Šta je unutar 500 metara
+21	# min
+111	# minuta
+41	metara
+74	blizu
+107	daleko
+209	vrlo blizu
+169	Bez datacije
+239	Prije 1919.
+188	Novije
+319	1981.–početak 2000-ih
+26	Period
+340	Izgrađeno:
+181	Fasada: #
+135	snimljeno
+193	rekonstruisano
+194	rekonstruisana
+176	stilizovano
+228	nije nacrtano
+318	još nije izmjereno
+366	Koliko košta kupnja?
+361	A najam?
+516	Gdje ima više stanova bez stanovnika?
+308	Gdje živi grad?
+493	Gdje je stanovništvo najstarije?
+487	Koliko su mala kućanstva?
+339	Gdje je ljeti najtoplije?
+405	Koliko je zelenila okolo?
+322	Kakav zrak dišemo?
+373	Šta stigneš pješice?
+546	Koliko je daleko apoteka ili bolnica?
+359	Gdje je psu lijepo?
+515	Kako saobraćaj diše tokom dana?
+450	Gdje dominiraju velike ceste?
+397	Gdje ima više mladih?
+491	Koliko je daleko dječje igralište?
+421	Koliko je blizu škola?
+283	Gdje se baviti sportom?
+442	Koliko je blizu hitna služba?
+440	Gdje je historija najgušća?
+347	Koliko se grad uzdiže?
+378	Kada je grad nastao?
+163	Ko radi
+117	Odrastanje
+170	Osjećaj
+125	Kretanje
+95	Turizam
+92	Resursi
+77	Životinje
+455	Koliko stanova ugošćuje turiste?
+443	Kad bi Trst bio 100 ljudi
+468	Škole, jaslice i sport u brojkama
+370	Voda, otpad, energija
+323	Čime se bavimo?
+298	Kako se krećemo?
+420	Koliko se osjećamo sigurno?
+376	Više pasa ili više djece?
+82	Kriteriji
+272	Pristupačna cijena
+254	Svježe ljeti
+223	Škola u blizini
+312	Igralište u blizini
+263	Park za pse u blizini
+410	Apoteka ili bolnica u blizini
+220	Najbolje se podudaraju
+422	Izaberi barem jedan kriterij.
+543	Izaberi šta ti je važno, mapa odgovara
+212	€/m² mjesečno
+206	dobara po km²
+276	objekata po km²
+316	stanovnika po hektaru
+261	vozila na sat
+210	bodova od 100
+211	usluga od 5
+208	indeks 0–100
+195	% starijih od 65
+277	% mlađih od 15
+446	% jednočlanih kućanstava
+85	Zabrana
+49	Zatvoreno
+8	Gužva
+149	Nesreća
+233	Sužena traka
+338	Zabrana za teška vozila
+387	Zabrana za opasne materije
+348	Naizmjenični jednosmjerni saobraćaj
+259	aktualnih obavijesti
+it:fino a #	do #
+it:# e oltre	# i više
+it:# e oltre m	# m i više
+it:Ogni simbolo vale #	Svaki simbol vrijedi #
+it:Area cani, #	Park za pse, #
+768	Luka
+771	#, očekuje se danas
+772	#, očekuje se u #
+773	#, očekuje se sutra
+778	#, očekuje se sutra u #
+779	#, u luci do #
+780	Kruzeri u luci
+782	Danas se ne očekuje nijedan kruzer.

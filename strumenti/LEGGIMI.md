@@ -33,3 +33,13 @@ Cameo nascosto: "Il tuffo" (Santarossa, Moro) sopra lo scalone di San Giovanni. 
 Regola per i beni storici: **mai finestre inventate** su chiese, campanili, mura, castelli, torri e resti antichi. O si modellano sulle foto libere, o restano ciechi e la scheda lo dice. Prima di modellare, controllare che il volume sia quello giusto con la pianta e il nome della via.
 
 Regola: una facciata è "dal vero" solo se viene da una foto aperta. Quelle ricostruite non hanno balconi né portoni e la scheda dell'edificio le dichiara tali. Chiese, capannoni, rimesse e annessi (tipi `Y|…`) hanno un segno generico, e la scheda lo dice; i muri ciechi che spuntano sopra i vicini hanno solai e finestrelle. Restano lisci solo i volumi coperti da altri.
+
+## Lingue
+
+Il sito è scritto in italiano. `lingue.js` sostituisce i testi visibili con la traduzione della lingua scelta (tastino in alto a destra, oppure `?l=sl` nell'indirizzo; al primo accesso segue la lingua del browser).
+
+- `python strumenti/lingue/estrai.py` raccoglie le frasi italiane da `app.js`, `index.html`, `monumenti.js` e `data/meta.js`; le nuove vanno in coda a `src/chiavi.json` senza spostare i numeri delle vecchie.
+- Le traduzioni stanno in `src/<codice>.tsv`: `numero<TAB>traduzione`, oppure `it:<frase italiana><TAB>traduzione`. `#` è un valore inserito dal codice (numero o nome).
+- `python strumenti/lingue/costruisci.py` scrive `lingue/<codice>.js`.
+- Italiano, sloveno e inglese sono completi. Le altre lingue sono quelle delle comunità straniere più numerose (Istat, residenti al 1° gennaio 2025): hanno tradotta l'interfaccia (`src/nucleo.json`), il resto compare in inglese.
+- Traduzione automatica di Claude, da far rileggere a madrelingua.

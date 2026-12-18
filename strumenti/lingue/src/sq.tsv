@@ -1,0 +1,210 @@
+0	Autobus
+7	Banesa
+25	Qyteti
+37	Pamja
+46	Përpara
+47	E çelët
+48	Mbyll
+53	Gjuha
+54	Skeda
+79	Pamja
+81	Fëmijët
+88	Njerëzit
+93	Shërbimet
+131	Trafiku
+153	Siguria
+112	Mjedisi
+114	Afro
+140	Largo
+123	Prapa
+143	Kush jemi
+145	Nga afër
+148	Në shifra
+150	Gjuha: #
+162	Automatik
+167	Drejtpërdrejt
+184	Rrëfimi
+216	Si funksionon
+217	Si është zona
+236	Ora e ditës
+237	Orientohu në veri
+242	Të gjitha burimet
+253	Burimet dhe licencat
+264	Eksploro qytetin
+265	Eksploro hartën
+286	Punime dhe mbyllje
+289	Pozicioni nga GPS
+291	Gjej zonën tënde
+300	Fillo rrëfimin
+315	Trafiku drejtpërdrejt
+331	Kthehu te të gjitha temat
+357	Po kërkoj autobusët që vijnë…
+372	Rrugë, lagje ose temë
+375	Asnjë njoftim aktual.
+394	Më shumë të dhëna për këtë temë
+396	Çfarë të shfaqet në hartë
+399	Burimet, licencat dhe projekti
+409	Mbyll skedën e vendit
+437	Pamje nga lart ose e pjerrët
+439	Çfarë dëshiron të dish për Triesten?
+445	‹ Të gjitha shërbimet e zonës
+451	Stacion: prek për mbërritjet
+464	Zmadho ose zvogëlo skedën
+465	Asnjë autobus në shërbim tani.
+499	Trieste in chiaro, kthehu në fillim
+501	# nga # në këtë pikë: prek përsëri
+542	Mbërritjet nuk janë të disponueshme. Provo përsëri pas pak.
+545	Asnjë rezultat. Provo me një fjalë të vetme.
+557	Kërko një rrugë, një lagje, një monument ose një temë
+560	Asnjë autobus i sinjalizuar në orën e gjysmë në vijim
+581	Njoftimet rrugore nuk janë të disponueshme. Provo përsëri pas pak.
+589	Pozicionet e autobusëve nuk janë të disponueshme. Provo përsëri pas pak.
+620	Ose prek një pikë të qytetit për të zbuluar çfarë ka përreth.
+648	# autobusë në shërbim, nga GPS. Prek një autobus ose, nga afër, një stacion për mbërritjet.
+653	# njoftime aktuale. Trekëndësh: punime dhe ndalime. Rreth i kuq: mbyllje dhe aksidente.
+727	Gjuhët e tjera janë ato të komuniteteve më të mëdha në Trieste (Istat, banorë të huaj më 1 janar 2025). Përkthim automatik nga Claude: ndërfaqja është e përkthyer, tekstet e gjata janë në anglisht.
+230	Autobusët drejtpërdrejt
+248	Autobusët, drejtpërdrejt
+279	Njoftime drejtpërdrejt
+269	Moti drejtpërdrejt
+33	E errët
+27	Ndalo
+341	Nis ditën
+9	Dil
+120	Farmaci
+121	Farmaci
+55	Shkollë
+56	Shkolla
+165	Krua
+166	Kroje
+141	Park për qen
+142	Parqe për qen
+182	Stacion autobusi
+183	Stacione autobusi
+202	Kënd lojërash
+221	Kënde lojërash
+126	Shërbim emergjence
+89	Shërbime emergjence
+147	Shërbimet e emergjencës
+268	Vend kulture
+285	Objekt sportiv
+423	Zyrë publike ose poste
+454	Spital ose qendër shëndetësore
+431	Çerdhe ose kopsht
+381	Zyra publike dhe posta
+310	Farmaci dhe spitale
+303	Policia dhe ndihma
+235	Çerdhe dhe kopshte
+198	Trashëgimia historike
+297	Kisha dhe monumente
+180	Për t’u vizituar
+384	Pasuri historike e regjistruar,
+155	Traget
+30	Linja
+36	Drejt
+158	po vjen
+151	Tjetri:
+178	, # në zonë
+293	#, brenda 500 metrave
+466	Lagje dhe fshatra, nga më i afërti
+478	Lagje dhe fshatra, nga më i shërbyeri
+386	Çfarë ka brenda 500 metrave
+21	# min
+111	# minuta
+41	metra
+74	afër
+107	larg
+209	shumë afër
+169	Pa datë
+239	Para 1919
+188	Më të rejat
+319	1981–fillimi i viteve 2000
+26	Epoka
+340	Ndërtuar:
+181	Fasada: #
+135	reale
+193	e rindërtuar
+194	të rindërtuara
+176	e stilizuar
+228	e pavizatuar
+318	ende e pamatur
+366	Sa kushton të blesh?
+361	Po me qira?
+516	Ku ka më shumë banesa pa banorë?
+308	Ku jeton qyteti?
+493	Ku është popullsia më e moshuar?
+487	Sa të vogla janë familjet?
+339	Ku digjet në verë?
+405	Sa gjelbërim ka përreth?
+322	Çfarë ajri thithim?
+373	Ku arrin në këmbë?
+546	Sa larg është një farmaci ose një spital?
+359	Ku ndihet mirë një qen?
+515	Si merr frymë trafiku gjatë një dite?
+450	Ku rëndojnë rrugët e mëdha?
+397	Ku ka më shumë të rinj?
+491	Sa larg është një kënd lojërash?
+421	Sa afër është shkolla?
+283	Ku bëhet sport?
+442	Sa afër është një shërbim emergjence?
+440	Ku përqendrohet historia?
+347	Sa ngrihet qyteti?
+378	Kur lindi qyteti?
+163	Kush punon
+117	Rritja
+170	Perceptimi
+125	Lëvizja
+95	Turizmi
+92	Burimet
+77	Kafshët
+455	Sa banesa presin turistë?
+443	Sikur Triestja të ishte 100 njerëz
+468	Shkolla, çerdhe dhe sport në shifra
+370	Ujë, mbetje, energji
+323	Çfarë pune bëjmë?
+298	Si lëvizim?
+420	Sa të sigurt ndihemi?
+376	Më shumë qen apo më shumë fëmijë?
+82	Kriteret
+272	Çmim i arsyeshëm
+254	Freski në verë
+223	Shkollë afër
+312	Kënd lojërash afër
+263	Park për qen afër
+410	Farmaci ose spital afër
+220	Më të përshtatshmet
+422	Zgjidh të paktën një kriter.
+543	Zgjidh çfarë ka rëndësi për ty, harta përgjigjet
+212	€/m² në muaj
+206	pasuri për km²
+276	objekte për km²
+316	banorë për hektar
+261	automjete në orë
+210	pikë nga 100
+211	shërbime nga 5
+208	indeksi 0–100
+195	% mbi 65 vjeç
+277	% nën 15 vjeç
+446	% familje me një person
+85	Ndalim
+49	E mbyllur
+8	Radhë
+149	Aksident
+233	Korsi e ngushtuar
+338	Ndalim për mjetet e rënda
+387	Ndalim për mallra të rrezikshme
+348	Njëkahëshe me alternim
+259	njoftime aktuale
+it:fino a #	deri në #
+it:# e oltre	# e më shumë
+it:# e oltre m	# m e më shumë
+it:Ogni simbolo vale #	Çdo simbol vlen #
+it:Area cani, #	Park për qen, #
+768	Porti
+771	#, pritet sot
+772	#, pritet në #
+773	#, pritet nesër
+778	#, pritet nesër në #
+779	#, në port deri në #
+780	Anije turistike në port
+782	Sot nuk pritet asnjë anije turistike.

@@ -1,0 +1,793 @@
+0	Bus
+1	Age
+2	Hours
+3	Street
+4	now
+5	hours
+6	Air
+7	Housing
+8	Queue
+9	Exit
+10	Months
+11	Nurseries
+12	Theme
+13	cars
+14	sites
+15	dark
+16	dogs
+17	home
+18	homes
+19	motorbikes
+20	copper
+21	# min
+22	Water
+23	Heat
+24	Cameo
+25	City
+26	Period
+27	Stop
+28	Inps,
+29	Beds
+30	Line
+31	Middle
+32	District
+33	Dark
+34	Sport
+35	Green
+36	Towards
+37	View
+38	water
+39	about
+40	period
+41	metres
+42	nights
+43	sport
+44	roofs
+45	green
+46	Next
+47	Light
+48	Close
+49	Closed
+50	Istat,
+51	Roadworks
+52	Work
+53	Language
+54	Panel
+55	School
+56	Schools
+57	Species
+58	Road
+59	Education
+60	centre
+61	of two
+62	of three
+63	up to
+64	playgrounds
+65	work
+66	places
+67	doctors
+68	stone
+69	schools
+70	species
+71	streets
+72	offices
+73	trips
+74	nearby
+75	On foot
+76	Heights
+77	Animals
+78	Elderly
+79	Look
+80	Bus
+81	Children
+82	Criteria
+83	Culture
+84	Density
+85	No entry
+86	Energy
+87	Chart
+88	People
+89	Emergency services
+90	Waste
+91	Relief
+92	Resources
+93	Services
+94	Terrain
+95	Tourism
+96	Birds
+97	on foot
+98	rents
+99	heights
+100	animals
+101	elderly
+102	children
+103	reports
+104	secondary diploma
+105	and over
+106	by car
+107	far
+108	people
+109	services
+110	vehicles
+111	# minutes
+112	Environment
+113	Athletics
+114	Zoom in
+115	Castle
+116	Buy
+117	Growing up
+118	Façades
+119	Households
+120	Pharmacy
+121	Pharmacies
+122	The Dive
+123	Back
+124	Pre-school
+125	Getting around
+126	Emergency service
+127	Primary
+128	Next
+129	San Vito
+130	Synagogue
+131	Traffic
+132	residents
+133	match
+134	environment
+135	surveyed
+136	façades
+137	pharmacies
+138	# seconds
+139	Rent
+140	Zoom out
+141	Dog park
+142	Dog parks
+143	Who we are
+144	Comparison
+145	Up close
+146	Source: #.
+147	Emergency services
+148	In numbers
+149	Accident
+150	Language: #
+151	Next:
+152	Shading
+153	Safety
+154	Upper secondary
+155	Ferry
+156	craftspeople
+157	the others
+158	arriving
+159	in numbers
+160	safety
+161	Year 2025.
+162	Automatic
+163	Who works
+164	And the dog?
+165	Drinking fountain
+166	Drinking fountains
+167	Live
+168	Workers
+169	Undated
+170	Perception
+171	San Giusto
+172	Stop #: #
+173	and closures
+174	in hotels
+175	by bus
+176	stylised
+177	# in numbers
+178	, # in the area
+179	, sea # °C
+180	Worth a visit
+181	Façade: #
+182	Bus stop
+183	Bus stops
+184	The story
+185	Molo Audace
+186	Monte Grisa
+187	Hour by hour
+188	More recent
+189	How many
+190	Commuting
+191	Lots of green
+192	agriculture
+193	reconstructed
+194	reconstructed
+195	% aged 65+
+196	, live
+197	, table 2.1
+198	Historic sites
+199	Canal Grande
+200	Highlight from
+201	The dog parks
+202	Playground
+203	Piazza Unità
+204	Teatro Verdi
+205	Tor Cucherna
+206	sites per km²
+207	shopkeepers
+208	index 0–100
+209	very close
+210	points out of 100
+211	services out of 5
+212	€/m² per month
+213	Plateau East
+214	Cars and roads
+215	Urban centre
+216	How it works
+217	What the area is like
+218	Play and sport
+219	Main roads
+220	Best matches
+221	Playgrounds
+222	How much?
+223	School nearby
+224	Roman theatre
+225	Trieste Datum
+226	Area by area
+227	by bicycle
+228	not drawn
+229	, wind # km/h
+230	Live buses
+231	Dogs and children
+232	Historic centre
+233	Lane narrowed
+234	View mode
+235	Nurseries and pre-schools
+236	Time of day
+237	Face north
+238	Area price
+239	Before 1919
+240	San Spiridione
+241	State schools
+242	All sources
+243	missing data:
+244	of one person
+245	up to 14
+246	, one direction
+247	Plateau West
+248	Buses, live
+249	Basketball courts
+250	Football pitches
+251	Tennis courts
+252	Registered dogs
+253	Sources and licences
+254	Cool in summer
+255	The city sleeps.
+256	Robberies, Trieste
+257	No residents
+258	Services on foot
+259	current alerts
+260	15 to 64
+261	vehicles per hour
+262	Arch of Riccardo
+263	Dog park nearby
+264	Explore the city
+265	Explore the map
+266	Highlight up to
+267	Fabio Santarossa
+268	Cultural venue
+269	Live weather
+270	The first ones set off.
+271	Prices and rents
+272	Affordable price
+273	Anglican church
+274	65 and over
+275	of four or more
+276	facilities per km²
+277	% under 15
+278	, © OpenMapTiles.
+279	Live alerts
+280	Pickpocketing, Trieste
+281	Comune di Trieste
+282	Who will she work with?
+283	Where can you play sport?
+284	And after homework?
+285	Sports facility
+286	Roadworks and closures
+287	Not found: #.
+288	Palazzo Carciotti
+289	Position from GPS
+290	Trieste in chiaro
+291	Find your area
+292	by motorbike or scooter
+293	#, within 500 metres
+294	, tables 1.1 and 1.2
+295	, tables 6.1 and 3.7
+296	120 state schools
+297	Churches and monuments
+298	How do we get around?
+299	Growing up in Trieste
+300	Start the story
+301	The morning flows.
+302	Politeama Rossetti
+303	Police and emergency
+304	Stazione Marittima
+305	Surfaces in summer
+306	private employees
+307	in rented homes
+308	Where does the city live?
+309	Age of buildings
+310	Pharmacies and hospitals
+311	Victory Lighthouse
+312	Playground nearby
+313	Few cars remain.
+314	Synagogue of Trieste
+315	Live traffic
+316	residents per hectare
+317	public employees
+318	not yet surveyed
+319	1981–early 2000s
+320	Water lost in the network.
+321	Miramare Castle
+322	What air do we breathe?
+323	What work do we do?
+324	How to read the data
+325	Away from traffic
+326	Average of provincial capitals
+327	Law Courts
+328	More dogs than children
+329	Province of Trieste
+330	Software and fonts
+331	Back to all themes
+332	in service, from GPS
+333	domestic workers
+334	, Comune di Trieste (
+335	AgID Cruscotto Italia
+336	Villages of the plateau
+337	Church of San Giacomo
+338	No heavy vehicles
+339	Where does it get hot in summer?
+340	Built:
+341	Start the day
+342	Friuli Venezia Giulia
+343	Fewer cars than elsewhere
+344	Each symbol is worth # #
+345	Town Hall
+346	Piazza Unità d'Italia
+347	How high does the city rise?
+348	Alternating one-way traffic
+349	Ground temperature
+350	reach the taps
+351	Friuli Venezia Giulia open data
+352	), Paola_Tea_Tedesco (
+353	100 people from Trieste, in the evening
+354	Cars per 100 residents
+355	Bes dei territori 2025
+356	San Giusto Castle
+357	Looking for arriving buses…
+358	Where to play in the city
+359	Where is a dog happy?
+360	And in July, can you breathe?
+361	And renting?
+362	And you, where would you live?
+363	Home burglaries, Trieste
+364	The streets empty out.
+365	More than half without a car
+366	How much does it cost to buy?
+367	Safe on the way home?
+368	monitoring 2022-2024
+369	, then estimated movement
+370	Water, waste, energy
+371	Children under 15
+372	Street, district or theme
+373	What can you reach on foot?
+374	Buildings, heights, elevations
+375	No current alerts.
+376	More dogs or more children?
+377	Real position, from GPS
+378	When was the city built?
+379	Rendiconto sociale 2024
+380	All other animals
+381	Public offices and post offices
+382	up to lower secondary
+383	Area rent, per month
+384	Listed historic site,
+385	San Giusto Cathedral
+386	What is within 500 metres
+387	No dangerous goods
+388	Tourism sleeps in homes
+389	The city is full of life
+390	Average by district
+391	Monte Grisa Shrine
+392	Out of 100 tourist beds
+393	estimate for these blocks
+394	More data on this theme
+395	Basilica of San Silvestro
+396	What to show on the map
+397	Where are there more young people?
+398	Can Emma walk to school?
+399	Sources, licences and project
+400	Gretta, Barcola, Costiera
+401	But at eight everyone goes out
+402	Less pickpocketing, more robberies
+403	Now at Molo Bandiera # °C
+404	Protezione Civile FVG via
+405	How much green is around?
+406	degree or higher
+407	Ambiente urbano, anno 2024
+408	Evangelical Lutheran church
+409	Close the place card
+410	Pharmacy or hospital nearby
+411	The secret is trees
+412	There is room to move
+413	Marta is looking for a home in Trieste
+414	Half the water never arrives
+415	OpenStreetMap contributors
+416	Now let’s put it all together
+417	Gyms and sports centres
+418	Piazza dell'Unità d'Italia
+419	Lunch and the end of school.
+420	How safe do we feel?
+421	How close is the school?
+422	Choose at least one criterion.
+423	Public office or post office
+424	are lost along the way
+425	ARPA FVG and PromoTurismoFVG,
+426	Average height of buildings
+427	Who will she meet on the stairs?
+428	The afternoon picks up pace.
+429	The public sector weighs, and it shows
+430	Road accidents in 2024
+431	Nursery or pre-school
+432	Hospitals and health centres
+433	Old Stock Exchange
+434	Almost twice the average
+435	Without a car, steps count
+436	Out of 100 trips in the city
+437	Top-down or tilted view
+438	100 people aged 25 to 64
+439	What do you want to know about Trieste?
+440	Where is history concentrated?
+441	Weather: # °C, #, wind # km/h
+442	How close is an emergency service?
+443	If Trieste were 100 people
+444	Out of 100 litres of water in the network
+445	‹ All services in the area
+446	% of one-person households
+447	Barriera Vecchia, San Giacomo
+448	Reports per 100,000 residents
+449	Twelve dogs per 100 residents
+450	Where do the main roads weigh?
+451	Stop: tap for arrivals
+452	The model did not load.
+453	Roadworks and closures, live
+454	Hospital or health centre
+455	How many homes host tourists?
+456	If Trieste were 100 households
+457	Out of 100 children under 3
+458	© OpenStreetMap and other sources
+459	Residents, households, dwellings
+460	Chiadino, San Giovanni, Rozzol
+461	Church of San Nicolò dei Greci
+462	Church of Santa Maria Maggiore
+463	Residential buildings by period
+464	Expand or shrink the panel
+465	No buses in service right now.
+466	Districts and villages, nearest first
+467	San Giovanni, Chiadino, Rozzol
+468	Schools, nurseries and sport in numbers
+469	A city with lots of experience
+470	press release of 15 October 2026
+471	professionals and freelancers
+472	traffic flow survey
+473	809 animal species observed
+474	Expected arrivals, in real time
+475	Two in three walk without worry
+476	In one hour traffic triples.
+477	Nights spent in the city in 2025
+478	Districts and villages, best served first
+479	San Giacomo, Chiarbola, Servola
+480	If the working population were 100 people
+481	Street by street, over one day
+482	Education, work, safety, nurseries
+483	# accidents, # injured and # dead.
+484	Cologna, Roiano, part of Gretta
+485	There are # registered beds.
+486	Province of Trieste, 2023.
+487	How small are households?
+488	Church of Sant'Antonio Taumaturgo
+489	In any emergency call 112.
+490	Southern outskirts, Altura, San Sergio
+491	How far is a playground?
+492	Water, energy, public transport
+493	Where is the population oldest?
+494	Former Fish Market, Salone degli Incanti
+495	Traffic hour by hour and commuting
+496	tonnes of oil equivalent
+497	At eight the city gets moving
+498	Registered dogs: Comune di Trieste,
+499	Trieste in chiaro, back to the start
+500	Bus trips per year, per person
+501	# of # at this spot: tap again
+502	High in the centre, low towards the Karst
+503	Pitches and gyms in almost every district
+504	Gas and electricity per 100 residents
+505	Almost twice the Italian average
+506	from comparing the regional maps
+507	is nearby, among the listed sites.
+508	August is worth more than twice January
+509	Average monthly rent per square metre.
+510	Copernicus Sentinel-2, 14 August 2026
+511	Marta looks for a home: the city in # stops
+512	Share of residents aged 65 and over.
+513	Separate waste collection, year by year
+514	Station by station, 2023 and 2026
+515	How does traffic breathe over a day?
+516	Where are there more homes without residents?
+517	One household in two is a single person
+518	cameo sculpture staircase santarossa moro dive
+519	Church of the Blessed Virgin of Succour
+520	Istat, Ambiente urbano 2024 (CC BY 4.0)
+521	Each symbol is one person in a hundred.
+522	Air quality and tourist stays
+523	One in three studied beyond secondary school
+524	in B&Bs, hostels, campsites
+525	use municipal childcare services
+526	A little above the Italian average.
+527	In the centre almost everything is minutes away
+528	Breakdown of trips in 2024.
+529	Serbian Orthodox Church of San Spiridione
+530	A fifth less energy in six years
+531	One person in ten in Trieste is under 15
+532	Consumption per resident, gas and electricity.
+533	Istat, Bes dei territori 2025 (CC BY 4.0)
+534	Risiera di San Sabba, national monument
+535	University of Trieste, main building
+536	53,337 one-person households out of 105,564.
+537	ARPA FVG, Friuli Venezia Giulia open data (IODL 2.0)
+538	Passengers carried per resident, 2024.
+539	Detailed plan of the historic centre
+540	Roiano, Gretta, Barcola, Cologna, Scorcola
+541	Average height of buildings, area by area.
+542	Arrivals unavailable. Try again shortly.
+543	Choose what matters to you, the map answers
+544	Istat, via AgID Cruscotto Italia (CC BY 4.0)
+545	No results. Try a single word.
+546	How far is a pharmacy or a hospital?
+547	Almost one building in three is from before 1919
+548	53,337 households out of 105,564 in the whole city.
+549	Counts on two weekdays in March 2019.
+550	Few people live in the uncoloured areas.
+551	Each resident produces # kg of waste a year.
+552	feel safe walking alone after dark
+553	And if it gets thirsty: the city has 231 drinking fountains.
+554	The Rive and the main expressway mark the city
+555	Overnight stays recorded in accommodation.
+556	Servola, Chiarbola, Valmaura, Borgo San Sergio
+557	Search for a street, a district, a monument or a theme
+558	There are # cars. The national figure is from 2023.
+559	The share is higher in the centre than in the outskirts.
+560	No buses reported in the next hour and a half
+561	Particulate matter falling at every station since 2023
+562	Almost everyone has a school within walking distance
+563	The legal target is 65, the Italian average 68.
+564	Modelled by us from photos, schematically.
+565	More than one person in four in Trieste is at least 65
+566	One household in two is made up of one person.
+567	700 50px "Instrument Sans", system-ui, sans-serif
+568	Agenzia delle Entrate, OMI, 1st half of 2026, via
+569	In summer the centre and the industrial zone scorch
+570	The average age is 48.7. Women are 52 in 100.
+571	No public services, as far as we know.
+572	PromoTurismoFVG, Friuli Venezia Giulia open data (IODL 2.0)
+573	One household in two consists of a single person
+574	Comune di Trieste, PUMS monitoring 2022-2024
+575	Istat and ACI, via AgID Cruscotto Italia (CC BY 4.0)
+576	For three in four people it is less than 500 metres away
+577	The historic centre and Barcola have the highest rents
+578	Green surrounds the city but barely enters the centre
+579	Inps, Rendiconto sociale 2024, province of Trieste
+580	Graduates and other tertiary degrees, aged 25-39, 2024.
+581	Road alerts unavailable. Try again shortly.
+582	Città Nuova, Barriera Nuova, San Vito, Città Vecchia
+583	Two figures side by side explain more than a hundred tables.
+584	In #. Drag the sliders to highlight a range.
+585	© OpenStreetMap contributors (ODbL), 15 December 2026
+586	© OpenStreetMap contributors (ODbL), 22 November 2026
+587	The city is densest between Barriera Vecchia and San Giacomo
+588	Homes without residents cluster towards the centre
+589	Bus positions unavailable. Try again shortly.
+590	A figure you can see is a figure you can discuss.
+591	Children aged 0 to 2, 2022, province of Trieste.
+592	Almost one worker in five is a public employee.
+593	The trip home is longer than the trip out: it lasts three hours.
+594	That is 342 trips per person a year: almost one a day.
+595	© OpenStreetMap contributors (ODbL), our processing
+596	, province of Trieste, public document of the institute.
+597	Waste, vehicles and accidents, tourist beds, cultural heritage
+598	One species in five among those observed is a bird.
+599	Motorbikes, however, number 46,825: almost one for every four residents.
+600	Regione FVG, Regional technical map, 2003 flight (IODL 2.0)
+601	Knowing which ones they are is the first step to planting a tree.
+602	Six young people in ten have a playground within 300 metres
+603	TPL FVG, GPS positions of the vehicles, in GTFS-Realtime via
+604	Comune di Trieste, Sustainable urban mobility plan:
+605	Value drops moving away from the centre and the Costiera
+606	Marta and Emma are invented. The data that follow are real.
+607	Share of residents up to 14, blended between neighbouring areas.
+608	Ministry of Health, via AgID Cruscotto Italia. IODL 2.0.
+609	The darker the colour, the closer the main roads.
+610	Listed history clusters between the Rive and Borgo Teresiano
+611	Nurseries and municipal services reach 29.5% of the youngest.
+612	Out of 100 residents, 12 are citizens of another country.
+613	A dog park within 500 metres? Only for three people in ten
+614	Ministry of Culture, via AgID Cruscotto Italia (CC BY 4.0)
+615	The stronger the colour, the more the area suits Marta and Emma. Top:
+616	Almost nine people in ten have one within a kilometre
+617	In grey-blue: sheds, canopies and other undated buildings.
+618	Losses also include metering errors and illegal connections.
+619	Ministry of Education, via AgID Cruscotto Italia (CC BY 4.0)
+620	Or tap a point in the city to find out what is around.
+621	Counts the facilities on OpenStreetMap, public and private.
+622	GBIF.org, CC0 and CC BY observations accessed on 15 December 2026
+623	three.js (MIT), Familjen Grotesk and Instrument Sans (SIL OFL 1.1).
+624	The city has 120 state schools, from pre-school to upper secondary.
+625	Density of residents. A hectare is about one and a half football pitches.
+626	Share of ground with dense vegetation within about 300 metres.
+627	Six young people in ten have a playground within 300 metres of home.
+628	Concentration of gyms, pools, football, basketball and tennis courts.
+629	The share varies little from area to area. It is slightly higher on the plateau.
+630	Average price per square metre of ordinary homes in normal condition.
+631	Almost 18 in 100 across the city. In Italy, in 2021, it was 27.
+632	ISPRA, National waste register, via AgID Cruscotto Italia (CC BY 4.0)
+633	198,622 residents, estimate at 1 January 2026. Citizenship is from 2024.
+634	The greys show the age of buildings: dark for old, light for recent.
+635	, only CC0 and CC BY observations since 2015, accessed on 15 December 2026.
+636	Places on OpenStreetMap. The share of young people is our estimate.
+637	Counts all green seen by satellite, including private or inaccessible.
+638	At home a person in Trieste uses 139 litres a day, below the average of 158.
+639	The lines join points with the same value, like isobars on a weather map.
+640	Landsat 8 and 9 (USGS), 4 passes: 29 June, 31 July, 16 and 24 August 2026
+641	The catalogue is not complete: it lists the recorded sites, not all heritage.
+642	Temperature of roofs, roads and lawns seen by satellite, around midday.
+643	It is the hour of work and the school bell: the busiest moment of the day.
+644	Istat, permanent census, 2023 data, via AgID Cruscotto Italia (CC BY 4.0)
+645	Straight-line distance to the nearest playground. There are 95 on the map.
+646	Choose what matters to you: the map darkens where the city fits you best.
+647	The darker the grey, the older the buildings. Tap a period to isolate it.
+648	# buses in service, from GPS. Tap a bus or, up close, a stop for arrivals.
+649	ISPRA, ACI, Istat and Ministry of Culture, via AgID Cruscotto Italia. CC BY 4.0.
+650	Agenzia delle Entrate, OMI, 1st half of 2026, via AgID Cruscotto Italia (CC BY 4.0)
+651	Pickpocketing is less than half the Italian average, robberies are higher.
+652	Streets, coast, public services, playgrounds, sport, emergency services, dog parks, place names
+653	# current alerts. Triangle: roadworks and restrictions. Red circle: closures and accidents.
+654	On foot, by bus, scooter or bike: 56 trips in 100 do without a car.
+655	The area average is from 2003. Individual buildings are updated to the 2017-2020 survey.
+656	2026 average of fine particulate matter. The shading fades where there are no stations.
+657	These are area valuations, blended between areas. They are not listings or appraisals.
+658	From about €2,800 per square metre in the historic centre to under 1,900 in the southern outskirts.
+659	Some files are missing: if you have a zip, extract all of it into a folder and then open index.html.
+660	The share of residents is our estimate. Only dog parks on OpenStreetMap are counted.
+661	Between 8 and 9, 9,000 vehicles pass on nine roads. Between 3 and 4 at night, 150.
+662	Concentration of palaces, churches, museums and places listed by the Ministry of Culture.
+663	In one year tourists spent 1.67 million nights in the city, 49% more than in 2022.
+664	More than one playground in three, however, is where surfaces exceed 42 °C in summer.
+665	Almost everywhere. Nine residents in ten have a school or nursery within 500 metres.
+666	Trieste in chiaro is an independent research project on BIM and artificial intelligence by
+667	The WHO guideline is 15, the European limit from 2030 is 20. Data up to 7 December 2026.
+668	Contains modified Copernicus Sentinel data (2026). Vegetation index of 14 August 2026.
+669	Istat counts empty homes, second homes, student lets and short-term rentals together.
+670	Ministry of Education and Merit, school register 2026/27, via AgID Cruscotto Italia. CC BY 4.0.
+671	Two in three people in Trieste feel safe walking alone after dark, slightly above the Italian average.
+672	It is not the air temperature, which is lower. The sensor’s real detail is about 100 metres.
+673	Reported pickpocketing is less than half the Italian average. Burglaries and robberies are above it.
+674	Straight-line distance to the nearest pharmacy, hospital or public health centre.
+675	Straight-line distance to the nearest dog park. The map shows the 12 public ones recorded.
+676	Every day the city produces numbers. They are public and belong to everyone, but almost no one has ever seen them.
+677	Out of 100 people in work, 19 are public employees: health, schools, offices, research, security.
+678	It is an index built on the road network: it shows where the arteries run, not how many cars use them.
+679	The sun, though, waits: there are 16 kW of solar per 100 residents, against 27 on average in provincial capitals.
+680	Species recorded since 2015 in the Trieste area. Only those someone has seen and reported count.
+681	Straight-line distance to the nearest station of State Police, Carabinieri, Local Police or Fire Brigade.
+682	The share grows from the centre to the outskirts. It helps decide where to bring services, clinics and benches.
+683	Residents of the municipality, 2024: 33,098 with a degree or higher, 46,083 with a secondary diploma, 24,387 up to lower secondary.
+684	Change the criteria, search your street, tap a point on the map. This data was already yours. Now you can see it.
+685	Straight-line distance to the nearest school or nursery. Nine residents in ten are within 500 metres.
+686	3D model of Trieste. Drag to move, right-click or two fingers to rotate, scroll wheel to zoom in.
+687	Affordable price, cool, school, playground and dog park nearby. Different archives become a single map.
+688	Landsat 8 and 9, courtesy of the U.S. Geological Survey, public domain. Average of 4 passes in summer 2026.
+689	How many basic services you find within 500 metres: bus stop, pharmacy, school or nursery, playground, post office.
+690	Straight-line distance, not counting slopes and stairs. If a service is missing from OpenStreetMap, it does not appear here.
+691	Children under 15 number 20,441. Alongside Italian-language schools there are Slovene-language ones.
+692	More than one playground in three is where surfaces exceed 42 °C in summer. Here one more tree makes a difference.
+693	Counts schools, nurseries and universities on OpenStreetMap, of every level. The share of residents is our estimate.
+694	The home designed for four now often houses one person. Housing, services and neighbourly ties change.
+695	Protezione Civile FVG, 1 m digital terrain model, 2009 LiDAR survey, via Regione Friuli Venezia Giulia.
+696	Only public places or public services: shops, bars, banks, cinemas, gyms and private practices are excluded. ©
+697	Among younger people the share rises further: in the province almost one person in two aged 25 to 39 has a degree.
+698	Registering a dog is compulsory: the register counts about 23,500. Children and young people under 15 number 20,441.
+699	Stations on OpenStreetMap: some may be missing or have moved. The share of residents is our estimate.
+700	Only public places or public services. From OpenStreetMap, pharmacies from the Ministry of Health: something may be missing.
+701	The share of young people is our estimate. The temperature is that of surfaces seen by satellite, not of the air.
+702	76 people in 100 aged 25 to 64 work in the city. Every day 11,354 workers come in from outside the municipality and 8,898 go out.
+703	Luceverde, ACI Infomobility, events from the Trieste service: roadworks, closures and restrictions from CCISS, the Comune and road operators.
+704	If Trieste were a building with 100 tenants, 29 would be at least 65 and 10 under 15. Emma would be a precious rarity.
+705	, ODbL 1.0. Data on this page derived from OpenStreetMap may be reused under the same licence. Points of interest via
+706	In the historic centre a 60 m² flat costs from €510 to €726 a month according to these valuations. Listings may be higher.
+707	The satellite measures the temperature of roofs and roads. In the historic centre they average 43 °C, on the Costiera they stop at 38.
+708	Each column is a road where the Comune counted vehicles. Between 8 and 9, 9,000 pass. It is the same time as the school bell.
+709	Bus, pharmacy, school, a playground, the post office. In the centre Marta finds almost everything within 500 metres. On the plateau far less.
+710	Cameo. «Il tuffo» (The Dive), Corten steel, 2013. By Fabio Santarossa and Alice Micol Moro, who thereby won an appearance on this map.
+711	People aged 14 and over who feel safe walking alone after dark in the area where they live. Permanent census 2023.
+712	Six young people in ten have a playground within 300 metres. More than one in three, however, is where the ground exceeds 42 degrees in summer.
+713	). Drawings derived from the latter follow the same licence. More than a hundred blocks in the centre, redrawn from the photos and surveys of the
+714	Since 2025 ISTAT includes other private accommodation (tourist rentals registered with a CIN): figures not comparable with previous years.
+715	In a table these are eleven rows of numbers. Here they become a relief: the historic centre and the Costiera are the peaks, the most affordable areas the valleys.
+716	Six palaces on Piazza Unità, redrawn by us schematically from Wikimedia Commons photos: Leonhard Lenz and SIG SG 510 (CC0), Fred Romero (
+717	The data changes, the city stays. Where it was red, green is almost always missing. Between the greenest and the greyest areas there are 5 degrees.
+718	Istat, 2021 territorial units and 2023 census variables, via AgID Cruscotto Italia. CC BY 4.0. Percentages and densities calculated and blended by us.
+719	School year 2026/27. Counts state school codes: several schools can share one building. Municipal and private schools are missing.
+720	, architect and BIM specialist, made with the help of Claude. It is not a service of the Comune di Trieste or of the bodies cited, which have not endorsed it.
+721	She will be in good company: Trieste has more dogs than children. Space is another story: only three people in ten have a dog park within 500 metres.
+722	Each criterion is worth 0 to 1 at every point in the city and weighs the same as the others. The percentage compares areas with each other: 100 is the best match, not perfection.
+723	With her come Emma, seven, and a dog. She has no car and suffers from the summer heat. She could spend weeks among listings and word of mouth. Or ask the city.
+724	Workers insured with Inps in 2023, province of Trieste. Those with their own fund, like many lawyers, doctors, engineers and architects, are not included. Commuters: 2021.
+725	The number of dogs is rounded by the Comune, October 2026. Cats are missing: in the region registration has only been compulsory since July 2026 and we found no figure for Trieste.
+726	Demographic data are aggregated by Istat and become shading hundreds of metres wide here. The charts in the foreground apply to the whole city or province. No cookies and no tracking.
+727	The other languages are those of the largest communities in Trieste (Istat, foreign residents at 1 January 2025). Machine translation by Claude: the interface is translated, longer texts are in English.
+728	Autonomous Region of Friuli Venezia Giulia, buildings from the numerical Regional technical map, 2nd edition, 2003 flight, updated by us with the Database territoriale speditivo, 2017-2020 survey: buildings no longer standing removed, new ones added.
+729	Istat, 15th Census 2011, residential buildings by period of construction and census section (CC BY), and comparison between the 1st and 2nd editions of the Regional technical map and the Database territoriale speditivo. Our processing: it is an area estimate, not the date of the individual building.
+730	Vehicles counted by the Comune on two weekdays in March 2019, the 26th and 28th. They are “equivalent vehicles”: a motorbike counts as half a car, a bus as two and a half. Traffic may have changed since. The point along the road is indicative. The city’s colour follows the road network and the hourly average of the nine roads.
+731	For almost all buildings it is an area estimate: each takes the median period of residential buildings built up to 1990 in its census section, which covers a few blocks. A building may therefore be older or newer than it appears. Only about 1,900 more recent buildings are identified one by one, by comparing the regional maps. The percentages refer to residential buildings in Trieste in 2011.
+732	Method.
+734	); Naturpuur (
+735	. Species observed:
+737	); Twice25 and Rinina25 (
+739	); Guido Radig and Francisco Anzola (
+741	); Andreas Manessinger and Rino Porrovecchio (
+742	; Istat, via AgID Cruscotto Italia (CC BY 4.0)
+743	. #, redrawn schematically from photos.
+744	; alternatively ItaliaMeteo via AgID. CC BY 4.0.
+745	. This is not traffic speed, which is not published.
+746	); Zinn, Wolfgang Sauber, Bultro, ucsendre and Adiel lo (
+747	. The volume is hidden by other buildings or too small.
+748	Reload the page; if that is not enough, try another browser.
+749	. Public documents of the body. Totals and processing are ours.
+750	. It is a generic sign (#), not the drawing of this building.
+751	Ministry of Health, via AgID Cruscotto Italia (IODL 2.0);
+752	Istat, permanent census, via AgID Cruscotto Italia (CC BY 4.0);
+753	. IODL 2.0. Annual averages calculated by us. Thresholds: WHO 2021 and Directive (EU) 2024/2881.
+754	. Average area values, blended between neighbouring areas. Indicative, not a substitute for a valuation.
+755	); Zairon, Sidvics, Husond, Daniel Ventura, GiorgioGaleotti, Andrzej Otrębski and Szeder László (
+756	. Floors and windows are plausible, derived from period, height and wall length, not surveyed.
+757	; Istat, permanent census, commuting 2021 and Asia register 2023, via AgID Cruscotto Italia. CC BY 4.0.
+758	Comune di Trieste, press release of 15 October 2026 (CC BY 4.0); Istat, 1 January 2026, via AgID Cruscotto Italia (CC BY 4.0)
+759	Comune di Trieste, PUMS, traffic flow survey, 26 and 28 March 2019; road network © OpenStreetMap contributors (ODbL)
+760	. It is a historic or religious building: until we redraw it from photos, the volume stays blank instead of having invented windows.
+761	Istat, Census 2011, census sections (CC BY); Regione FVG, Regional technical map 1st and 2nd edition and Database territoriale speditivo 2017-2020 (IODL 2.0)
+762	The share of residents is our estimate. Pharmacies are those of the Ministry of Health; public hospitals and health centres come from OpenStreetMap and may be incomplete. Private practices and clinics are not counted.
+763	. Average elevations over 5 and 10 m. Outside Italy: Terrain Tiles (Mapzen/AWS), SRTM and GMTED2010 courtesy of the U.S. Geological Survey, ETOPO1 by NOAA, EU-DEM produced using Copernicus data and information funded by the European Union.
+764	. Routes and stops: BusOne, source NAP/CCISS. The number on the sign is the line. Each vehicle sends its position about once a minute: in between it is moved along the route at the line's average times, for no more than 75 seconds.
+765	. Heights to the eaves, simplified shapes. Roof pitches are reconstructed by us from the footprint, with plausible slopes for period and use, not surveyed; some recent buildings and sheds have a flat roof; volumes under 12 m² are excluded.
+766	Twenty-one churches and monuments modelled by us schematically from Wikimedia Commons photos; footprints come from the Regional technical map, heights are estimated by eye. Photos consulted: Tiesse, Triestino, SIG SG 510 and Air fans (public domain or CC0); Fred Romero (
+767	). Façade bays follow the photos; measurements and barely visible parts are estimated. Other buildings have reconstructed façades: floors, windows and cornices are plausible, not surveyed. Up to 1945 they are mostly adapted from the redrawn ones, according to height, wall length and position; for later periods they are generic types chosen by us. Churches, sheds, garages, outbuildings and blind walls only have a stylised sign. Tap a building to find out whether its façade is surveyed or reconstructed.
+it:fino a #	up to #
+it:# e oltre	# and over
+it:# e oltre m	# m and over
+it:Ogni simbolo vale #	Each symbol is worth #
+it:Area cani, #	Dog park, #
+it:Più è intenso, più la zona somiglia a Marta ed Emma. In testa: #.	The stronger the colour, the more the area suits Marta and Emma. Top: #.
+it:Ora al Molo Bandiera # °C	Now at Molo Bandiera # °C
+it:Ora al Molo Bandiera # °C, vento # km/h	Now at Molo Bandiera # °C, wind # km/h
+it:Ora al Molo Bandiera # °C, mare # °C	Now at Molo Bandiera # °C, sea # °C
+it:Ora al Molo Bandiera # °C, vento # km/h, mare # °C	Now at Molo Bandiera # °C, wind # km/h, sea # °C
+it:(marzo 2019) e	(March 2019) and
+768	Port
+771	#, expected today
+772	#, expected at #
+773	#, expected tomorrow
+774	, from # to #
+775	Cruise ships
+776	Next: #, ##.
+777	, time not given
+778	#, expected tomorrow at #
+779	#, in port until #
+780	Cruise ships in port
+782	No cruise ship expected today.
+783	Trieste Terminal Passeggeri calendar, times are indicative.
+784	ship ships cruise cruises port pier maritime next calendar
+785	#. In port according to the terminal calendar: times are indicative, the pier is our choice.
+786	#. The transparent ship is scheduled in the terminal calendar and has not arrived yet. The pier is our choice.
+787	2026 and 2027, public document, times indicative. It does not say whether the ship has actually arrived: solid during the hours the calendar has it in port, transparent if expected within a day. Berth and ship shapes are schematic.
+770	Calendar of

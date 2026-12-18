@@ -1,0 +1,210 @@
+0	Autobuz
+7	Locuință
+25	Oraș
+37	Vizualizare
+46	Înainte
+47	Luminos
+48	Închide
+53	Limbă
+54	Fișă
+79	Aspect
+81	Copii
+88	Oameni
+93	Servicii
+131	Trafic
+153	Siguranță
+112	Mediu
+114	Apropie
+140	Depărtează
+123	Înapoi
+143	Cine suntem
+145	De aproape
+148	În cifre
+150	Limbă: #
+162	Automat
+167	În direct
+184	Povestea
+216	Cum funcționează
+217	Cum este zona
+236	Ora din zi
+237	Orientează spre nord
+242	Toate sursele
+253	Surse și licențe
+264	Explorează orașul
+265	Explorează harta
+286	Lucrări și închideri
+289	Poziție din GPS
+291	Găsește-ți zona
+300	Începe povestea
+315	Trafic în direct
+331	Înapoi la toate temele
+357	Caut autobuzele care sosesc…
+372	Stradă, cartier sau temă
+375	Niciun avertisment în curs.
+394	Mai multe date despre această temă
+396	Ce să arăt pe hartă
+399	Surse, licențe și proiect
+409	Închide fișa locului
+437	Vedere de sus sau înclinată
+439	Ce vrei să afli despre Trieste?
+445	‹ Toate serviciile din zonă
+451	Stație: atinge pentru sosiri
+464	Mărește sau micșorează fișa
+465	Niciun autobuz în circulație acum.
+499	Trieste in chiaro, înapoi la început
+501	# din # în acest punct: atinge din nou
+542	Sosirile nu sunt disponibile. Încearcă din nou în curând.
+545	Niciun rezultat. Încearcă un singur cuvânt.
+557	Caută o stradă, un cartier, un monument sau o temă
+560	Niciun autobuz semnalat în următoarea oră și jumătate
+581	Avertismentele rutiere nu sunt disponibile. Încearcă din nou în curând.
+589	Pozițiile autobuzelor nu sunt disponibile. Încearcă din nou în curând.
+620	Sau atinge un punct din oraș ca să descoperi ce este în jur.
+648	# autobuze în circulație, din GPS. Atinge un autobuz sau, de aproape, o stație pentru sosiri.
+653	# avertismente în curs. Triunghi: lucrări și interdicții. Cerc roșu: închideri și accidente.
+727	Celelalte limbi sunt cele ale celor mai numeroase comunități din Trieste (Istat, rezidenți străini la 1 ianuarie 2025). Traducere automată de Claude: interfața este tradusă, textele lungi sunt în engleză.
+230	Autobuze în direct
+248	Autobuze, în direct
+279	Avertismente în direct
+269	Vremea în direct
+33	Întunecat
+27	Oprește
+341	Pornește ziua
+9	Ieși
+120	Farmacie
+121	Farmacii
+55	Școală
+56	Școli
+165	Cișmea
+166	Cișmele
+141	Parc pentru câini
+142	Parcuri pentru câini
+182	Stație de autobuz
+183	Stații de autobuz
+202	Loc de joacă
+221	Locuri de joacă
+126	Serviciu de urgență
+89	Servicii de urgență
+147	Serviciile de urgență
+268	Loc de cultură
+285	Bază sportivă
+423	Oficiu public sau poștal
+454	Spital sau centru medical
+431	Creșă sau grădiniță
+381	Oficii publice și poștă
+310	Farmacii și spitale
+303	Poliție și urgențe
+235	Creșe și grădinițe
+198	Patrimoniu istoric
+297	Biserici și monumente
+180	De vizitat
+384	Bun istoric catalogat,
+155	Feribot
+30	Linia
+36	Spre
+158	sosește
+151	Următorul:
+178	, # în zonă
+293	#, în 500 de metri
+466	Cartiere și sate, de la cel mai apropiat
+478	Cartiere și sate, de la cel mai bine deservit
+386	Ce este în 500 de metri
+21	# min
+111	# minute
+41	metri
+74	aproape
+107	departe
+209	foarte aproape
+169	Nedatate
+239	Înainte de 1919
+188	Mai recente
+319	1981–începutul anilor 2000
+26	Epocă
+340	Construit:
+181	Fațadă: #
+135	reală
+193	reconstruită
+194	reconstruite
+176	stilizată
+228	nedesenată
+318	încă nerelevată
+366	Cât costă să cumperi?
+361	Și să închiriezi?
+516	Unde sunt mai multe locuințe fără locuitori?
+308	Unde trăiește orașul?
+493	Unde este populația cea mai în vârstă?
+487	Cât de mici sunt familiile?
+339	Unde e cel mai cald vara?
+405	Cât verde e în jur?
+322	Ce aer respirăm?
+373	Ce ajungi pe jos?
+546	Cât de departe e o farmacie sau un spital?
+359	Unde se simte bine un câine?
+515	Cum respiră traficul într-o zi?
+450	Unde cântăresc drumurile mari?
+397	Unde sunt mai mulți tineri?
+491	Cât de departe e un loc de joacă?
+421	Cât de aproape e școala?
+283	Unde se face sport?
+442	Cât de aproape e un serviciu de urgență?
+440	Unde se concentrează istoria?
+347	Cât de sus urcă orașul?
+378	Când s-a născut orașul?
+163	Cine lucrează
+117	A crește
+170	Percepție
+125	Deplasare
+95	Turism
+92	Resurse
+77	Animale
+455	Câte locuințe găzduiesc turiști?
+443	Dacă Trieste ar fi 100 de oameni
+468	Școli, creșe și sport în cifre
+370	Apă, deșeuri, energie
+323	Ce muncă facem?
+298	Cum ne deplasăm?
+420	Cât de în siguranță ne simțim?
+376	Mai mulți câini sau mai mulți copii?
+82	Criterii
+272	Preț accesibil
+254	Răcoare vara
+223	Școală aproape
+312	Loc de joacă aproape
+263	Parc pentru câini aproape
+410	Farmacie sau spital aproape
+220	Cele mai potrivite
+422	Alege cel puțin un criteriu.
+543	Alege ce contează pentru tine, harta răspunde
+212	€/m² pe lună
+206	bunuri pe km²
+276	baze pe km²
+316	locuitori pe hectar
+261	vehicule pe oră
+210	puncte din 100
+211	servicii din 5
+208	indice 0–100
+195	% peste 65 de ani
+277	% sub 15 ani
+446	% familii dintr-o singură persoană
+85	Interdicție
+49	Închis
+8	Coloană
+149	Accident
+233	Bandă îngustată
+338	Interzis vehiculelor grele
+387	Interzis mărfurilor periculoase
+348	Sens unic alternativ
+259	avertismente în curs
+it:fino a #	până la #
+it:# e oltre	# și peste
+it:# e oltre m	# m și peste
+it:Ogni simbolo vale #	Fiecare simbol valorează #
+it:Area cani, #	Parc pentru câini, #
+768	Port
+771	#, așteptată azi
+772	#, așteptată la #
+773	#, așteptată mâine
+778	#, așteptată mâine la #
+779	#, în port până la #
+780	Nave de croazieră în port
+782	Azi nu este așteptată nicio navă de croazieră.

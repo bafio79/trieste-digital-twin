@@ -1,0 +1,793 @@
+0	Avtobus
+1	Starost
+2	Ure
+3	Ulica
+4	zdaj
+5	ure
+6	Zrak
+7	Stanovanje
+8	Zastoj
+9	Izhod
+10	Meseci
+11	Jasli
+12	Tema
+13	avtomobili
+14	dediščina
+15	tema
+16	psi
+17	doma
+18	stanovanja
+19	motorji
+20	baker
+21	# min
+22	Voda
+23	Vročina
+24	Kameja
+25	Mesto
+26	Obdobje
+27	Ustavi
+28	Inps,
+29	Ležišča
+30	Linija
+31	Nižja srednja
+32	Mestni okraj
+33	Temno
+34	Šport
+35	Zelenje
+36	Proti
+37	Pogled
+38	voda
+39	približno
+40	obdobje
+41	metrov
+42	nočitve
+43	šport
+44	strehe
+45	zelenje
+46	Naprej
+47	Svetlo
+48	Zapri
+49	Zaprto
+50	Istat,
+51	Dela
+52	Delo
+53	Jezik
+54	Kartica
+55	Šola
+56	Šole
+57	Vrste
+58	Cesta
+59	Izobrazba
+60	središče
+61	dveh oseb
+62	treh oseb
+63	do
+64	igrišča
+65	delo
+66	kraji
+67	zdravniki
+68	kamen
+69	šole
+70	vrste
+71	ceste
+72	uradi
+73	vožnje
+74	blizu
+75	Peš
+76	Višine
+77	Živali
+78	Starejši
+79	Videz
+80	Avtobus
+81	Otroci
+82	Merila
+83	Kultura
+84	Gostota
+85	Prepoved
+86	Energija
+87	Graf
+88	Ljudje
+89	Varnostne službe
+90	Odpadki
+91	Relief
+92	Viri
+93	Storitve
+94	Teren
+95	Turizem
+96	Ptice
+97	peš
+98	najemnine
+99	višine
+100	živali
+101	starejši
+102	otroci
+103	prijave
+104	srednješolska diploma
+105	in več
+106	z avtom
+107	daleč
+108	ljudje
+109	storitve
+110	vozila
+111	# minut
+112	Okolje
+113	Atletika
+114	Približaj
+115	Grad
+116	Nakup
+117	Odraščanje
+118	Pročelja
+119	Gospodinjstva
+120	Lekarna
+121	Lekarne
+122	Skok v vodo
+123	Nazaj
+124	Vrtec
+125	Premikanje
+126	Varnostna služba
+127	Osnovne
+128	Naslednja
+129	Sv. Vid
+130	Sinagoga
+131	Promet
+132	prebivalcev
+133	ujemanje
+134	okolje
+135	po resnici
+136	pročelja
+137	lekarne
+138	# sekund
+139	Najem
+140	Oddalji
+141	Pasji park
+142	Pasji parki
+143	Kdo smo
+144	Primerjava
+145	Od blizu
+146	Vir: #.
+147	Varnostne službe
+148	V številkah
+149	Nesreča
+150	Jezik: #
+151	Naslednja:
+152	Senčenje
+153	Varnost
+154	Višje srednje
+155	Trajekt
+156	obrtniki
+157	ostali
+158	prihaja
+159	v številkah
+160	varnost
+161	Leto 2025.
+162	Samodejno
+163	Kdo dela
+164	Pa pes?
+165	Pitnik
+166	Pitniki
+167	V živo
+168	Delavci
+169	Brez datacije
+170	Občutek
+171	Sv. Just
+172	Postaja #: #
+173	in zapore
+174	v hotelih
+175	z avtobusom
+176	stilizirana
+177	# v številkah
+178	, # v območju
+179	, morje # °C
+180	Za ogled
+181	Pročelje: #
+182	Avtobusna postaja
+183	Avtobusne postaje
+184	Zgodba
+185	Pomol Audace
+186	Vejna
+187	Uro za uro
+188	Novejše
+189	Koliko jih je
+190	Premiki
+191	Veliko zelenja
+192	kmetijstvo
+193	rekonstruirana
+194	rekonstruirana
+195	% starejših od 65
+196	, v živo
+197	, tabela 2.1
+198	Kulturna dediščina
+199	Veliki kanal
+200	Poudari od
+201	Pasji parki
+202	Otroško igrišče
+203	Trg Enotnosti
+204	Gledališče Verdi
+205	Tor Cucherna
+206	enot dediščine na km²
+207	trgovci
+208	indeks 0–100
+209	zelo blizu
+210	točk od 100
+211	storitev od 5
+212	€/m² na mesec
+213	Vzhodni Kras
+214	Avtomobili in ceste
+215	Mestno središče
+216	Kako deluje
+217	Kakšno je območje
+218	Igra in šport
+219	Glavne ceste
+220	Najbolj ujemajoča
+221	Otroška igrišča
+222	Koliko stane?
+223	Šola v bližini
+224	Rimsko gledališče
+225	Trieste Datum
+226	Območje za območjem
+227	s kolesom
+228	ni narisano
+229	, veter # km/h
+230	Avtobusi v živo
+231	Psi in otroci
+232	Zgodovinsko središče
+233	Zožen pas
+234	Način prikaza
+235	Jasli in vrtci
+236	Ura dneva
+237	Obrni proti severu
+238	Cena območja
+239	Pred letom 1919
+240	Sv. Špiridon
+241	Državne šole
+242	Vsi viri
+243	manjkajoči podatki:
+244	ene osebe
+245	do 14 let
+246	, ena smer
+247	Zahodni Kras
+248	Avtobusi, v živo
+249	Košarkarska igrišča
+250	Nogometna igrišča
+251	Teniška igrišča
+252	Registrirani psi
+253	Viri in licence
+254	Poleti sveže
+255	Mesto spi.
+256	Ropi, Trst
+257	Brez prebivalcev
+258	Storitve peš
+259	aktualnih obvestil
+260	od 15 do 64 let
+261	vozil na uro
+262	Rikardov lok
+263	Pasji park v bližini
+264	Raziskuj mesto
+265	Raziskuj zemljevid
+266	Poudari do
+267	Fabio Santarossa
+268	Kulturni prostor
+269	Vreme v živo
+270	Prvi odhajajo.
+271	Cene in najemnine
+272	Ugodna cena
+273	Anglikanska cerkev
+274	65 let in več
+275	štirih ali več
+276	objektov na km²
+277	% mlajših od 15
+278	, © OpenMapTiles.
+279	Obvestila v živo
+280	Žepne tatvine, Trst
+281	Občina Trst
+282	S kom bo delala?
+283	Kje se ukvarjati s športom?
+284	Pa po domači nalogi?
+285	Športni objekt
+286	Dela in zapore
+287	Ni najdeno: #.
+288	Palača Carciotti
+289	Položaj iz GPS
+290	Trieste in chiaro
+291	Poišči svoje območje
+292	z motorjem ali skuterjem
+293	#, v 500 metrih
+294	, tabeli 1.1 in 1.2
+295	, tabeli 6.1 in 3.7
+296	120 državnih šol
+297	Cerkve in spomeniki
+298	Kako se premikamo?
+299	Odraščati v Trstu
+300	Začni zgodbo
+301	Jutro teče.
+302	Politeama Rossetti
+303	Policija in reševanje
+304	Pomorska postaja
+305	Površine poleti
+306	zaposleni v zasebnem sektorju
+307	v najemniških stanovanjih
+308	Kje živi mesto?
+309	Starost stavb
+310	Lekarne in bolnišnice
+311	Svetilnik zmage
+312	Otroško igrišče v bližini
+313	Ostane le malo avtomobilov.
+314	Tržaška sinagoga
+315	Promet v živo
+316	prebivalcev na hektar
+317	zaposleni v javnem sektorju
+318	še ni izmerjeno
+319	1981–začetek 2000
+320	Izgubljena voda v omrežju.
+321	Grad Miramar
+322	Kakšen zrak dihamo?
+323	Kakšno delo opravljamo?
+324	Kako brati podatek
+325	Stran od prometa
+326	Povprečje pokrajinskih središč
+327	Sodna palača
+328	Več psov kot otrok
+329	Pokrajina Trst
+330	Programska oprema in pisave
+331	Nazaj na vse teme
+332	v obratovanju, iz GPS
+333	gospodinjski delavci
+334	, Občina Trst (
+335	AgID Cruscotto Italia
+336	Kraške vasi
+337	Cerkev Sv. Jakoba
+338	Prepoved za tovorna vozila
+339	Kje je poleti vroče?
+340	Zgrajeno:
+341	Zaženi dan
+342	Furlanija - Julijska krajina
+343	Manj avtomobilov kot drugod
+344	Vsak simbol je vreden # #
+345	Mestna hiša
+346	Trg Enotnosti Italije
+347	Kako visoko se dviga mesto?
+348	Izmenični enosmerni promet
+349	Temperatura tal
+350	pride do pip
+351	odprti podatki Dežele FJK
+352	), Paola_Tea_Tedesco (
+353	100 Tržačanov, zvečer
+354	Avtomobili na 100 prebivalcev
+355	Bes dei territori 2025
+356	Grad Sv. Justa
+357	Iščem avtobuse, ki prihajajo…
+358	Kje se igrati v mestu
+359	Kje je psu lepo?
+360	Pa julija, se da dihati?
+361	Pa najem?
+362	Pa ti, kje bi živel?
+363	Vlomi v stanovanja, Trst
+364	Ulice se izpraznijo.
+365	Več kot polovica brez avtomobila
+366	Koliko stane nakup?
+367	Varno domov?
+368	spremljanje 2022-2024
+369	, nato ocenjeno gibanje
+370	Voda, odpadki, energija
+371	Otroci, mlajši od 15 let
+372	Išči ulico, okraj ali temo
+373	Kaj dosežeš peš?
+374	Stavbe, višine, nadmorske višine
+375	Ni aktualnih obvestil.
+376	Več psov ali več otrok?
+377	Pravi položaj, iz GPS
+378	Kdaj je nastalo mesto?
+379	Rendiconto sociale 2024
+380	Vse druge živali
+381	Javni uradi in pošte
+382	do nižje srednje šole
+383	Najemnina območja, na mesec
+384	Evidentirana kulturna dediščina,
+385	Stolnica Sv. Justa
+386	Kaj je v 500 metrih
+387	Prepoved za nevarno blago
+388	Turizem spi v stanovanjih
+389	Mesto je polno življenja
+390	Povprečje po okrožjih
+391	Svetišče na Vejni
+392	Na 100 turističnih ležišč
+393	ocena za te bloke
+394	Več podatkov o tej temi
+395	Bazilika Sv. Silvestra
+396	Kaj prikazati na zemljevidu
+397	Kje je več mladih?
+398	Ali gre Emma peš v šolo?
+399	Viri, licence in projekt
+400	Greta, Barkovlje, Obalna cesta
+401	Ob osmih pa gredo vsi ven
+402	Manj žepnih tatvin, več ropov
+403	Zdaj na pomolu Bandiera # °C
+404	Protezione Civile FVG prek
+405	Koliko zelenja je naokoli?
+406	univerzitetna izobrazba ali več
+407	Ambiente urbano, anno 2024
+408	Evangeličanska luteranska cerkev
+409	Zapri kartico kraja
+410	Lekarna ali bolnišnica v bližini
+411	Skrivnost so drevesa
+412	Prostora za gibanje je dovolj
+413	Marta išče stanovanje v Trstu
+414	Polovica vode ne pride do cilja
+415	sodelavci OpenStreetMap
+416	Zdaj vse združimo
+417	Telovadnice in športni centri
+418	Trg Enotnosti Italije
+419	Kosilo in konec pouka.
+420	Kako varno se počutimo?
+421	Kako blizu je šola?
+422	Izberi vsaj eno merilo.
+423	Javni urad ali pošta
+424	se izgubi na poti
+425	ARPA FVG in PromoTurismoFVG,
+426	Povprečna višina stavb
+427	Koga bo srečala na stopnicah?
+428	Popoldne dobi ritem.
+429	Javni sektor tehta, in to se vidi
+430	Prometne nesreče v letu 2024
+431	Jasli ali vrtec
+432	Bolnišnice in zdravstvene ustanove
+433	Stara borza
+434	Skoraj dvakrat več od povprečja
+435	Brez avtomobila štejejo koraki
+436	Na 100 poti po mestu
+437	Pogled od zgoraj ali nagnjen
+438	100 ljudi med 25. in 64. letom
+439	Kaj želiš izvedeti o Trstu?
+440	Kje je zgodovina zgoščena?
+441	Vreme: # °C, #, veter # km/h
+442	Kako blizu je varnostna služba?
+443	Če bi bil Trst 100 ljudi
+444	Na 100 litrov vode v omrežju
+445	‹ Vse storitve v območju
+446	% gospodinjstev z eno osebo
+447	Stara mitnica, Sv. Jakob
+448	Prijave na 100.000 prebivalcev
+449	Dvanajst psov na 100 prebivalcev
+450	Kje odločajo glavne ceste?
+451	Postaja: tapni za prihode
+452	Model se ni naložil.
+453	Dela in zapore, v živo
+454	Bolnišnica ali zdravstvena ustanova
+455	Koliko stanovanj gosti turiste?
+456	Če bi bil Trst 100 gospodinjstev
+457	Na 100 otrok, mlajših od 3 let
+458	© OpenStreetMap in drugi viri
+459	Prebivalci, gospodinjstva, stanovanja
+460	Kjadin, Sv. Ivan, Rocol
+461	Cerkev Sv. Nikolaja Grkov
+462	Cerkev Sv. Marije Velike
+463	Stanovanjske stavbe po obdobju
+464	Povečaj ali pomanjšaj kartico
+465	Trenutno ni avtobusov v obratovanju.
+466	Okraji in vasi, od najbližjega
+467	Sv. Ivan, Kjadin, Rocol
+468	Šole, jasli in šport v številkah
+469	Mesto z veliko izkušnjami
+470	sporočilo za javnost z dne 15. oktobra 2026
+471	strokovnjaki in sodelavci
+472	meritev prometnih tokov
+473	809 opaženih živalskih vrst
+474	Pričakovani prihodi, v realnem času
+475	Dva od treh hodita brez skrbi
+476	V eni uri se promet potroji.
+477	Nočitve v mestu v letu 2025
+478	Okraji in vasi, od najbolje oskrbovanega
+479	Sv. Jakob, Čarbola, Škedenj
+480	Če bi bili zaposleni 100 ljudi
+481	Cesta za cesto, v enem dnevu
+482	Izobrazba, delo, varnost, jasli
+483	# nesreč, # ranjenih in # mrtvih.
+484	Kolonja, Rojan, del Grete
+485	Registriranih ležišč je #.
+486	Pokrajina Trst, leto 2023.
+487	Kako majhna so gospodinjstva?
+488	Cerkev Sv. Antona Čudodelnika
+489	V vsaki nujni situaciji pokliči 112.
+490	Južno obrobje, Altura, Sv. Sergij
+491	Kako daleč je otroško igrišče?
+492	Voda, energija, javni prevoz
+493	Kje je prebivalstvo najstarejše?
+494	Nekdanja ribarnica, Salone degli Incanti
+495	Promet uro za uro in premiki
+496	ton ekvivalenta nafte
+497	Ob osmih se mesto zažene
+498	Registrirani psi: Občina Trst,
+499	Trieste in chiaro, nazaj na začetek
+500	Vožnje z avtobusom na leto, na osebo
+501	# od # na tej točki: tapni znova
+502	Visoko v središču, nizko proti Krasu
+503	Igrišča in telovadnice skoraj v vsakem okraju
+504	Plin in elektrika na 100 prebivalcev
+505	Skoraj dvakrat več od italijanskega povprečja
+506	iz primerjave deželnih kart
+507	je v bližini, med evidentirano dediščino.
+508	Avgust je vreden več kot dvakrat januar
+509	Povprečna mesečna najemnina na kvadratni meter.
+510	Copernicus Sentinel-2, 14. avgust 2026
+511	Marta išče stanovanje: mesto v # postajah
+512	Delež prebivalcev, starih 65 let in več.
+513	Ločeno zbiranje odpadkov, leto za letom
+514	Postaja za postajo, 2023 in 2026
+515	Kako promet diha v enem dnevu?
+516	Kje je več stanovanj brez prebivalcev?
+517	Eno gospodinjstvo od dveh je ena sama oseba
+518	kameja skulptura stopnišče santarossa moro skok
+519	Cerkev Blažene Device Marije Pomočnice
+520	Istat, Ambiente urbano 2024 (CC BY 4.0)
+521	Vsak simbol je ena oseba od sto.
+522	Kakovost zraka in turistične nočitve
+523	Eden od treh se je šolal po srednji šoli
+524	v B&B, hostlih, kampih
+525	uporablja občinske storitve za otroke
+526	Malo nad italijanskim povprečjem.
+527	V središču imaš skoraj vse na nekaj minut
+528	Razdelitev poti v letu 2024.
+529	Srbska pravoslavna cerkev Sv. Špiridona
+530	Petina manj energije v šestih letih
+531	Vsak deseti Tržačan je mlajši od 15 let
+532	Poraba na prebivalca, plin in elektrika.
+533	Istat, Bes dei territori 2025 (CC BY 4.0)
+534	Rižarna, narodni spomenik
+535	Univerza v Trstu, glavna stavba
+536	53.337 enočlanskih gospodinjstev od 105.564.
+537	ARPA FVG, odprti podatki Dežele FJK (IODL 2.0)
+538	Prepeljani potniki na prebivalca, 2024.
+539	Podrobni načrt zgodovinskega središča
+540	Rojan, Greta, Barkovlje, Kolonja, Škorklja
+541	Povprečna višina stavb, območje za območjem.
+542	Prihodi niso dosegljivi. Poskusi znova čez nekaj trenutkov.
+543	Izberi, kaj ti je pomembno, zemljevid odgovori
+544	Istat, prek AgID Cruscotto Italia (CC BY 4.0)
+545	Ni zadetkov. Poskusi z eno samo besedo.
+546	Kako daleč je lekarna ali bolnišnica?
+547	Skoraj vsaka tretja stavba je iz časa pred letom 1919
+548	53.337 gospodinjstev od 105.564 v vsem mestu.
+549	Štetja dveh delavnikov marca 2019.
+550	V nepobarvanih območjih živi malo ljudi.
+551	Vsak prebivalec ustvari # kg odpadkov na leto.
+552	se počutijo varne, ko hodijo sami v temi
+553	Če pa je žejen: v mestu je 231 pitnikov.
+554	Nabrežje in hitra cesta zaznamujejo mesto
+555	Nočitve, zabeležene v nastanitvenih objektih.
+556	Škedenj, Čarbola, Valmavra, Naselje Sv. Sergija
+557	Išči ulico, okraj, spomenik ali temo
+558	Vozi # avtomobilov. Državni podatek je iz leta 2023.
+559	V središču je delež višji kot na obrobju.
+560	V naslednji uri in pol ni javljenih avtobusov
+561	Prašni delci upadajo na vseh postajah od leta 2023
+562	Skoraj vsi imajo šolo na dosegu korakov
+563	Zakonski cilj je 65, italijansko povprečje 68.
+564	Modelirali smo ga sami po fotografijah, shematsko.
+565	Več kot vsak četrti Tržačan ima vsaj 65 let
+566	Eno gospodinjstvo od dveh sestavlja ena sama oseba.
+567	700 50px "Instrument Sans", system-ui, sans-serif
+568	Agenzia delle Entrate, OMI, 1. polletje 2026, prek
+569	Poleti središče in industrijska cona žgeta
+570	Povprečna starost je 48,7 let. Žensk je 52 od 100.
+571	Kolikor vemo, ni javnih storitev.
+572	PromoTurismoFVG, odprti podatki Dežele FJK (IODL 2.0)
+573	Eno gospodinjstvo od dveh sestavlja ena sama oseba
+574	Občina Trst, spremljanje PUMS 2022-2024
+575	Istat in ACI, prek AgID Cruscotto Italia (CC BY 4.0)
+576	Za tri Tržačane od štirih je manj kot 500 metrov stran
+577	Zgodovinsko središče in Barkovlje imata najvišje najemnine
+578	Zelenje obdaja mesto, a v središče komaj seže
+579	Inps, Rendiconto sociale 2024, pokrajina Trst
+580	Diplomanti in drugi terciarni naslovi, 25-39 let, 2024.
+581	Prometna obvestila niso dosegljiva. Poskusi znova čez nekaj trenutkov.
+582	Novo mesto, Nova mitnica, Sv. Vid, Staro mesto
+583	Dva podatka drug ob drugem povesta več kot sto tabel.
+584	V #. Povleci drsnika, da poudariš razpon.
+585	© sodelavci OpenStreetMap (ODbL), 15. december 2026
+586	© sodelavci OpenStreetMap (ODbL), 22. november 2026
+587	Mesto je najgostejše med Staro mitnico in Sv. Jakobom
+588	Stanovanja brez prebivalcev so zgoščena proti središču
+589	Položaji avtobusov niso dosegljivi. Poskusi znova čez nekaj trenutkov.
+590	Podatek, ki se vidi, je podatek, o katerem se lahko razpravlja.
+591	Otroci od 0 do 2 let, leto 2022, pokrajina Trst.
+592	Skoraj vsak peti delavec je zaposlen v javnem sektorju.
+593	Pot domov je daljša od poti tja: traja tri ure.
+594	To je 342 voženj na osebo na leto: skoraj ena na dan.
+595	© sodelavci OpenStreetMap (ODbL), naša obdelava
+596	, pokrajina Trst, javni dokument zavoda.
+597	Odpadki, vozila in nesreče, ležišča, kulturna dediščina
+598	Vsaka peta opažena vrsta je ptica.
+599	Motorjev pa je 46.825, skoraj eden na vsake štiri prebivalce.
+600	Dežela FJK, Tehnična karta, let 2003 (IODL 2.0)
+601	Vedeti, katere so, je prvi korak k sajenju drevesa.
+602	Šest mladih od desetih ima igrišče v 300 metrih
+603	TPL FVG, položaji GPS vozil, v GTFS-Realtime prek
+604	Občina Trst, Načrt trajnostne mobilnosti:
+605	Vrednost pada z oddaljenostjo od središča in Obalne ceste
+606	Marta in Emma sta izmišljeni. Podatki, ki sledijo, so resnični.
+607	Delež prebivalcev do 14 let, zabrisan med sosednjimi območji.
+608	Ministrstvo za zdravje, prek AgID Cruscotto Italia. IODL 2.0.
+609	Temnejša kot je barva, bližje so glavne ceste.
+610	Evidentirana zgodovina se zgošča med nabrežjem in Terezijanskim okrajem
+611	Jasli in občinske storitve dosežejo 29,5 % najmlajših.
+612	Na 100 prebivalcev jih ima 12 državljanstvo druge države.
+613	Pasji park v 500 metrih? Le za tri Tržačane od desetih
+614	Ministrstvo za kulturo, prek AgID Cruscotto Italia (CC BY 4.0)
+615	Močnejša kot je barva, bolj območje ustreza Marti in Emmi. Na vrhu:
+616	Skoraj devet Tržačanov od desetih ima eno v enem kilometru
+617	Sivo-modro: lope, nadstreški in druge stavbe brez datacije.
+618	Izgube vključujejo tudi napake merjenja in nezakonite priključke.
+619	Ministrstvo za šolstvo, prek AgID Cruscotto Italia (CC BY 4.0)
+620	Ali pa tapni točko v mestu in odkrij, kaj je naokoli.
+621	Šteje objekte na OpenStreetMap, javne in zasebne.
+622	GBIF.org, opazovanja CC0 in CC BY, pregledana 15. decembra 2026
+623	three.js (MIT), Familjen Grotesk in Instrument Sans (SIL OFL 1.1).
+624	V mestu je 120 državnih šol, od vrtca do višje srednje šole.
+625	Gostota prebivalcev. Hektar je približno poldrugo nogometno igrišče.
+626	Delež tal z gostim rastlinjem v polmeru približno 300 metrov.
+627	Šest mladih od desetih ima igrišče v 300 metrih od doma.
+628	Zgostitev telovadnic, bazenov, nogometnih, košarkarskih in teniških igrišč.
+629	Delež se od območja do območja malo spreminja. Na Krasu je nekoliko višji.
+630	Povprečna cena na kvadratni meter običajnih stanovanj v normalnem stanju.
+631	V vsem mestu jih je skoraj 18 od 100. V Italiji jih je bilo leta 2021 27.
+632	ISPRA, Državni kataster odpadkov, prek AgID Cruscotto Italia (CC BY 4.0)
+633	198.622 prebivalcev, ocena na 1. januar 2026. Državljanstvo je iz leta 2024.
+634	Sivine kažejo starost stavb: temne stare, svetle nove.
+635	, le opazovanja CC0 in CC BY od leta 2015, pregledana 15. decembra 2026.
+636	Kraji na OpenStreetMap. Delež mladih je naša ocena.
+637	Šteje vse zelenje, vidno s satelita, tudi zasebno ali nedostopno.
+638	Doma Tržačan porabi 139 litrov na dan, manj od povprečja 158.
+639	Črte povezujejo točke z isto vrednostjo, kot izobare na vremenski karti.
+640	Landsat 8 in 9 (USGS), 4 prelete: 29. junij, 31. julij, 16. in 24. avgust 2026
+641	Katalog ni popoln: navaja evidentirano dediščino, ne vse.
+642	Temperatura streh, cest in travnikov, vidna s satelita, okoli poldneva.
+643	Ura dela in šolskega zvonca: najbolj obremenjen trenutek dneva.
+644	Istat, stalni popis, podatki 2023, prek AgID Cruscotto Italia (CC BY 4.0)
+645	Zračna razdalja do najbližjega otroškega igrišča. Na zemljevidu jih je 95.
+646	Izberi, kaj ti je pomembno: zemljevid potemni tam, kjer ti mesto najbolj ustreza.
+647	Temnejša kot je siva, starejše so stavbe. Tapni obdobje, da ga izločiš.
+648	# avtobusov v obratovanju, iz GPS. Tapni avtobus ali od blizu postajo za prihode.
+649	ISPRA, ACI, Istat in Ministrstvo za kulturo, prek AgID Cruscotto Italia. CC BY 4.0.
+650	Agenzia delle Entrate, OMI, 1. polletje 2026, prek AgID Cruscotto Italia (CC BY 4.0)
+651	Žepnih tatvin je manj kot polovica italijanskega povprečja, ropov pa več.
+652	Ceste, obala, javne storitve, igrišča, šport, varnostne službe, pasji parki, imena krajev
+653	# aktualnih obvestil. Trikotnik: dela in prepovedi. Rdeč krog: zapore in nesreče.
+654	Peš, z avtobusom, skuterjem ali kolesom: 56 poti od 100 brez avtomobila.
+655	Povprečje območja je iz leta 2003. Posamezne stavbe so posodobljene po meritvah 2017-2020.
+656	Povprečje drobnih prašnih delcev za 2026. Senčenje zbledi, kjer ni merilnih postaj.
+657	To so ocene območij, zabrisane med območji. Niso oglasi ne cenitve.
+658	Od približno 2.800 € na kvadratni meter v zgodovinskem središču do manj kot 1.900 na južnem obrobju.
+659	Nekatere datoteke manjkajo: če imaš zip, ga v celoti razširi v mapo in nato odpri index.html.
+660	Delež prebivalcev je naša ocena. Štejejo le pasji parki na OpenStreetMap.
+661	Med 8. in 9. uro po devetih cestah pelje 9.000 vozil. Med 3. in 4. uro ponoči 150.
+662	Zgostitev palač, cerkva, muzejev in krajev, ki jih je evidentiralo Ministrstvo za kulturo.
+663	V enem letu so turisti v mestu preživeli 1,67 milijona noči, 49 % več kot leta 2022.
+664	Več kot vsako tretje igrišče pa je tam, kjer površine poleti presežejo 42 °C.
+665	Skoraj povsod. Devet prebivalcev od desetih ima šolo ali jasli v 500 metrih.
+666	Trieste in chiaro je neodvisen raziskovalni projekt o BIM in umetni inteligenci, avtor
+667	Smernica WHO je 15, evropska meja od leta 2030 je 20. Podatki do 7. decembra 2026.
+668	Vsebuje spremenjene podatke Copernicus Sentinel (2026). Vegetacijski indeks 14. avgusta 2026.
+669	Istat skupaj šteje prazna stanovanja, počitniška stanovanja, študentske sobe in kratkoročne najeme.
+670	Ministrstvo za šolstvo in zasluge, register 2026/27, prek AgID Cruscotto Italia. CC BY 4.0.
+671	Dva Tržačana od treh se počutita varno, ko hodita sama v temi, malo nad italijanskim povprečjem.
+672	To ni temperatura zraka, ki je nižja. Dejanska ločljivost senzorja je približno 100 metrov.
+673	Prijavljenih žepnih tatvin je manj kot polovica italijanskega povprečja. Vlomi in ropi so nad njim.
+674	Zračna razdalja do najbližje lekarne, bolnišnice ali javne zdravstvene ustanove.
+675	Zračna razdalja do najbližjega pasjega parka. Na zemljevidu je 12 evidentiranih javnih.
+676	Mesto vsak dan ustvarja številke. So javne in so last vseh, a skoraj nihče jih ni nikoli videl.
+677	Od 100 zaposlenih jih 19 dela v javnem sektorju: zdravstvo, šolstvo, uradi, raziskave, varnost.
+678	To je indeks, zgrajen na cestnem omrežju: kaže, kje tečejo glavne žile, ne koliko avtomobilov vozi po njih.
+679	Sonce pa čaka: na 100 prebivalcev je 16 kW sončnih elektrarn, v povprečju pokrajinskih središč 27.
+680	Vrste, zabeležene od leta 2015 na tržaškem območju. Štejejo le tiste, ki jih je nekdo videl in javil.
+681	Zračna razdalja do najbližje postaje državne policije, karabinjerjev, lokalne policije ali gasilcev.
+682	Delež raste od središča proti obrobju. Pomaga odločiti, kam pripeljati storitve, ambulante in klopi.
+683	Prebivalci občine, 2024: 33.098 z univerzitetno izobrazbo ali več, 46.083 s srednješolsko diplomo, 24.387 do nižje srednje šole.
+684	Spremeni merila, poišči svojo ulico, tapni točko na zemljevidu. Ti podatki so bili že tvoji. Zdaj jih vidiš.
+685	Zračna razdalja do najbližje šole ali jasli. Devet prebivalcev od desetih je v 500 metrih.
+686	3D-model Trsta. Povleci za premik, desni klik ali dva prsta za vrtenje, kolesce za približevanje.
+687	Ugodna cena, sveže, šola, igrišče in pasji park v bližini. Različni arhivi postanejo en sam zemljevid.
+688	Landsat 8 in 9, z dovoljenjem U.S. Geological Survey, javna domena. Povprečje 4 preletov poleti 2026.
+689	Koliko osnovnih storitev najdeš v 500 metrih: postajo, lekarno, šolo ali jasli, igrišče, pošto.
+690	Zračna razdalja, brez klancev in stopnic. Če storitve ni na OpenStreetMap, je tu ni.
+691	Otrok, mlajših od 15 let, je 20.441. Ob šolah z italijanskim učnim jezikom so tudi šole s slovenskim.
+692	Več kot vsako tretje igrišče je tam, kjer površine poleti presežejo 42 °C. Tu se vsako drevo več pozna.
+693	Šteje šole, jasli in univerze na OpenStreetMap, vseh stopenj. Delež prebivalcev je naša ocena.
+694	Stanovanje, zasnovano za štiri, danes pogosto gosti eno osebo. Spreminjajo se stanovanja, storitve in sosedski odnosi.
+695	Protezione Civile FVG, digitalni model reliefa 1 m, lidarsko snemanje 2009, prek Dežele Furlanije - Julijske krajine.
+696	Le javni kraji ali javne storitve: trgovine, lokali, banke, kinodvorane, telovadnice in zasebne ordinacije so izključeni. ©
+697	Pri mlajših je delež še višji: v pokrajini ima skoraj vsak drugi med 25. in 39. letom univerzitetno izobrazbo.
+698	Registracija psa je obvezna: register jih šteje približno 23.500. Otrok in mladih, mlajših od 15 let, je 20.441.
+699	Postaje na OpenStreetMap: kakšna lahko manjka ali se je preselila. Delež prebivalcev je naša ocena.
+700	Le javni kraji ali javne storitve. Iz OpenStreetMap, lekarne od Ministrstva za zdravje: kaj lahko manjka.
+701	Delež mladih je naša ocena. Temperatura je temperatura površin, vidnih s satelita, ne zraka.
+702	V mestu dela 76 ljudi od 100 med 25. in 64. letom. Vsak dan pride 11.354 delavcev od drugod, 8.898 pa jih odide.
+703	Luceverde, ACI Infomobility, dogodki pobude Trst: dela, zapore in prepovedi iz CCISS, Občine in upravljavcev cest.
+704	Če bi bil Trst stavba s 100 stanovalci, bi jih 29 imelo vsaj 65 let in 10 manj kot 15. Emma bi bila dragocena redkost.
+705	, ODbL 1.0. Podatke s te strani, izpeljane iz OpenStreetMap, je mogoče ponovno uporabiti pod isto licenco. Zanimive točke prek
+706	V zgodovinskem središču stane stanovanje s 60 m² po teh ocenah od 510 do 726 € na mesec. Oglasi so lahko višji.
+707	Satelit meri temperaturo streh in cest. V zgodovinskem središču dosežejo povprečno 43 °C, na Obalni cesti se ustavijo pri 38.
+708	Vsak stolpec je cesta, kjer je Občina štela vozila. Med 8. in 9. uro jih pelje 9.000. To je ista ura kot šolski zvonec.
+709	Avtobus, lekarna, šola, igrišče, pošta. V središču Marta najde skoraj vse v 500 metrih. Na Krasu veliko manj.
+710	Kameja. «Il tuffo» (Skok v vodo), corten jeklo, 2013. Delo Fabia Santarosse in Alice Micol Moro, ki sta tako dobila nastop na tem zemljevidu.
+711	Osebe od 14. leta dalje, ki se počutijo varne, ko hodijo same v temi v območju, kjer živijo. Stalni popis 2023.
+712	Šest mladih od desetih ima igrišče v 300 metrih. Več kot vsako tretje pa je tam, kjer tla poleti presežejo 42 stopinj.
+713	). Risbe, izpeljane iz slednjih, so pod isto licenco. Več kot sto blokov v središču, narisanih po fotografijah in meritvah iz
+714	Od leta 2025 ISTAT vključuje tudi druge zasebne nastanitve (turistični najemi, registrirani s CIN): vrednosti niso primerljive s prejšnjimi leti.
+715	V tabeli je to enajst vrstic številk. Tu postanejo relief: zgodovinsko središče in Obalna cesta sta vrhova, najdostopnejša območja doline.
+716	Šest palač na Trgu Enotnosti, ki smo jih shematsko narisali po fotografijah z Wikimedia Commons: Leonhard Lenz in SIG SG 510 (CC0), Fred Romero (
+717	Podatek se spremeni, mesto ostane. Kjer je bilo prej rdeče, zelenja skoraj vedno manjka. Med najbolj zelenimi in najbolj sivimi območji je 5 stopinj.
+718	Istat, teritorialne enote 2021 in popisne spremenljivke 2023, prek AgID Cruscotto Italia. CC BY 4.0. Odstotke in gostote smo izračunali in zabrisali sami.
+719	Šolsko leto 2026/27. Štejejo se šifre državnih šol: v isti stavbi je lahko več šol. Manjkajo občinske in zasebne šole.
+720	, arhitekt in strokovnjak za BIM, izdelan s pomočjo Claude. Ni storitev Občine Trst ne navedenih ustanov, ki ga niso odobrile.
+721	V dobri družbi bo: v Trstu je več psov kot otrok. Prostor je druga zgodba: le trije Tržačani od desetih imajo pasji park v 500 metrih.
+722	Vsako merilo je vredno od 0 do 1 v vsaki točki mesta in tehta enako kot druga. Odstotek primerja območja med seboj: 100 je najbolj ujemajoče, ne popolno.
+723	Z njo prideta Emma, stara sedem let, in pes. Nima avtomobila in poleti težko prenaša vročino. Lahko bi tedne preživela med oglasi in priporočili. Ali pa vpraša mesto.
+724	Delavci, zavarovani pri Inps v letu 2023, pokrajina Trst. Kdor ima lastno blagajno, kot mnogi odvetniki, zdravniki, inženirji in arhitekti, ni vključen. Vozači: 2021.
+725	Število psov je zaokrožila Občina, oktober 2026. Mačk ni: v deželi je registracija obvezna šele od julija 2026 in za Trst nismo našli podatka.
+726	Demografske podatke združuje Istat in tu postanejo senčenja, široka več sto metrov. Grafi v ospredju veljajo za vse mesto ali pokrajino. Brez piškotkov in brez sledenja.
+727	Drugi jeziki so jeziki najštevilčnejših skupnosti v Trstu (Istat, tuji prebivalci na 1. januar 2025). Strojni prevod Claude: vmesnik je preveden, daljša besedila so v angleščini.
+728	Avtonomna dežela Furlanija - Julijska krajina, stavbe iz numerične Tehnične karte, 2. izdaja, let 2003, ki smo jih posodobili z Database territoriale speditivo, meritve 2017-2020: odstranjene stavbe, ki jih ni več, dodane nove.
+729	Istat, 15. popis 2011, stanovanjske stavbe po obdobju gradnje in popisnem okolišu (CC BY), ter primerjava 1. in 2. izdaje Tehnične karte in Database territoriale speditivo. Naša obdelava: gre za oceno območja, ne za letnico posamezne stavbe.
+730	Vozila je Občina preštela v dveh delavnikih marca 2019, 26. in 28. Gre za »ekvivalentna vozila«: motor velja pol avtomobila, avtobus dva in pol. Promet se je od takrat morda spremenil. Točka ob cesti je okvirna. Barva mesta sledi cestnemu omrežju in urnemu povprečju devetih cest.
+731	Za skoraj vse stavbe gre za oceno območja: vsaka prevzame mediano obdobja stanovanjskih stavb, zgrajenih do leta 1990 v njenem popisnem okolišu, ki obsega nekaj blokov. Stavba je lahko zato starejša ali novejša, kot se zdi. Le približno 1.900 novejših stavb je prepoznanih posamično, s primerjavo deželnih kart. Odstotki se nanašajo na stanovanjske stavbe v Trstu leta 2011.
+732	Metoda.
+734	); Naturpuur (
+735	. Opažene vrste:
+737	); Twice25 in Rinina25 (
+739	); Guido Radig in Francisco Anzola (
+741	); Andreas Manessinger in Rino Porrovecchio (
+742	; Istat, prek AgID Cruscotto Italia (CC BY 4.0)
+743	. #, shematsko narisano po fotografijah.
+744	; druga možnost ItaliaMeteo prek AgID. CC BY 4.0.
+745	. To ni hitrost prometa, ki ni objavljena.
+746	); Zinn, Wolfgang Sauber, Bultro, ucsendre in Adiel lo (
+747	. Prostornino zakrivajo druge stavbe ali je premajhna.
+748	Ponovno naloži stran; če to ne zadošča, poskusi z drugim brskalnikom.
+749	. Javni dokumenti ustanove. Seštevki in obdelave so naši.
+750	. To je splošen znak (#), ne risba te stavbe.
+751	Ministrstvo za zdravje, prek AgID Cruscotto Italia (IODL 2.0);
+752	Istat, stalni popis, prek AgID Cruscotto Italia (CC BY 4.0);
+753	. IODL 2.0. Letna povprečja smo izračunali sami. Pragovi: WHO 2021 in Direktiva (EU) 2024/2881.
+754	. Povprečne vrednosti območij, zabrisane med sosednjimi območji. Okvirne, ne nadomeščajo cenitve.
+755	); Zairon, Sidvics, Husond, Daniel Ventura, GiorgioGaleotti, Andrzej Otrębski in Szeder László (
+756	. Nadstropja in okna so verjetna, izpeljana iz obdobja, višine in dolžine zidu, ne izmerjena.
+757	; Istat, stalni popis, vožnja na delo 2021 in register Asia 2023, prek AgID Cruscotto Italia. CC BY 4.0.
+758	Občina Trst, sporočilo za javnost z dne 15. oktobra 2026 (CC BY 4.0); Istat, 1. januar 2026, prek AgID Cruscotto Italia (CC BY 4.0)
+759	Občina Trst, PUMS, meritev prometnih tokov, 26. in 28. marec 2019; cestno omrežje © sodelavci OpenStreetMap (ODbL)
+760	. To je zgodovinska ali sakralna stavba: dokler je ne narišemo po fotografijah, ostane prostornina brez oken, namesto da bi imela izmišljena.
+761	Istat, Popis 2011, popisni okoliši (CC BY); Dežela FJK, Tehnična karta 1. in 2. izdaja in Database territoriale speditivo 2017-2020 (IODL 2.0)
+762	Delež prebivalcev je naša ocena. Lekarne so od Ministrstva za zdravje; javne bolnišnice in zdravstvene ustanove so iz OpenStreetMap in so lahko nepopolne. Zasebne ordinacije in klinike niso štete.
+763	. Povprečne višine na 5 in 10 m. Zunaj Italije: Terrain Tiles (Mapzen/AWS), SRTM in GMTED2010 z dovoljenjem U.S. Geological Survey, ETOPO1 NOAA, EU-DEM, izdelan s podatki in informacijami Copernicus, ki jih financira Evropska unija.
+764	. Poti in postaje: BusOne, vir NAP/CCISS. Številka na tablici je linija. Vsako vozilo pošlje položaj približno enkrat na minuto: vmes ga premikamo po poti s povprečnimi časi linije, največ 75 sekund.
+765	. Višine do kapi, poenostavljene oblike. Strešine smo rekonstruirali sami iz tlorisa, z verjetnimi nakloni glede na obdobje in rabo, ne izmerjene; del novejših stavb in lop ima ravno streho; prostornine pod 12 m² so izključene.
+766	Enaindvajset cerkva in spomenikov, ki smo jih shematsko modelirali po fotografijah z Wikimedia Commons; tlorisi so iz Tehnične karte, višine so ocenjene na oko. Pregledane fotografije: Tiesse, Triestino, SIG SG 510 in Air fans (javna domena ali CC0); Fred Romero (
+767	). Razporeditev oken sledi fotografijam; mere in slabo vidni deli so ocenjeni. Druge stavbe imajo rekonstruirana pročelja: nadstropja, okna in venci so verjetni, ne izmerjeni. Do leta 1945 so večinoma prirejeni po narisanih, glede na višino, dolžino zidu in lego; za poznejša obdobja so splošni tipi, ki smo jih izbrali sami. Cerkve, lope, garaže, prizidki in slepi zidovi imajo le stiliziran znak. Tapni stavbo, da izveš, ali je njeno pročelje po resnici ali rekonstruirano.
+it:fino a #	do #
+it:# e oltre	# in več
+it:# e oltre m	# m in več
+it:Ogni simbolo vale #	Vsak simbol je vreden #
+it:Area cani, #	Pasji park, #
+it:Più è intenso, più la zona somiglia a Marta ed Emma. In testa: #.	Močnejša kot je barva, bolj območje ustreza Marti in Emmi. Na vrhu: #.
+it:Ora al Molo Bandiera # °C	Zdaj na pomolu Bandiera # °C
+it:Ora al Molo Bandiera # °C, vento # km/h	Zdaj na pomolu Bandiera # °C, veter # km/h
+it:Ora al Molo Bandiera # °C, mare # °C	Zdaj na pomolu Bandiera # °C, morje # °C
+it:Ora al Molo Bandiera # °C, vento # km/h, mare # °C	Zdaj na pomolu Bandiera # °C, veter # km/h, morje # °C
+it:(marzo 2019) e	(marec 2019) in
+768	Pristanišče
+771	#, pričakovana danes
+772	#, pričakovana ob #
+773	#, pričakovana jutri
+774	, od # do #
+775	Potniške ladje
+776	Naslednja: #, ##.
+777	, ura ni navedena
+778	#, pričakovana jutri ob #
+779	#, v pristanišču do #
+780	Potniške ladje v pristanišču
+782	Danes ni pričakovana nobena potniška ladja.
+783	Koledar Trieste Terminal Passeggeri, ure so okvirne.
+784	ladja ladje križarjenje križarka pristanišče pomol pomorska postaja naslednja koledar
+785	#. V pristanišču po koledarju terminala: ure so okvirne, pomol smo izbrali mi.
+786	#. Prosojna ladja je napovedana v koledarju terminala in še ni priplula. Pomol smo izbrali mi.
+787	2026 in 2027, javni dokument, okvirne ure. Ne pove, ali je ladja res priplula: polna v urah, ko jo koledar navaja v pristanišču, prosojna, če je pričakovana v enem dnevu. Privez in oblika ladij sta shematska.
+770	Koledar

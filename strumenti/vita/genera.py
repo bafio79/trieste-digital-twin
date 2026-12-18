@@ -1,4 +1,4 @@
-"""Prepara data/vita.js: percorsi e fermate dei bus.
+"""Prepara data/vita.js (con navi/r26.txt e navi/r27.txt per le crociere): percorsi e fermate dei bus.
 Uso: python genera.py CARTELLA   (con gtfs/*.txt)
  - gtfs: https://proxy.busone.app/TPLFVG/ (BusOne, fonte NAP/CCISS; uso non commerciale)
 """
@@ -47,5 +47,16 @@ bus=dict(rotte=rotte,fi=fe,fn=[NO[f] for f in fe],fp=b([c for f in fe for c in q
  sn=b([len(x) for x in sh],'<u2'),sp=b([c for x in sh for p in x for c in q(p)],'<u2'),
  pr=b([p[0] for p in pa],'u1'),ps=b([p[1] for p in pa],'<u2'),pn=b([len(p[2]) for p in pa],'u1'),pf=b([x for p in pa for x in p[2]],'<u2'),pd=b([x for p in pa for x in p[3]],'<u2'),pt=b([x for p in pa for x in p[4]],'u1'))
 print('corse',len(TR),'schemi',len(pa),'percorsi',len(sh),'rotte',len(rotte),'fermate',len(fe))
-js='(window.DATI=window.DATI||{}).vita='+json.dumps(dict(K=K,bus=bus),ensure_ascii=False,separators=(',',':'))+';\n'
-open(QUI+'vita.js','w',encoding='utf-8',newline='').write('// orari bus: BusOne (https://busone.app), fonte NAP/CCISS, uso non commerciale\n'+js);print('KB',len(js)//1024)
+# ---------- navi da crociera: pdftotext -raw dei calendari di Trieste Terminal Passeggeri (navi/r26.txt, navi/r27.txt)
+MESI='gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split();navi=[]
+ora=lambda h:h.replace('.',':').zfill(5) if re.match(r'\d',h) else None
+for f in('r26','r27'):
+    if not os.path.exists(S+'navi/'+f+'.txt'): continue
+    for l in open(S+'navi/'+f+'.txt',encoding='utf-8'):
+        m=re.match(r'(.+?) (?:luned|marted|mercoled|gioved|venerd|sabato|domenica)\S* (\d+) (\w+) (\d{4})(?: (\d[\d:.]+|tbc|tba))?(?: (\d[\d:.]+|tba))?',l)
+        if not m: continue
+        d='%s-%02d-%02d'%(m[4],MESI.index(m[3])+1,int(m[2]));a,z=ora(m[5] or ''),ora(m[6] or '')
+        if d>='2026-12-01': navi.append([d,a,'24:00' if z in('00:00',None) and a else z,m[1].title().replace('Msc','MSC').replace('Aidablu','AIDAblu')])
+navi.sort(key=lambda n:(n[0],n[1] or ''));print('scali',len(navi))
+js='(window.DATI=window.DATI||{}).vita='+json.dumps(dict(K=K,bus=bus,navi=navi),ensure_ascii=False,separators=(',',':'))+';\n'
+open(QUI+'vita.js','w',encoding='utf-8',newline='').write('// orari bus: BusOne (https://busone.app), fonte NAP/CCISS, uso non commerciale; scali delle navi: Trieste Terminal Passeggeri, calendario pubblico\n'+js);print('KB',len(js)//1024)

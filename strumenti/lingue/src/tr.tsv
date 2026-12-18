@@ -1,0 +1,210 @@
+0	Otobüs
+7	Konut
+25	Şehir
+37	Görünüm
+46	İleri
+47	Açık
+48	Kapat
+53	Dil
+54	Kart
+79	Görünüm
+81	Çocuklar
+88	İnsanlar
+93	Hizmetler
+131	Trafik
+153	Güvenlik
+112	Çevre
+114	Yakınlaştır
+140	Uzaklaştır
+123	Geri
+143	Biz kimiz
+145	Yakından
+148	Rakamlarla
+150	Dil: #
+162	Otomatik
+167	Canlı
+184	Hikâye
+216	Nasıl çalışır
+217	Bölge nasıl
+236	Günün saati
+237	Kuzeye çevir
+242	Tüm kaynaklar
+253	Kaynaklar ve lisanslar
+264	Şehri keşfet
+265	Haritayı keşfet
+286	Yol çalışmaları ve kapanışlar
+289	GPS konumu
+291	Bölgeni bul
+300	Hikâyeyi başlat
+315	Canlı trafik
+331	Tüm konulara dön
+357	Gelen otobüsler aranıyor…
+372	Sokak, semt veya konu
+375	Şu anda duyuru yok.
+394	Bu konuda daha fazla veri
+396	Haritada ne gösterilsin
+399	Kaynaklar, lisanslar ve proje
+409	Yer kartını kapat
+437	Üstten veya eğik görünüm
+439	Trieste hakkında ne öğrenmek istersin?
+445	‹ Bölgedeki tüm hizmetler
+451	Durak: varışlar için dokun
+464	Kartı büyüt veya küçült
+465	Şu anda seferde otobüs yok.
+499	Trieste in chiaro, başa dön
+501	Bu noktada #/#: tekrar dokun
+542	Varış bilgisi alınamıyor. Birazdan tekrar dene.
+545	Sonuç yok. Tek bir kelime dene.
+557	Bir sokak, semt, anıt veya konu ara
+560	Önümüzdeki bir buçuk saatte otobüs bildirilmedi
+581	Yol duyuruları alınamıyor. Birazdan tekrar dene.
+589	Otobüs konumları alınamıyor. Birazdan tekrar dene.
+620	Ya da çevrede ne olduğunu görmek için şehirde bir noktaya dokun.
+648	Seferde # otobüs, GPS'ten. Varışlar için bir otobüse ya da yakından bir durağa dokun.
+653	# güncel duyuru. Üçgen: çalışmalar ve yasaklar. Kırmızı daire: kapanışlar ve kazalar.
+727	Diğer diller Trieste'nin en kalabalık topluluklarının dilleridir (Istat, 1 Ocak 2025 itibarıyla yabancı sakinler). Claude makine çevirisi: arayüz çevrildi, uzun metinler İngilizcedir.
+230	Canlı otobüsler
+248	Otobüsler, canlı
+279	Canlı duyurular
+269	Canlı hava durumu
+33	Koyu
+27	Durdur
+341	Günü başlat
+9	Çık
+120	Eczane
+121	Eczaneler
+55	Okul
+56	Okullar
+165	Çeşme
+166	Çeşmeler
+141	Köpek parkı
+142	Köpek parkları
+182	Otobüs durağı
+183	Otobüs durakları
+202	Oyun parkı
+221	Oyun parkları
+126	Acil hizmet
+89	Acil hizmetler
+147	Acil hizmetler
+268	Kültür mekânı
+285	Spor tesisi
+423	Kamu dairesi veya postane
+454	Hastane veya sağlık merkezi
+431	Kreş veya anaokulu
+381	Kamu daireleri ve postaneler
+310	Eczaneler ve hastaneler
+303	Polis ve kurtarma
+235	Kreşler ve anaokulları
+198	Tarihî miras
+297	Kiliseler ve anıtlar
+180	Görülmeye değer
+384	Tescilli tarihî eser,
+155	Feribot
+30	Hat
+36	Yönü
+158	geliyor
+151	Sıradaki:
+178	, bölgede #
+293	#, 500 metre içinde
+466	Semtler ve köyler, en yakından
+478	Semtler ve köyler, en iyi hizmet alandan
+386	500 metre içinde neler var
+21	# dk
+111	# dakika
+41	metre
+74	yakın
+107	uzak
+209	çok yakın
+169	Tarihsiz
+239	1919 öncesi
+188	Daha yeni
+319	1981–2000'lerin başı
+26	Dönem
+340	Yapım:
+181	Cephe: #
+135	gerçek
+193	yeniden kurgulanmış
+194	yeniden kurgulanmış
+176	stilize
+228	çizilmemiş
+318	henüz ölçülmedi
+366	Satın almak ne kadar?
+361	Peki kiralamak?
+516	Boş evler nerede daha çok?
+308	Şehir nerede yaşıyor?
+493	Nüfus nerede en yaşlı?
+487	Haneler ne kadar küçük?
+339	Yazın en sıcak nerede?
+405	Çevrede ne kadar yeşil var?
+322	Nasıl bir hava soluyoruz?
+373	Yürüyerek nereye ulaşırsın?
+546	Eczane ya da hastane ne kadar uzakta?
+359	Bir köpek nerede mutlu olur?
+515	Trafik gün içinde nasıl nefes alıyor?
+450	Büyük yollar nerede baskın?
+397	Gençler nerede daha çok?
+491	Oyun parkı ne kadar uzakta?
+421	Okul ne kadar yakın?
+283	Nerede spor yapılır?
+442	Acil hizmet ne kadar yakın?
+440	Tarih nerede yoğunlaşıyor?
+347	Şehir ne kadar yükseliyor?
+378	Şehir ne zaman doğdu?
+163	Kim çalışıyor
+117	Büyümek
+170	Algı
+125	Ulaşım
+95	Turizm
+92	Kaynaklar
+77	Hayvanlar
+455	Kaç ev turist ağırlıyor?
+443	Trieste 100 kişi olsaydı
+468	Rakamlarla okullar, kreşler ve spor
+370	Su, atık, enerji
+323	Ne iş yapıyoruz?
+298	Nasıl ulaşıyoruz?
+420	Kendimizi ne kadar güvende hissediyoruz?
+376	Daha çok köpek mi, daha çok çocuk mu?
+82	Ölçütler
+272	Uygun fiyat
+254	Yazın serin
+223	Yakında okul
+312	Yakında oyun parkı
+263	Yakında köpek parkı
+410	Yakında eczane veya hastane
+220	En uygunlar
+422	En az bir ölçüt seç.
+543	Senin için önemli olanı seç, harita yanıt verir
+212	€/m² aylık
+206	km² başına eser
+276	km² başına tesis
+316	hektar başına kişi
+261	saatte araç
+210	100 üzerinden puan
+211	5 üzerinden hizmet
+208	endeks 0–100
+195	65 yaş üstü %
+277	15 yaş altı %
+446	tek kişilik hane %
+85	Yasak
+49	Kapalı
+8	Kuyruk
+149	Kaza
+233	Daraltılmış şerit
+338	Ağır taşıtlara yasak
+387	Tehlikeli yüke yasak
+348	Dönüşümlü tek yön
+259	güncel duyuru
+it:fino a #	# değerine kadar
+it:# e oltre	# ve üzeri
+it:# e oltre m	# m ve üzeri
+it:Ogni simbolo vale #	Her simge # değerindedir
+it:Area cani, #	Köpek parkı, #
+768	Liman
+771	#, bugün bekleniyor
+772	#, saat #’de bekleniyor
+773	#, yarın bekleniyor
+778	#, yarın saat #’de bekleniyor
+779	#, saat #’e kadar limanda
+780	Limandaki yolcu gemileri
+782	Bugün beklenen yolcu gemisi yok.

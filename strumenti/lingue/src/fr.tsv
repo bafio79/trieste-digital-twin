@@ -1,0 +1,210 @@
+0	Bus
+7	Logement
+25	Ville
+37	Vue
+46	Suivant
+47	Clair
+48	Fermer
+53	Langue
+54	Fiche
+79	Apparence
+81	Enfants
+88	Habitants
+93	Services
+131	Circulation
+153	Sécurité
+112	Environnement
+114	Rapprocher
+140	Éloigner
+123	Retour
+143	Qui sommes-nous
+145	De près
+148	En chiffres
+150	Langue : #
+162	Automatique
+167	En direct
+184	Le récit
+216	Comment ça marche
+217	À quoi ressemble le quartier
+236	Heure de la journée
+237	Orienter au nord
+242	Toutes les sources
+253	Sources et licences
+264	Explorer la ville
+265	Explorer la carte
+286	Travaux et fermetures
+289	Position GPS
+291	Trouver ton quartier
+300	Commencer le récit
+315	Circulation en direct
+331	Retour à tous les thèmes
+357	Je cherche les bus qui arrivent…
+372	Rue, quartier ou thème
+375	Aucun avis en cours.
+394	Plus de données sur ce thème
+396	Quoi afficher sur la carte
+399	Sources, licences et projet
+409	Fermer la fiche du lieu
+437	Vue de dessus ou inclinée
+439	Que veux-tu savoir sur Trieste ?
+445	‹ Tous les services du quartier
+451	Arrêt : touche pour les arrivées
+464	Agrandir ou réduire la fiche
+465	Aucun bus en service en ce moment.
+499	Trieste in chiaro, retour au début
+501	# sur # à cet endroit : touche encore
+542	Arrivées indisponibles. Réessaie dans un instant.
+545	Aucun résultat. Essaie un seul mot.
+557	Cherche une rue, un quartier, un monument ou un thème
+560	Aucun bus signalé dans l’heure et demie à venir
+581	Avis routiers indisponibles. Réessaie dans un instant.
+589	Positions des bus indisponibles. Réessaie dans un instant.
+620	Ou touche un point de la ville pour découvrir ce qu’il y a autour.
+648	# bus en service, par GPS. Touche un bus ou, de près, un arrêt pour les arrivées.
+653	# avis en cours. Triangle : travaux et interdictions. Cercle rouge : fermetures et accidents.
+727	Les autres langues sont celles des communautés les plus nombreuses de Trieste (Istat, résidents étrangers au 1er janvier 2025). Traduction automatique par Claude : l’interface est traduite, les textes longs sont en anglais.
+230	Bus en direct
+248	Bus, en direct
+279	Avis en direct
+269	Météo en direct
+33	Sombre
+27	Arrêter
+341	Lancer la journée
+9	Quitter
+120	Pharmacie
+121	Pharmacies
+55	École
+56	Écoles
+165	Fontaine
+166	Fontaines
+141	Espace canin
+142	Espaces canins
+182	Arrêt de bus
+183	Arrêts de bus
+202	Aire de jeux
+221	Aires de jeux
+126	Secours
+89	Secours
+147	Les secours
+268	Lieu culturel
+285	Équipement sportif
+423	Service public ou bureau de poste
+454	Hôpital ou centre de santé
+431	Crèche ou école maternelle
+381	Services publics et poste
+310	Pharmacies et hôpitaux
+303	Police et secours
+235	Crèches et maternelles
+198	Patrimoine historique
+297	Églises et monuments
+180	À visiter
+384	Bien historique inventorié,
+155	Ferry
+30	Ligne
+36	Direction
+158	arrive
+151	Prochain :
+178	, # dans le quartier
+293	#, à moins de 500 mètres
+466	Quartiers et villages, du plus proche
+478	Quartiers et villages, du mieux desservi
+386	Ce qu’il y a dans un rayon de 500 mètres
+21	# min
+111	# minutes
+41	mètres
+74	proches
+107	éloignées
+209	très proches
+169	Non datés
+239	Avant 1919
+188	Plus récents
+319	1981–début des années 2000
+26	Époque
+340	Construit :
+181	Façade : #
+135	relevée
+193	reconstituée
+194	reconstituées
+176	stylisée
+228	non dessinée
+318	pas encore relevée
+366	Combien coûte un achat ?
+361	Et la location ?
+516	Où y a-t-il le plus de logements sans habitants ?
+308	Où vit la ville ?
+493	Où la population est-elle la plus âgée ?
+487	Quelle taille ont les ménages ?
+339	Où fait-il le plus chaud l’été ?
+405	Combien de verdure autour ?
+322	Quel air respirons-nous ?
+373	Que peux-tu atteindre à pied ?
+546	À quelle distance est une pharmacie ou un hôpital ?
+359	Où un chien se sent-il bien ?
+515	Comment respire la circulation au fil de la journée ?
+450	Où pèsent les grands axes ?
+397	Où y a-t-il le plus de jeunes ?
+491	À quelle distance est une aire de jeux ?
+421	À quelle distance est l’école ?
+283	Où faire du sport ?
+442	À quelle distance sont les secours ?
+440	Où se concentre l’histoire ?
+347	Jusqu’où monte la ville ?
+378	Quand la ville est-elle née ?
+163	Qui travaille
+117	Grandir
+170	Ressenti
+125	Se déplacer
+95	Tourisme
+92	Ressources
+77	Animaux
+455	Combien de logements accueillent des touristes ?
+443	Si Trieste comptait 100 personnes
+468	Écoles, crèches et sport en chiffres
+370	Eau, déchets, énergie
+323	Quel travail faisons-nous ?
+298	Comment nous déplaçons-nous ?
+420	À quel point nous sentons-nous en sécurité ?
+376	Plus de chiens ou plus d’enfants ?
+82	Critères
+272	Prix abordable
+254	Frais l’été
+223	École proche
+312	Aire de jeux proche
+263	Espace canin proche
+410	Pharmacie ou hôpital proche
+220	Les plus proches de toi
+422	Choisis au moins un critère.
+543	Choisis ce qui compte pour toi, la carte répond
+212	€/m² par mois
+206	biens par km²
+276	équipements par km²
+316	habitants par hectare
+261	véhicules par heure
+210	points sur 100
+211	services sur 5
+208	indice 0–100
+195	% de plus de 65 ans
+277	% de moins de 15 ans
+446	% de ménages d’une personne
+85	Interdiction
+49	Fermée
+8	Bouchon
+149	Accident
+233	Voie rétrécie
+338	Interdit aux poids lourds
+387	Interdit aux matières dangereuses
+348	Circulation alternée
+259	avis en cours
+it:fino a #	jusqu’à #
+it:# e oltre	# et plus
+it:# e oltre m	# m et plus
+it:Ogni simbolo vale #	Chaque symbole vaut #
+it:Area cani, #	Espace canin, #
+768	Port
+771	#, attendu aujourd’hui
+772	#, attendu à #
+773	#, attendu demain
+778	#, attendu demain à #
+779	#, au port jusqu’à #
+780	Paquebots au port
+782	Aucun paquebot attendu aujourd’hui.
