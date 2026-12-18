@@ -44,7 +44,7 @@ async function scegli(c,salva=true){
  document.documentElement.lang=c;document.documentElement.classList.toggle('rtl',!!RTL());
  for(const id of['side','big','dlg','sel','hits','tip','msg','lngs'])document.getElementById(id)?.setAttribute('dir',RTL()?'rtl':'ltr');
  const tt=document.querySelector('title');if(tt){orig.get(tt)??orig.set(tt,document.title);document.title=L==='it'?orig.get(tt):tr(orig.get(tt))??orig.get(tt)}
- albero(document.body,true);const b=document.getElementById('lng');if(b){b.textContent=c.toUpperCase();b.setAttribute('aria-label','Lingua: '+(LINGUE.find(l=>l[0]===c)[1]))}
+ albero(document.body,true);const b=document.getElementById('lng');if(b){b.textContent=c.toUpperCase();b.dataset.n=LINGUE.find(l=>l[0]===c)[1];b.setAttribute('aria-label','Lingua: '+(LINGUE.find(l=>l[0]===c)[1]))}
  if(salva){const u=new URL(location.href);c==='it'?u.searchParams.delete('l'):u.searchParams.set('l',c);history.replaceState(history.state,'',u)}
  dispatchEvent(new Event('lingua'))}
 window.T=s=>L==='it'?s:tr(s)??s;window.lingua=()=>L;
@@ -57,7 +57,11 @@ function menu(){
  b.onclick=e=>{e.stopPropagation();m.hidden=!m.hidden;b.setAttribute('aria-expanded',String(!m.hidden));if(!m.hidden){m.querySelectorAll('[data-l]').forEach(x=>x.toggleAttribute('aria-current',x.dataset.l===L));(m.querySelector('[aria-current]')||m.querySelector('button')).focus()}};
  m.onclick=e=>{const x=e.target.closest('[data-l]');if(x){chiudi();scegli(x.dataset.l);b.focus()}};
  addEventListener('pointerdown',e=>{if(!m.hidden&&!m.contains(e.target)&&e.target!==b)chiudi()});
- addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){chiudi();b.focus()}})}
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){e.stopImmediatePropagation();chiudi();b.focus()}});
+ // nella schermata iniziale e nel racconto la barra di ricerca non c'è: il tastino sta da solo in alto a destra
+ const casa=b.parentNode,f=document.createElement('div');f.id='lngf';document.body.append(f);
+ const sposta=()=>{const d=document.body.classList.contains('tell')?f:casa;if(b.parentNode!==d){chiudi();d.append(b,m)}};
+ sposta();new MutationObserver(sposta).observe(document.body,{attributes:true,attributeFilter:['class']})}
 osserva();
 const q=new URLSearchParams(location.search).get('l'),nav=(navigator.languages||[navigator.language||'it']).map(x=>x.toLowerCase().split('-')[0]).find(x=>CODICI.includes(x));
 const avvia=()=>{menu();const c=q||nav||'it';if(c!=='it')scegli(c,!!q)};
